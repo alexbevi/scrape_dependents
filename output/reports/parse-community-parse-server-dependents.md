@@ -4,13 +4,13 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| OpenSignLabs | OpenSign | 7321 | 867 | [link](https://github.com/OpenSignLabs/OpenSign) |
-| parse-community | parse-dashboard | 3808 | 1410 | [link](https://github.com/parse-community/parse-dashboard) |
-| parse-community | parse-server-example | 1900 | 5252 | [link](https://github.com/parse-community/parse-server-example) |
+| OpenSignLabs | OpenSign | 7363 | 874 | [link](https://github.com/OpenSignLabs/OpenSign) |
+| parse-community | parse-dashboard | 3810 | 1410 | [link](https://github.com/parse-community/parse-dashboard) |
+| parse-community | parse-server-example | 1899 | 5248 | [link](https://github.com/parse-community/parse-server-example) |
 | parse-community | Parse-SDK-JS | 1341 | 600 | [link](https://github.com/parse-community/Parse-SDK-JS) |
-| Eleven-Trading | TradeNote | 985 | 288 | [link](https://github.com/Eleven-Trading/TradeNote) |
-| parse-community | parse-php-sdk | 807 | 341 | [link](https://github.com/parse-community/parse-php-sdk) |
-| yongjhih | docker-parse-server | 471 | 159 | [link](https://github.com/yongjhih/docker-parse-server) |
+| Eleven-Trading | TradeNote | 987 | 290 | [link](https://github.com/Eleven-Trading/TradeNote) |
+| parse-community | parse-php-sdk | 807 | 343 | [link](https://github.com/parse-community/parse-php-sdk) |
+| yongjhih | docker-parse-server | 472 | 159 | [link](https://github.com/yongjhih/docker-parse-server) |
 | elrumo | icon-brew | 324 | 7 | [link](https://github.com/elrumo/icon-brew) |
 | shiki | kaiseki | 222 | 41 | [link](https://github.com/shiki/kaiseki) |
 | bakery | todomvc-react-native | 150 | 33 | [link](https://github.com/bakery/todomvc-react-native) |
@@ -41,9 +41,9 @@
 | UWSysLab | diamond | 27 | 3 | [link](https://github.com/UWSysLab/diamond) |
 
 ---
-* **Last scrape:** 2026-11-22T08:05:25.213Z
+* **Last scrape:** 2026-11-29T08:59:18.353Z
 * **Total pages scraped:** 26
-* **Repos found:** 735
-* **Repos filtered out (< 25 stars):** 700
+* **Repos found:** 730
+* **Repos filtered out (< 25 stars):** 695
 * **Total possible repositories:** 4182
-* **Percent processed:** 17.6%
+* **Percent processed:** 17.5%
