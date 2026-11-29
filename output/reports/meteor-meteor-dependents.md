@@ -4,55 +4,54 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| storybookjs | storybook | 91675 | 10582 | [link](https://github.com/storybookjs/storybook) |
-| wekan | wekan | 21174 | 3004 | [link](https://github.com/wekan/wekan) |
-| reactioncommerce | reaction | 12399 | 2165 | [link](https://github.com/reactioncommerce/reaction) |
-| sandstorm-io | sandstorm | 7081 | 715 | [link](https://github.com/sandstorm-io/sandstorm) |
+| storybookjs | storybook | 91763 | 10597 | [link](https://github.com/storybookjs/storybook) |
+| wekan | wekan | 21179 | 3002 | [link](https://github.com/wekan/wekan) |
+| reactioncommerce | reaction | 12395 | 2165 | [link](https://github.com/reactioncommerce/reaction) |
+| sandstorm-io | sandstorm | 7082 | 715 | [link](https://github.com/sandstorm-io/sandstorm) |
 | nosqlclient | nosqlclient | 3460 | 354 | [link](https://github.com/nosqlclient/nosqlclient) |
-| Urigo | angular-meteor | 2331 | 600 | [link](https://github.com/Urigo/angular-meteor) |
-| mozilla | MozDef | 2155 | 321 | [link](https://github.com/mozilla/MozDef) |
+| Urigo | angular-meteor | 2329 | 600 | [link](https://github.com/Urigo/angular-meteor) |
 | issaafalkattan | React-Landing-Page-Template | 1649 | 1199 | [link](https://github.com/issaafalkattan/React-Landing-Page-Template) |
-| steedos | steedos-platform | 1590 | 415 | [link](https://github.com/steedos/steedos-platform) |
-| lume | lume | 1568 | 74 | [link](https://github.com/lume/lume) |
-| DemocracyEarth | wallet | 1510 | 275 | [link](https://github.com/DemocracyEarth/wallet) |
+| lume | lume | 1619 | 79 | [link](https://github.com/lume/lume) |
+| steedos | steedos-platform | 1589 | 415 | [link](https://github.com/steedos/steedos-platform) |
+| DemocracyEarth | wallet | 1511 | 275 | [link](https://github.com/DemocracyEarth/wallet) |
 | Aniket965 | Hello-world | 1430 | 2774 | [link](https://github.com/Aniket965/Hello-world) |
 | Meteor-Community-Packages | meteor-autoform | 1427 | 319 | [link](https://github.com/Meteor-Community-Packages/meteor-autoform) |
 | Meteor-Community-Packages | meteor-collection2 | 1015 | 111 | [link](https://github.com/Meteor-Community-Packages/meteor-collection2) |
 | Meteor-Community-Packages | meteor-simple-schema | 915 | 158 | [link](https://github.com/Meteor-Community-Packages/meteor-simple-schema) |
 | Meteor-Community-Packages | meteor-roles | 913 | 166 | [link](https://github.com/Meteor-Community-Packages/meteor-roles) |
-| meteor-vue | vue-meteor | 883 | 108 | [link](https://github.com/meteor-vue/vue-meteor) |
+| meteor-vue | vue-meteor | 883 | 107 | [link](https://github.com/meteor-vue/vue-meteor) |
 | DiscoverMeteor | Microscope | 871 | 489 | [link](https://github.com/DiscoverMeteor/Microscope) |
 | dtube | dtube | 829 | 197 | [link](https://github.com/dtube/dtube) |
 | aragon | client | 822 | 269 | [link](https://github.com/aragon/client) |
 | matteodem | meteor-boilerplate | 815 | 142 | [link](https://github.com/matteodem/meteor-boilerplate) |
-| botfront | botfront | 805 | 315 | [link](https://github.com/botfront/botfront) |
-| themeteorchef | base | 738 | 252 | [link](https://github.com/themeteorchef/base) |
+| botfront | botfront | 805 | 314 | [link](https://github.com/botfront/botfront) |
+| themeteorchef | base | 738 | 251 | [link](https://github.com/themeteorchef/base) |
 | salimt | Courses- | 716 | 695 | [link](https://github.com/salimt/Courses-) |
-| Azure | static-web-apps-cli | 668 | 156 | [link](https://github.com/Azure/static-web-apps-cli) |
+| Azure | static-web-apps-cli | 668 | 158 | [link](https://github.com/Azure/static-web-apps-cli) |
 | Meteor-Community-Packages | meteor-collection-hooks | 656 | 94 | [link](https://github.com/Meteor-Community-Packages/meteor-collection-hooks) |
-| spencercarli | react-native-meteor-boilerplate | 620 | 131 | [link](https://github.com/spencercarli/react-native-meteor-boilerplate) |
+| spencercarli | react-native-meteor-boilerplate | 620 | 130 | [link](https://github.com/spencercarli/react-native-meteor-boilerplate) |
 | meteor | react-packages | 577 | 165 | [link](https://github.com/meteor/react-packages) |
 | twilio | twilio-video.js | 574 | 215 | [link](https://github.com/twilio/twilio-video.js) |
-| cleverbeagle | pup | 552 | 132 | [link](https://github.com/cleverbeagle/pup) |
+| cleverbeagle | pup | 551 | 132 | [link](https://github.com/cleverbeagle/pup) |
 | meteor | blaze | 543 | 118 | [link](https://github.com/meteor/blaze) |
-| azat-co | react-quickly | 542 | 416 | [link](https://github.com/azat-co/react-quickly) |
+| azat-co | react-quickly | 541 | 416 | [link](https://github.com/azat-co/react-quickly) |
 | meteor | todos | 530 | 353 | [link](https://github.com/meteor/todos) |
 | codebuddies | codebuddies | 522 | 238 | [link](https://github.com/codebuddies/codebuddies) |
-| ThaumRystra | DiceCloud | 517 | 137 | [link](https://github.com/ThaumRystra/DiceCloud) |
+| ThaumRystra | DiceCloud | 521 | 137 | [link](https://github.com/ThaumRystra/DiceCloud) |
 | titraio | titra | 497 | 69 | [link](https://github.com/titraio/titra) |
 | Meteor-Community-Packages | meteor-autocomplete | 349 | 104 | [link](https://github.com/Meteor-Community-Packages/meteor-autocomplete) |
 | meteor | mobile-packages | 336 | 148 | [link](https://github.com/meteor/mobile-packages) |
 | TAPevents | tap-i18n | 325 | 92 | [link](https://github.com/TAPevents/tap-i18n) |
 | kadira-open | kadira-server | 301 | 155 | [link](https://github.com/kadira-open/kadira-server) |
-| akshaykmr | oorja | 287 | 58 | [link](https://github.com/akshaykmr/oorja) |
-| edemaine | coauthor | 283 | 38 | [link](https://github.com/edemaine/coauthor) |
+| akshaykmr | oorja | 287 | 57 | [link](https://github.com/akshaykmr/oorja) |
+| edemaine | coauthor | 284 | 38 | [link](https://github.com/edemaine/coauthor) |
 | wanglian | workbase-server | 282 | 27 | [link](https://github.com/wanglian/workbase-server) |
 | meteor | chromatic | 280 | 17 | [link](https://github.com/meteor/chromatic) |
 | srtucker22 | glipchat | 278 | 69 | [link](https://github.com/srtucker22/glipchat) |
 | disney | meteor-base | 275 | 133 | [link](https://github.com/disney/meteor-base) |
 | ACGN-stock | acgn-stock | 266 | 35 | [link](https://github.com/ACGN-stock/acgn-stock) |
 | SamHatoum | qualityfaster | 262 | 55 | [link](https://github.com/SamHatoum/qualityfaster) |
-| markboard-io | markboard | 245 | 31 | [link](https://github.com/markboard-io/markboard) |
+| markboard-io | markboard | 244 | 31 | [link](https://github.com/markboard-io/markboard) |
 | meteor | meteor-migrations | 243 | 58 | [link](https://github.com/meteor/meteor-migrations) |
 | meteor | simple-todos | 238 | 209 | [link](https://github.com/meteor/simple-todos) |
 | juliancwirko | s-chat-app | 230 | 70 | [link](https://github.com/juliancwirko/s-chat-app) |
@@ -63,14 +62,14 @@
 | fccoelho | Curso_Blockchain | 205 | 54 | [link](https://github.com/fccoelho/Curso_Blockchain) |
 | Urigo | Ionic-MeteorCLI-WhatsApp | 204 | 257 | [link](https://github.com/Urigo/Ionic-MeteorCLI-WhatsApp) |
 | meteor | simple-todos-react | 193 | 168 | [link](https://github.com/meteor/simple-todos-react) |
-| 4minitz | 4minitz | 192 | 64 | [link](https://github.com/4minitz/4minitz) |
+| 4minitz | 4minitz | 193 | 64 | [link](https://github.com/4minitz/4minitz) |
 | StephenGrider | MeteorCasts | 191 | 83 | [link](https://github.com/StephenGrider/MeteorCasts) |
-| NYU-LLM-CTF | NYU_CTF_Bench | 189 | 32 | [link](https://github.com/NYU-LLM-CTF/NYU_CTF_Bench) |
+| NYU-LLM-CTF | NYU_CTF_Bench | 190 | 33 | [link](https://github.com/NYU-LLM-CTF/NYU_CTF_Bench) |
 | fly-apps | dockerfile-node | 187 | 13 | [link](https://github.com/fly-apps/dockerfile-node) |
-| OasisDEX | oasis | 185 | 76 | [link](https://github.com/OasisDEX/oasis) |
+| OasisDEX | oasis | 185 | 75 | [link](https://github.com/OasisDEX/oasis) |
 | leonardoventurini | meteor-devtools-evolved | 177 | 14 | [link](https://github.com/leonardoventurini/meteor-devtools-evolved) |
 | Keplerjs | Kepler | 177 | 43 | [link](https://github.com/Keplerjs/Kepler) |
-| forbole | big-dipper | 175 | 235 | [link](https://github.com/forbole/big-dipper) |
+| forbole | big-dipper | 174 | 235 | [link](https://github.com/forbole/big-dipper) |
 | Urigo | meteor-angular2.0-socially | 170 | 112 | [link](https://github.com/Urigo/meteor-angular2.0-socially) |
 | l3mpire | lemverse | 163 | 39 | [link](https://github.com/l3mpire/lemverse) |
 | steedos | contract | 162 | 71 | [link](https://github.com/steedos/contract) |
@@ -78,9 +77,9 @@
 | Urigo | Ionic2CLI-Meteor-WhatsApp | 161 | 177 | [link](https://github.com/Urigo/Ionic2CLI-Meteor-WhatsApp) |
 | catin-black | meteor-emails | 156 | 30 | [link](https://github.com/catin-black/meteor-emails) |
 | Urigo | meteor-angular-socially | 154 | 141 | [link](https://github.com/Urigo/meteor-angular-socially) |
-| juliancwirko | scotty | 151 | 30 | [link](https://github.com/juliancwirko/scotty) |
+| juliancwirko | scotty | 152 | 30 | [link](https://github.com/juliancwirko/scotty) |
 | focallocal | fl-maps | 149 | 90 | [link](https://github.com/focallocal/fl-maps) |
-| meteor | examples | 144 | 59 | [link](https://github.com/meteor/examples) |
+| meteor | examples | 143 | 59 | [link](https://github.com/meteor/examples) |
 | Openki | Openki | 140 | 29 | [link](https://github.com/Openki/Openki) |
 | leveluptuts | fullstack-graphql-apollo-react-meteor | 140 | 54 | [link](https://github.com/leveluptuts/fullstack-graphql-apollo-react-meteor) |
 | cirosantilli | write-free-science-books-to-get-famous-website | 133 | 17 | [link](https://github.com/cirosantilli/write-free-science-books-to-get-famous-website) |
@@ -93,8 +92,8 @@
 | hagata | 30daysofHelloWorld | 117 | 8 | [link](https://github.com/hagata/30daysofHelloWorld) |
 | simonv3 | quick-survey | 115 | 46 | [link](https://github.com/simonv3/quick-survey) |
 | xcv58 | meteor-collectionapi | 103 | 7 | [link](https://github.com/xcv58/meteor-collectionapi) |
-| billimarie | prosecutor-database | 97 | 90 | [link](https://github.com/billimarie/prosecutor-database) |
 | signmeup | signmeup | 96 | 31 | [link](https://github.com/signmeup/signmeup) |
+| billimarie | prosecutor-database | 96 | 90 | [link](https://github.com/billimarie/prosecutor-database) |
 | fede-rodes | meteor-apollo-starter-kit | 95 | 13 | [link](https://github.com/fede-rodes/meteor-apollo-starter-kit) |
 | crapthings | lodash-form-collector | 94 | 3 | [link](https://github.com/crapthings/lodash-form-collector) |
 | ethereum | ens-registrar-dapp | 93 | 54 | [link](https://github.com/ethereum/ens-registrar-dapp) |
@@ -107,7 +106,7 @@
 | meteor-vue | vue-meteor-demo | 85 | 33 | [link](https://github.com/meteor-vue/vue-meteor-demo) |
 | softwarerero | meteor-accounts-t9n | 84 | 83 | [link](https://github.com/softwarerero/meteor-accounts-t9n) |
 | jcoreio | crater | 82 | 10 | [link](https://github.com/jcoreio/crater) |
-| He3556 | SDR-Detector | 81 | 24 | [link](https://github.com/He3556/SDR-Detector) |
+| He3556 | SDR-Detector | 82 | 24 | [link](https://github.com/He3556/SDR-Detector) |
 | TimBroddin | fruitymaps | 79 | 21 | [link](https://github.com/TimBroddin/fruitymaps) |
 | DAB0mB | ReactNativeMeteorBoilerplate | 78 | 14 | [link](https://github.com/DAB0mB/ReactNativeMeteorBoilerplate) |
 | timothyarmes | ta-meteor-apollo-starter-kit | 75 | 13 | [link](https://github.com/timothyarmes/ta-meteor-apollo-starter-kit) |
@@ -119,8 +118,8 @@
 | Betoken | betoken | 62 | 13 | [link](https://github.com/Betoken/betoken) |
 | DeligenceTechnologies | PanoplyCMS | 62 | 26 | [link](https://github.com/DeligenceTechnologies/PanoplyCMS) |
 | peer | mind | 62 | 12 | [link](https://github.com/peer/mind) |
+| LUMECraft | first-person-shooter | 60 | 12 | [link](https://github.com/LUMECraft/first-person-shooter) |
 | gadicc | meteor-blaze-react-component | 60 | 13 | [link](https://github.com/gadicc/meteor-blaze-react-component) |
-| LUMECraft | first-person-shooter | 59 | 12 | [link](https://github.com/LUMECraft/first-person-shooter) |
 | guillefix | augmath | 58 | 7 | [link](https://github.com/guillefix/augmath) |
 | theQRL | qrl-wallet | 56 | 26 | [link](https://github.com/theQRL/qrl-wallet) |
 | sozialhelden | accessibility-cloud | 55 | 10 | [link](https://github.com/sozialhelden/accessibility-cloud) |
@@ -141,9 +140,9 @@
 | meteor | simple-todos-angular | 49 | 31 | [link](https://github.com/meteor/simple-todos-angular) |
 | topogram | topogram | 48 | 15 | [link](https://github.com/topogram/topogram) |
 | xiangfangsong | myFavorite | 48 | 16 | [link](https://github.com/xiangfangsong/myFavorite) |
-| steedos | creator | 48 | 19 | [link](https://github.com/steedos/creator) |
 | Akryum | kickstart-meteor-vue-huge-app | 48 | 10 | [link](https://github.com/Akryum/kickstart-meteor-vue-huge-app) |
 | fredmaiaarantes | simpletasks | 47 | 28 | [link](https://github.com/fredmaiaarantes/simpletasks) |
+| steedos | creator | 47 | 19 | [link](https://github.com/steedos/creator) |
 | Wicloz | AnimeSentinel | 47 | 26 | [link](https://github.com/Wicloz/AnimeSentinel) |
 | jimmytidey | bibnet-google-scholar-scraper | 47 | 14 | [link](https://github.com/jimmytidey/bibnet-google-scholar-scraper) |
 | bmcgonag | Vector | 46 | 9 | [link](https://github.com/bmcgonag/Vector) |
@@ -202,27 +201,27 @@
 | thm-projects | arsnova.click | 28 | 11 | [link](https://github.com/thm-projects/arsnova.click) |
 | mbanting | meteor-apollo-hello-world | 28 | 7 | [link](https://github.com/mbanting/meteor-apollo-hello-world) |
 | meteor-vue | guide | 28 | 3 | [link](https://github.com/meteor-vue/guide) |
+| qlicker | qlicker | 28 | 9 | [link](https://github.com/qlicker/qlicker) |
 | gowzzz | gonote | 27 | 30 | [link](https://github.com/gowzzz/gonote) |
 | wreiske | asteriskmonitor | 27 | 15 | [link](https://github.com/wreiske/asteriskmonitor) |
 | timdelange | fuel_distribution_server | 27 | 12 | [link](https://github.com/timdelange/fuel_distribution_server) |
 | alenros | fake-artist | 27 | 10 | [link](https://github.com/alenros/fake-artist) |
 | alexsicart | Create-React-Meteor-App | 27 | 6 | [link](https://github.com/alexsicart/Create-React-Meteor-App) |
 | nelhage | crossme | 27 | 9 | [link](https://github.com/nelhage/crossme) |
-| qlicker | qlicker | 27 | 8 | [link](https://github.com/qlicker/qlicker) |
-| Pylons-tech | pylons | 26 | 129 | [link](https://github.com/Pylons-tech/pylons) |
+| Pylons-tech | pylons | 26 | 128 | [link](https://github.com/Pylons-tech/pylons) |
 | quavedev | meteor-template | 26 | 5 | [link](https://github.com/quavedev/meteor-template) |
 | ICTU | docker-dashboard | 26 | 6 | [link](https://github.com/ICTU/docker-dashboard) |
-| deathandmayhem | jolly-roger | 26 | 14 | [link](https://github.com/deathandmayhem/jolly-roger) |
+| deathandmayhem | jolly-roger | 26 | 15 | [link](https://github.com/deathandmayhem/jolly-roger) |
 | chenfengyanyu | my-web-accumulation | 26 | 12 | [link](https://github.com/chenfengyanyu/my-web-accumulation) |
 | kokjinsam | meteor-1.3-todo | 26 | 2 | [link](https://github.com/kokjinsam/meteor-1.3-todo) |
-| AdrianKrebs | chatbot-bootstrap | 26 | 12 | [link](https://github.com/AdrianKrebs/chatbot-bootstrap) |
 | MeteorKits | starter-kit-react | 26 | 2 | [link](https://github.com/MeteorKits/starter-kit-react) |
 | Akryum | meteor-socket-io | 25 | 7 | [link](https://github.com/Akryum/meteor-socket-io) |
+| AdrianKrebs | chatbot-bootstrap | 25 | 12 | [link](https://github.com/AdrianKrebs/chatbot-bootstrap) |
 
 ---
-* **Last scrape:** 2026-11-22T06:03:31.048Z
-* **Total pages scraped:** 208
-* **Repos found:** 6091
-* **Repos filtered out (< 25 stars):** 5877
-* **Total possible repositories:** 50356
+* **Last scrape:** 2026-11-29T06:45:00.588Z
+* **Total pages scraped:** 207
+* **Repos found:** 6073
+* **Repos filtered out (< 25 stars):** 5860
+* **Total possible repositories:** 50359
 * **Percent processed:** 12.1%
