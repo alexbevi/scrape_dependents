@@ -5,7 +5,7 @@
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
 | pd4d10 | unpub | 483 | 157 | [link](https://github.com/pd4d10/unpub) |
-| Jaguar-dart | jaguar | 468 | 31 | [link](https://github.com/Jaguar-dart/jaguar) |
+| Jaguar-dart | jaguar | 468 | 30 | [link](https://github.com/Jaguar-dart/jaguar) |
 | vania-dart | framework | 253 | 22 | [link](https://github.com/vania-dart/framework) |
 | dart-backend | angel | 178 | 23 | [link](https://github.com/dart-backend/angel) |
 | Jaguar-dart | jaguar_serializer | 171 | 34 | [link](https://github.com/Jaguar-dart/jaguar_serializer) |
@@ -13,7 +13,7 @@
 | rgroult | MobDistTool | 94 | 20 | [link](https://github.com/rgroult/MobDistTool) |
 | vedfi | mondroid | 90 | 11 | [link](https://github.com/vedfi/mondroid) |
 | angel-example | flutter | 77 | 23 | [link](https://github.com/angel-example/flutter) |
-| aortem | dartstream | 64 | 72 | [link](https://github.com/aortem/dartstream) |
+| aortem | dartstream | 64 | 71 | [link](https://github.com/aortem/dartstream) |
 | Scorpiion | vane | 61 | 11 | [link](https://github.com/Scorpiion/vane) |
 | sdeleuze | opensnap-polymer | 37 | 5 | [link](https://github.com/sdeleuze/opensnap-polymer) |
 | martin-robert-fink | oauth_server_demo | 35 | 5 | [link](https://github.com/martin-robert-fink/oauth_server_demo) |
@@ -23,9 +23,9 @@
 | graphicbeacon | dart_spa_boilerplate | 25 | 7 | [link](https://github.com/graphicbeacon/dart_spa_boilerplate) |
 
 ---
-* **Last scrape:** 2026-11-29T07:40:15.350Z
-* **Total pages scraped:** 52
-* **Repos found:** 1526
-* **Repos filtered out (< 25 stars):** 1509
+* **Last scrape:** 2026-12-06T07:20:24.967Z
+* **Total pages scraped:** 51
+* **Repos found:** 1516
+* **Repos filtered out (< 25 stars):** 1499
 * **Total possible repositories:** 5681
-* **Percent processed:** 26.9%
+* **Percent processed:** 26.7%
