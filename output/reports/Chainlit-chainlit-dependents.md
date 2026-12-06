@@ -7,7 +7,7 @@
 | Chainlit | cookbook | 1432 | 437 | [link](https://github.com/Chainlit/cookbook) |
 
 ---
-* **Last scrape:** 2026-11-29T08:31:09.593Z
+* **Last scrape:** 2026-12-06T07:49:08.348Z
 * **Total pages scraped:** 5
 * **Repos found:** 133
 * **Repos filtered out (< 25 stars):** 132
