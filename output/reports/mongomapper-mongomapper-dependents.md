@@ -4,14 +4,14 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| public-activity | public_activity | 2987 | 328 | [link](https://github.com/public-activity/public_activity) |
-| DatabaseCleaner | database_cleaner | 2962 | 485 | [link](https://github.com/DatabaseCleaner/database_cleaner) |
+| public-activity | public_activity | 2986 | 328 | [link](https://github.com/public-activity/public_activity) |
+| DatabaseCleaner | database_cleaner | 2960 | 485 | [link](https://github.com/DatabaseCleaner/database_cleaner) |
 | maccman | abba | 1350 | 70 | [link](https://github.com/maccman/abba) |
 | crowdint | rails3-jquery-autocomplete | 907 | 357 | [link](https://github.com/crowdint/rails3-jquery-autocomplete) |
-| nasser | --- | 802 | 84 | [link](https://github.com/nasser/---) |
+| nasser | --- | 804 | 84 | [link](https://github.com/nasser/---) |
 | hotsh | rstat.us | 711 | 211 | [link](https://github.com/hotsh/rstat.us) |
-| omniauth | omniauth-identity | 363 | 98 | [link](https://github.com/omniauth/omniauth-identity) |
-| 0x000NULL | CSSR | 357 | 118 | [link](https://github.com/0x000NULL/CSSR) |
+| omniauth | omniauth-identity | 364 | 98 | [link](https://github.com/omniauth/omniauth-identity) |
+| 0x000NULL | CSSR | 359 | 118 | [link](https://github.com/0x000NULL/CSSR) |
 | opengovernment | opengovernment | 308 | 231 | [link](https://github.com/opengovernment/opengovernment) |
 | stripe-archive | gaps | 285 | 37 | [link](https://github.com/stripe-archive/gaps) |
 | jeffkreeftmeijer | navvy | 211 | 21 | [link](https://github.com/jeffkreeftmeijer/navvy) |
@@ -49,8 +49,8 @@
 | MLH | mlh-no-light | 33 | 25 | [link](https://github.com/MLH/mlh-no-light) |
 | ramdiv | mongo_mapper_acts_as_tree | 31 | 30 | [link](https://github.com/ramdiv/mongo_mapper_acts_as_tree) |
 | obfuscurity | lipstick | 29 | 2 | [link](https://github.com/obfuscurity/lipstick) |
-| yalcin | ruby-imdb | 28 | 9 | [link](https://github.com/yalcin/ruby-imdb) |
 | lastomato | mongo_followable | 28 | 10 | [link](https://github.com/lastomato/mongo_followable) |
+| yalcin | ruby-imdb | 27 | 9 | [link](https://github.com/yalcin/ruby-imdb) |
 | sunlightlabs | poligraft | 26 | 2 | [link](https://github.com/sunlightlabs/poligraft) |
 | dcu | mongomapper_ext | 26 | 4 | [link](https://github.com/dcu/mongomapper_ext) |
 | logankoester | errship | 26 | 5 | [link](https://github.com/logankoester/errship) |
@@ -59,9 +59,9 @@
 | djsun | sinatra_resource | 25 | 2 | [link](https://github.com/djsun/sinatra_resource) |
 
 ---
-* **Last scrape:** 2026-11-29T07:10:59.615Z
-* **Total pages scraped:** 17
-* **Repos found:** 449
-* **Repos filtered out (< 25 stars):** 396
-* **Total possible repositories:** 2818
-* **Percent processed:** 15.9%
+* **Last scrape:** 2026-12-06T07:02:26.877Z
+* **Total pages scraped:** 18
+* **Repos found:** 451
+* **Repos filtered out (< 25 stars):** 398
+* **Total possible repositories:** 2820
+* **Percent processed:** 16.0%
