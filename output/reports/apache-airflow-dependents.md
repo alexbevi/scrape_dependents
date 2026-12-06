@@ -4,12 +4,12 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| HIDORAKAI002 | ai-workspace-archive | 39 | 12 | [link](https://github.com/HIDORAKAI002/ai-workspace-archive) |
+| HIDORAKAI002 | ai-workspace-archive | 40 | 12 | [link](https://github.com/HIDORAKAI002/ai-workspace-archive) |
 
 ---
-* **Last scrape:** 2026-11-29T07:53:26.377Z
+* **Last scrape:** 2026-12-06T07:33:08.892Z
 * **Total pages scraped:** 2
-* **Repos found:** 34
-* **Repos filtered out (< 25 stars):** 33
-* **Total possible repositories:** 42
-* **Percent processed:** 81.0%
+* **Repos found:** 35
+* **Repos filtered out (< 25 stars):** 34
+* **Total possible repositories:** 43
+* **Percent processed:** 81.4%
