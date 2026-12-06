@@ -4,13 +4,13 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| OpenSignLabs | OpenSign | 7363 | 874 | [link](https://github.com/OpenSignLabs/OpenSign) |
-| parse-community | parse-dashboard | 3810 | 1410 | [link](https://github.com/parse-community/parse-dashboard) |
-| parse-community | parse-server-example | 1899 | 5248 | [link](https://github.com/parse-community/parse-server-example) |
-| parse-community | Parse-SDK-JS | 1341 | 600 | [link](https://github.com/parse-community/Parse-SDK-JS) |
-| Eleven-Trading | TradeNote | 987 | 290 | [link](https://github.com/Eleven-Trading/TradeNote) |
+| OpenSignLabs | OpenSign | 7390 | 879 | [link](https://github.com/OpenSignLabs/OpenSign) |
+| parse-community | parse-dashboard | 3808 | 1410 | [link](https://github.com/parse-community/parse-dashboard) |
+| parse-community | parse-server-example | 1900 | 5243 | [link](https://github.com/parse-community/parse-server-example) |
+| parse-community | Parse-SDK-JS | 1341 | 599 | [link](https://github.com/parse-community/Parse-SDK-JS) |
+| Eleven-Trading | TradeNote | 989 | 291 | [link](https://github.com/Eleven-Trading/TradeNote) |
 | parse-community | parse-php-sdk | 807 | 343 | [link](https://github.com/parse-community/parse-php-sdk) |
-| yongjhih | docker-parse-server | 472 | 159 | [link](https://github.com/yongjhih/docker-parse-server) |
+| yongjhih | docker-parse-server | 471 | 160 | [link](https://github.com/yongjhih/docker-parse-server) |
 | elrumo | icon-brew | 324 | 7 | [link](https://github.com/elrumo/icon-brew) |
 | shiki | kaiseki | 222 | 41 | [link](https://github.com/shiki/kaiseki) |
 | bakery | todomvc-react-native | 150 | 33 | [link](https://github.com/bakery/todomvc-react-native) |
@@ -18,7 +18,7 @@
 | bakery | baker | 105 | 17 | [link](https://github.com/bakery/baker) |
 | ReactWindows | f8app | 87 | 15 | [link](https://github.com/ReactWindows/f8app) |
 | parse-community | parse-server-s3-adapter | 80 | 86 | [link](https://github.com/parse-community/parse-server-s3-adapter) |
-| SashiDo | content-moderation-image-api | 77 | 22 | [link](https://github.com/SashiDo/content-moderation-image-api) |
+| SashiDo | content-moderation-image-api | 77 | 21 | [link](https://github.com/SashiDo/content-moderation-image-api) |
 | parse-community | parse-react | 76 | 30 | [link](https://github.com/parse-community/parse-react) |
 | GoPlan-Finance | goplan-app | 75 | 15 | [link](https://github.com/GoPlan-Finance/goplan-app) |
 | awesome-startup | docker-compose | 65 | 9 | [link](https://github.com/awesome-startup/docker-compose) |
@@ -41,9 +41,9 @@
 | UWSysLab | diamond | 27 | 3 | [link](https://github.com/UWSysLab/diamond) |
 
 ---
-* **Last scrape:** 2026-11-29T08:59:18.353Z
+* **Last scrape:** 2026-12-06T08:12:47.410Z
 * **Total pages scraped:** 26
-* **Repos found:** 730
-* **Repos filtered out (< 25 stars):** 695
-* **Total possible repositories:** 4182
+* **Repos found:** 731
+* **Repos filtered out (< 25 stars):** 696
+* **Total possible repositories:** 4183
 * **Percent processed:** 17.5%
