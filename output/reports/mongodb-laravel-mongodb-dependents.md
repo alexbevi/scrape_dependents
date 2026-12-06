@@ -5,8 +5,8 @@
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
 | illacceptanything | illacceptanything | 1960 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
-| lxerxa | actionview | 1805 | 365 | [link](https://github.com/lxerxa/actionview) |
-| doubleleft | hook | 770 | 79 | [link](https://github.com/doubleleft/hook) |
+| lxerxa | actionview | 1805 | 364 | [link](https://github.com/lxerxa/actionview) |
+| doubleleft | hook | 769 | 79 | [link](https://github.com/doubleleft/hook) |
 | jikan-me | jikan-rest | 571 | 301 | [link](https://github.com/jikan-me/jikan-rest) |
 | jiannei | lumen-api-starter | 350 | 54 | [link](https://github.com/jiannei/lumen-api-starter) |
 | GordonChen13 | jianzhi-v2 | 321 | 81 | [link](https://github.com/GordonChen13/jianzhi-v2) |
@@ -14,11 +14,11 @@
 | danielme85 | laravel-log-to-db | 133 | 28 | [link](https://github.com/danielme85/laravel-log-to-db) |
 | purocean | laravel-template | 124 | 36 | [link](https://github.com/purocean/laravel-template) |
 | mostafamaklad | laravel-permission-mongodb | 110 | 82 | [link](https://github.com/mostafamaklad/laravel-permission-mongodb) |
-| jiannei | laravel-api-starter | 105 | 25 | [link](https://github.com/jiannei/laravel-api-starter) |
+| jiannei | laravel-api-starter | 104 | 25 | [link](https://github.com/jiannei/laravel-api-starter) |
 | Nebo15 | gandalf.api | 103 | 46 | [link](https://github.com/Nebo15/gandalf.api) |
 | hoangsonww | Moodify-Emotion-Music-App | 83 | 23 | [link](https://github.com/hoangsonww/Moodify-Emotion-Music-App) |
 | jenssegers | laravel-mongodb-session | 75 | 27 | [link](https://github.com/jenssegers/laravel-mongodb-session) |
-| 233sec | laravel-src | 68 | 31 | [link](https://github.com/233sec/laravel-src) |
+| 233sec | laravel-src | 68 | 30 | [link](https://github.com/233sec/laravel-src) |
 | merlosy | laravel-restful-api-starter | 68 | 16 | [link](https://github.com/merlosy/laravel-restful-api-starter) |
 | huijimuhe | monolog-web | 67 | 48 | [link](https://github.com/huijimuhe/monolog-web) |
 | designmynight | laravel-mongodb-passport | 66 | 76 | [link](https://github.com/designmynight/laravel-mongodb-passport) |
@@ -30,15 +30,15 @@
 | andrewthong | covid19tracker-api | 37 | 5 | [link](https://github.com/andrewthong/covid19tracker-api) |
 | aut-ce | Graduation | 34 | 0 | [link](https://github.com/aut-ce/Graduation) |
 | LibreClass | libreclass | 32 | 18 | [link](https://github.com/LibreClass/libreclass) |
-| FogosPT | fogosapi | 30 | 8 | [link](https://github.com/FogosPT/fogosapi) |
+| FogosPT | fogosapi | 30 | 9 | [link](https://github.com/FogosPT/fogosapi) |
 | huijimuhe | lottery-web | 29 | 16 | [link](https://github.com/huijimuhe/lottery-web) |
 | PacktPublishing | Mastering-MongoDB-6.x | 28 | 10 | [link](https://github.com/PacktPublishing/Mastering-MongoDB-6.x) |
 | rajneeshXpandey | B.Tech-NIT-Trichy-CSE-23 | 25 | 6 | [link](https://github.com/rajneeshXpandey/B.Tech-NIT-Trichy-CSE-23) |
 
 ---
-* **Last scrape:** 2026-11-29T07:45:10.678Z
+* **Last scrape:** 2026-12-06T07:23:42.593Z
 * **Total pages scraped:** 61
-* **Repos found:** 1795
-* **Repos filtered out (< 25 stars):** 1765
-* **Total possible repositories:** 9372
-* **Percent processed:** 19.2%
+* **Repos found:** 1786
+* **Repos filtered out (< 25 stars):** 1756
+* **Total possible repositories:** 9375
+* **Percent processed:** 19.1%
