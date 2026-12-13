@@ -23,9 +23,9 @@
 | graphicbeacon | dart_spa_boilerplate | 25 | 7 | [link](https://github.com/graphicbeacon/dart_spa_boilerplate) |
 
 ---
-* **Last scrape:** 2026-12-06T07:20:24.967Z
+* **Last scrape:** 2026-12-13T13:41:20.723Z
 * **Total pages scraped:** 51
-* **Repos found:** 1516
-* **Repos filtered out (< 25 stars):** 1499
-* **Total possible repositories:** 5681
-* **Percent processed:** 26.7%
+* **Repos found:** 1506
+* **Repos filtered out (< 25 stars):** 1489
+* **Total possible repositories:** 5683
+* **Percent processed:** 26.5%
