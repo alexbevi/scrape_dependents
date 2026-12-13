@@ -4,80 +4,80 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| appwrite | appwrite | 58890 | 5924 | [link](https://github.com/appwrite/appwrite) |
-| symfony | symfony | 31534 | 9981 | [link](https://github.com/symfony/symfony) |
-| Seldaek | monolog | 21395 | 1921 | [link](https://github.com/Seldaek/monolog) |
-| thephpleague | flysystem | 13595 | 869 | [link](https://github.com/thephpleague/flysystem) |
-| doctrine | cache | 7844 | 210 | [link](https://github.com/doctrine/cache) |
-| moodle | moodle | 7688 | 7724 | [link](https://github.com/moodle/moodle) |
-| mongodb | laravel-mongodb | 7057 | 1430 | [link](https://github.com/mongodb/laravel-mongodb) |
-| agentejo | cockpit | 5391 | 510 | [link](https://github.com/agentejo/cockpit) |
-| bshaffer | oauth2-server-php | 3261 | 934 | [link](https://github.com/bshaffer/oauth2-server-php) |
-| David-Crty | databasement | 2648 | 304 | [link](https://github.com/David-Crty/databasement) |
-| KnpLabs | Gaufrette | 2463 | 351 | [link](https://github.com/KnpLabs/Gaufrette) |
-| TruCopilot | phpfastcache | 2406 | 442 | [link](https://github.com/TruCopilot/phpfastcache) |
-| php-enqueue | enqueue-dev | 2221 | 426 | [link](https://github.com/php-enqueue/enqueue-dev) |
-| neuron-core | neuron-ai | 2192 | 261 | [link](https://github.com/neuron-core/neuron-ai) |
-| illacceptanything | illacceptanything | 1960 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
-| lxerxa | actionview | 1805 | 364 | [link](https://github.com/lxerxa/actionview) |
-| dreamfactorysoftware | dreamfactory | 1793 | 352 | [link](https://github.com/dreamfactorysoftware/dreamfactory) |
-| LLPhant | LLPhant | 1719 | 189 | [link](https://github.com/LLPhant/LLPhant) |
-| perftools | xhgui | 1685 | 338 | [link](https://github.com/perftools/xhgui) |
-| ipfspics | ipfspics-server | 1115 | 106 | [link](https://github.com/ipfspics/ipfspics-server) |
-| doctrine | mongodb-odm | 1097 | 510 | [link](https://github.com/doctrine/mongodb-odm) |
-| laynefyc | xhgui-branch | 890 | 119 | [link](https://github.com/laynefyc/xhgui-branch) |
-| Cocolabs-SAS | cocorico | 873 | 588 | [link](https://github.com/Cocolabs-SAS/cocorico) |
-| mongodb | docs | 781 | 1696 | [link](https://github.com/mongodb/docs) |
-| Cockpit-HQ | Cockpit | 765 | 85 | [link](https://github.com/Cockpit-HQ/Cockpit) |
-| markitosgv | JWTRefreshTokenBundle | 714 | 175 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
-| jikan-me | jikan-rest | 571 | 301 | [link](https://github.com/jikan-me/jikan-rest) |
-| DataDog | dd-trace-php | 560 | 192 | [link](https://github.com/DataDog/dd-trace-php) |
-| xibosignage | xibo-cms | 523 | 370 | [link](https://github.com/xibosignage/xibo-cms) |
-| riclolsen | json-scada | 521 | 143 | [link](https://github.com/riclolsen/json-scada) |
+| appwrite | appwrite | 58885 | 5963 | [link](https://github.com/appwrite/appwrite) |
+| symfony | symfony | 31465 | 10000 | [link](https://github.com/symfony/symfony) |
+| Seldaek | monolog | 21391 | 1925 | [link](https://github.com/Seldaek/monolog) |
+| thephpleague | flysystem | 13592 | 872 | [link](https://github.com/thephpleague/flysystem) |
+| doctrine | cache | 7843 | 210 | [link](https://github.com/doctrine/cache) |
+| moodle | moodle | 7712 | 7722 | [link](https://github.com/moodle/moodle) |
+| mongodb | laravel-mongodb | 7055 | 1431 | [link](https://github.com/mongodb/laravel-mongodb) |
+| agentejo | cockpit | 5392 | 509 | [link](https://github.com/agentejo/cockpit) |
+| bshaffer | oauth2-server-php | 3260 | 935 | [link](https://github.com/bshaffer/oauth2-server-php) |
+| David-Crty | databasement | 2657 | 301 | [link](https://github.com/David-Crty/databasement) |
+| KnpLabs | Gaufrette | 2462 | 350 | [link](https://github.com/KnpLabs/Gaufrette) |
+| TruCopilot | phpfastcache | 2407 | 444 | [link](https://github.com/TruCopilot/phpfastcache) |
+| php-enqueue | enqueue-dev | 2222 | 426 | [link](https://github.com/php-enqueue/enqueue-dev) |
+| neuron-core | neuron-ai | 2203 | 262 | [link](https://github.com/neuron-core/neuron-ai) |
+| illacceptanything | illacceptanything | 1961 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
+| lxerxa | actionview | 1804 | 364 | [link](https://github.com/lxerxa/actionview) |
+| dreamfactorysoftware | dreamfactory | 1793 | 351 | [link](https://github.com/dreamfactorysoftware/dreamfactory) |
+| LLPhant | LLPhant | 1719 | 191 | [link](https://github.com/LLPhant/LLPhant) |
+| perftools | xhgui | 1686 | 337 | [link](https://github.com/perftools/xhgui) |
+| ipfspics | ipfspics-server | 1116 | 106 | [link](https://github.com/ipfspics/ipfspics-server) |
+| doctrine | mongodb-odm | 1096 | 511 | [link](https://github.com/doctrine/mongodb-odm) |
+| laynefyc | xhgui-branch | 889 | 118 | [link](https://github.com/laynefyc/xhgui-branch) |
+| Cocolabs-SAS | cocorico | 874 | 588 | [link](https://github.com/Cocolabs-SAS/cocorico) |
+| mongodb | docs | 781 | 1697 | [link](https://github.com/mongodb/docs) |
+| Cockpit-HQ | Cockpit | 764 | 84 | [link](https://github.com/Cockpit-HQ/Cockpit) |
+| markitosgv | JWTRefreshTokenBundle | 715 | 177 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
+| jikan-me | jikan-rest | 571 | 302 | [link](https://github.com/jikan-me/jikan-rest) |
+| DataDog | dd-trace-php | 560 | 193 | [link](https://github.com/DataDog/dd-trace-php) |
+| riclolsen | json-scada | 529 | 144 | [link](https://github.com/riclolsen/json-scada) |
+| xibosignage | xibo-cms | 527 | 371 | [link](https://github.com/xibosignage/xibo-cms) |
 | jdorn | php-reports | 482 | 229 | [link](https://github.com/jdorn/php-reports) |
 | c9s | maghead | 473 | 25 | [link](https://github.com/c9s/maghead) |
 | alcaeus | mongo-php-adapter | 464 | 128 | [link](https://github.com/alcaeus/mongo-php-adapter) |
-| lexik | LexikTranslationBundle | 437 | 258 | [link](https://github.com/lexik/LexikTranslationBundle) |
+| lexik | LexikTranslationBundle | 436 | 258 | [link](https://github.com/lexik/LexikTranslationBundle) |
 | jiannei | lumen-api-starter | 350 | 54 | [link](https://github.com/jiannei/lumen-api-starter) |
 | ice | framework | 348 | 39 | [link](https://github.com/ice/framework) |
 | aternosorg | mclogs | 336 | 57 | [link](https://github.com/aternosorg/mclogs) |
 | imbo | imbo | 333 | 45 | [link](https://github.com/imbo/imbo) |
-| unacms | UNA | 330 | 183 | [link](https://github.com/unacms/UNA) |
-| appwrite | sdk-generator | 328 | 214 | [link](https://github.com/appwrite/sdk-generator) |
+| unacms | UNA | 330 | 185 | [link](https://github.com/unacms/UNA) |
+| appwrite | sdk-generator | 328 | 215 | [link](https://github.com/appwrite/sdk-generator) |
 | GordonChen13 | jianzhi-v2 | 321 | 81 | [link](https://github.com/GordonChen13/jianzhi-v2) |
-| zKillboard | zKillboard | 316 | 83 | [link](https://github.com/zKillboard/zKillboard) |
-| omines | datatables-bundle | 285 | 116 | [link](https://github.com/omines/datatables-bundle) |
+| zKillboard | zKillboard | 316 | 86 | [link](https://github.com/zKillboard/zKillboard) |
+| omines | datatables-bundle | 284 | 116 | [link](https://github.com/omines/datatables-bundle) |
 | pinpoint-apm | pinpoint-c-agent | 272 | 80 | [link](https://github.com/pinpoint-apm/pinpoint-c-agent) |
 | php-cache | cache | 266 | 79 | [link](https://github.com/php-cache/cache) |
-| MythicalLTD | FeatherPanel | 257 | 41 | [link](https://github.com/MythicalLTD/FeatherPanel) |
-| swoole | library | 253 | 60 | [link](https://github.com/swoole/library) |
-| pi-engine | pi | 248 | 120 | [link](https://github.com/pi-engine/pi) |
+| MythicalLTD | FeatherPanel | 264 | 43 | [link](https://github.com/MythicalLTD/FeatherPanel) |
+| swoole | library | 254 | 60 | [link](https://github.com/swoole/library) |
+| pi-engine | pi | 250 | 120 | [link](https://github.com/pi-engine/pi) |
 | flowjs | flow-php-server | 243 | 41 | [link](https://github.com/flowjs/flow-php-server) |
 | leroy-merlin-br | mongolid-laravel | 235 | 38 | [link](https://github.com/leroy-merlin-br/mongolid-laravel) |
 | mjphaynes | php-resque | 224 | 46 | [link](https://github.com/mjphaynes/php-resque) |
-| durable-workflow | waterline | 205 | 19 | [link](https://github.com/durable-workflow/waterline) |
+| durable-workflow | waterline | 206 | 19 | [link](https://github.com/durable-workflow/waterline) |
 | Minds | engine | 205 | 92 | [link](https://github.com/Minds/engine) |
 | doctrine | KeyValueStore | 199 | 55 | [link](https://github.com/doctrine/KeyValueStore) |
 | TheBigBrainsCompany | TbbcMoneyBundle | 197 | 77 | [link](https://github.com/TheBigBrainsCompany/TbbcMoneyBundle) |
-| iomad | iomad | 190 | 260 | [link](https://github.com/iomad/iomad) |
-| rodrigorodrigues | microservices-design-patterns | 189 | 70 | [link](https://github.com/rodrigorodrigues/microservices-design-patterns) |
+| iomad | iomad | 191 | 262 | [link](https://github.com/iomad/iomad) |
+| rodrigorodrigues | microservices-design-patterns | 190 | 70 | [link](https://github.com/rodrigorodrigues/microservices-design-patterns) |
 | jmikola | mongoqp | 169 | 20 | [link](https://github.com/jmikola/mongoqp) |
 | eventum | eventum | 162 | 55 | [link](https://github.com/eventum/eventum) |
-| SamuelTallet | MongoDB-PHP-GUI | 147 | 37 | [link](https://github.com/SamuelTallet/MongoDB-PHP-GUI) |
-| iamfarhad | laravel-audit-log | 137 | 8 | [link](https://github.com/iamfarhad/laravel-audit-log) |
+| SamuelTallet | MongoDB-PHP-GUI | 146 | 37 | [link](https://github.com/SamuelTallet/MongoDB-PHP-GUI) |
+| iamfarhad | laravel-audit-log | 138 | 8 | [link](https://github.com/iamfarhad/laravel-audit-log) |
 | desarrolla2 | Cache | 134 | 37 | [link](https://github.com/desarrolla2/Cache) |
 | BillRun | system | 133 | 79 | [link](https://github.com/BillRun/system) |
 | cross-solution | YAWIK | 132 | 65 | [link](https://github.com/cross-solution/YAWIK) |
-| drshahizan | special-topic-data-engineering | 130 | 81 | [link](https://github.com/drshahizan/special-topic-data-engineering) |
 | codex-team | capella | 130 | 23 | [link](https://github.com/codex-team/capella) |
+| drshahizan | special-topic-data-engineering | 129 | 81 | [link](https://github.com/drshahizan/special-topic-data-engineering) |
 | webmozart | key-value-store | 124 | 18 | [link](https://github.com/webmozart/key-value-store) |
 | purocean | laravel-template | 124 | 36 | [link](https://github.com/purocean/laravel-template) |
-| Interfacelab | ilab-media-tools | 123 | 49 | [link](https://github.com/Interfacelab/ilab-media-tools) |
+| Interfacelab | ilab-media-tools | 123 | 50 | [link](https://github.com/Interfacelab/ilab-media-tools) |
 | chadicus | slim-oauth2 | 123 | 19 | [link](https://github.com/chadicus/slim-oauth2) |
 | Plancke | hypixel-php | 122 | 33 | [link](https://github.com/Plancke/hypixel-php) |
 | dewanakl | undangan-api | 121 | 143 | [link](https://github.com/dewanakl/undangan-api) |
 | open-telemetry | opentelemetry-php-contrib | 121 | 154 | [link](https://github.com/open-telemetry/opentelemetry-php-contrib) |
-| Payum | PayumServer | 120 | 31 | [link](https://github.com/Payum/PayumServer) |
+| Payum | PayumServer | 118 | 31 | [link](https://github.com/Payum/PayumServer) |
 | leroy-merlin-br | mongolid | 112 | 24 | [link](https://github.com/leroy-merlin-br/mongolid) |
 | zhaohehe | swoole-tadpole | 111 | 14 | [link](https://github.com/zhaohehe/swoole-tadpole) |
 | ubccr | xdmod | 105 | 79 | [link](https://github.com/ubccr/xdmod) |
@@ -85,10 +85,10 @@
 | webiny | Framework | 103 | 10 | [link](https://github.com/webiny/Framework) |
 | Nebo15 | gandalf.api | 103 | 46 | [link](https://github.com/Nebo15/gandalf.api) |
 | zhaohehe | real-time-pad | 102 | 14 | [link](https://github.com/zhaohehe/real-time-pad) |
-| flat3 | lodata | 101 | 35 | [link](https://github.com/flat3/lodata) |
+| flat3 | lodata | 101 | 34 | [link](https://github.com/flat3/lodata) |
 | agentejo | copilot | 101 | 15 | [link](https://github.com/agentejo/copilot) |
+| laminas | laminas-session | 89 | 41 | [link](https://github.com/laminas/laminas-session) |
 | neam | docker-stack | 88 | 6 | [link](https://github.com/neam/docker-stack) |
-| laminas | laminas-session | 87 | 40 | [link](https://github.com/laminas/laminas-session) |
 | formapro | yadm | 84 | 6 | [link](https://github.com/formapro/yadm) |
 | prosembler | nitro-porter | 83 | 11 | [link](https://github.com/prosembler/nitro-porter) |
 | Terraform-GUI | terraform-gui | 72 | 14 | [link](https://github.com/Terraform-GUI/terraform-gui) |
@@ -99,7 +99,7 @@
 | pumukit | PuMuKIT | 60 | 14 | [link](https://github.com/pumukit/PuMuKIT) |
 | renan-taranto | cqrs-event-sourcing-example | 59 | 7 | [link](https://github.com/renan-taranto/cqrs-event-sourcing-example) |
 | anyx | LoginGateBundle | 59 | 22 | [link](https://github.com/anyx/LoginGateBundle) |
-| apioo | fusio-docker | 58 | 45 | [link](https://github.com/apioo/fusio-docker) |
+| apioo | fusio-docker | 58 | 44 | [link](https://github.com/apioo/fusio-docker) |
 | ttimot24 | horizont-cms | 57 | 19 | [link](https://github.com/ttimot24/horizont-cms) |
 | OSIRIS-Solutions | osiris | 57 | 17 | [link](https://github.com/OSIRIS-Solutions/osiris) |
 | ihsn | nada | 55 | 22 | [link](https://github.com/ihsn/nada) |
@@ -109,8 +109,8 @@
 | piordev555 | runeruby-casino | 50 | 24 | [link](https://github.com/piordev555/runeruby-casino) |
 | NatLibFi | RecordManager | 50 | 33 | [link](https://github.com/NatLibFi/RecordManager) |
 | teamdeeson | warden | 50 | 18 | [link](https://github.com/teamdeeson/warden) |
-| SIMITGROUP | phpjasperxml | 49 | 47 | [link](https://github.com/SIMITGROUP/phpjasperxml) |
 | elcobvg | lumen-realworld-example-app | 49 | 27 | [link](https://github.com/elcobvg/lumen-realworld-example-app) |
+| SIMITGROUP | phpjasperxml | 48 | 47 | [link](https://github.com/SIMITGROUP/phpjasperxml) |
 | sillsdev | web-languageforge | 47 | 29 | [link](https://github.com/sillsdev/web-languageforge) |
 | traderinteractive | mongo-queue-php | 46 | 23 | [link](https://github.com/traderinteractive/mongo-queue-php) |
 | pixelhumain | GoGoCarto | 44 | 8 | [link](https://github.com/pixelhumain/GoGoCarto) |
@@ -119,8 +119,8 @@
 | zendframework | zend-session | 40 | 57 | [link](https://github.com/zendframework/zend-session) |
 | facile-it | mongodb-bundle | 38 | 23 | [link](https://github.com/facile-it/mongodb-bundle) |
 | frmichel | sparql-micro-service | 38 | 9 | [link](https://github.com/frmichel/sparql-micro-service) |
+| BobLiu0518 | BLBot | 37 | 6 | [link](https://github.com/BobLiu0518/BLBot) |
 | andrewthong | covid19tracker-api | 37 | 5 | [link](https://github.com/andrewthong/covid19tracker-api) |
-| BobLiu0518 | BLBot | 36 | 6 | [link](https://github.com/BobLiu0518/BLBot) |
 | thecodingmachine | packanalyst | 36 | 4 | [link](https://github.com/thecodingmachine/packanalyst) |
 | botilka | botilka | 35 | 4 | [link](https://github.com/botilka/botilka) |
 | SeetaFaceEnv | SeetaFaceApps | 35 | 18 | [link](https://github.com/SeetaFaceEnv/SeetaFaceApps) |
@@ -143,7 +143,7 @@
 | guham | symfony-docker | 29 | 14 | [link](https://github.com/guham/symfony-docker) |
 | julienj | twity | 28 | 3 | [link](https://github.com/julienj/twity) |
 | PacktPublishing | Mastering-MongoDB-6.x | 28 | 10 | [link](https://github.com/PacktPublishing/Mastering-MongoDB-6.x) |
-| tina4stack | tina4-php | 28 | 22 | [link](https://github.com/tina4stack/tina4-php) |
+| tina4stack | tina4-php | 28 | 23 | [link](https://github.com/tina4stack/tina4-php) |
 | spiral | storage | 28 | 3 | [link](https://github.com/spiral/storage) |
 | talis | tripod-php | 28 | 4 | [link](https://github.com/talis/tripod-php) |
 | GromNaN | symfony-chatgpt-ux | 27 | 0 | [link](https://github.com/GromNaN/symfony-chatgpt-ux) |
@@ -152,9 +152,9 @@
 | rajneeshXpandey | B.Tech-NIT-Trichy-CSE-23 | 25 | 6 | [link](https://github.com/rajneeshXpandey/B.Tech-NIT-Trichy-CSE-23) |
 
 ---
-* **Last scrape:** 2026-12-06T07:31:00.809Z
-* **Total pages scraped:** 221
-* **Repos found:** 6530
-* **Repos filtered out (< 25 stars):** 6384
-* **Total possible repositories:** 22614
-* **Percent processed:** 28.9%
+* **Last scrape:** 2026-12-13T13:54:23.210Z
+* **Total pages scraped:** 219
+* **Repos found:** 6485
+* **Repos filtered out (< 25 stars):** 6339
+* **Total possible repositories:** 22623
+* **Percent processed:** 28.7%
