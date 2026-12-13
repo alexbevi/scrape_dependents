@@ -4,25 +4,25 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| doctrine-extensions | DoctrineExtensions | 4130 | 1247 | [link](https://github.com/doctrine-extensions/DoctrineExtensions) |
+| doctrine-extensions | DoctrineExtensions | 4129 | 1247 | [link](https://github.com/doctrine-extensions/DoctrineExtensions) |
 | doctrine | data-fixtures | 2844 | 228 | [link](https://github.com/doctrine/data-fixtures) |
-| api-platform | core | 2583 | 987 | [link](https://github.com/api-platform/core) |
-| illacceptanything | illacceptanything | 1960 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
-| dustin10 | VichUploaderBundle | 1900 | 520 | [link](https://github.com/dustin10/VichUploaderBundle) |
-| LLPhant | LLPhant | 1719 | 189 | [link](https://github.com/LLPhant/LLPhant) |
-| FriendsOfSymfony | FOSElasticaBundle | 1264 | 780 | [link](https://github.com/FriendsOfSymfony/FOSElasticaBundle) |
-| FriendsOfSymfony | FOSOAuthServerBundle | 1076 | 444 | [link](https://github.com/FriendsOfSymfony/FOSOAuthServerBundle) |
-| Cocolabs-SAS | cocorico | 873 | 588 | [link](https://github.com/Cocolabs-SAS/cocorico) |
+| api-platform | core | 2583 | 990 | [link](https://github.com/api-platform/core) |
+| illacceptanything | illacceptanything | 1961 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
+| dustin10 | VichUploaderBundle | 1899 | 520 | [link](https://github.com/dustin10/VichUploaderBundle) |
+| LLPhant | LLPhant | 1719 | 191 | [link](https://github.com/LLPhant/LLPhant) |
+| FriendsOfSymfony | FOSElasticaBundle | 1263 | 779 | [link](https://github.com/FriendsOfSymfony/FOSElasticaBundle) |
+| FriendsOfSymfony | FOSOAuthServerBundle | 1074 | 444 | [link](https://github.com/FriendsOfSymfony/FOSOAuthServerBundle) |
+| Cocolabs-SAS | cocorico | 874 | 588 | [link](https://github.com/Cocolabs-SAS/cocorico) |
 | zenstruck | foundry | 810 | 118 | [link](https://github.com/zenstruck/foundry) |
-| KnpLabs | knp-components | 772 | 140 | [link](https://github.com/KnpLabs/knp-components) |
-| markitosgv | JWTRefreshTokenBundle | 714 | 175 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
-| phpstan | phpstan-doctrine | 685 | 132 | [link](https://github.com/phpstan/phpstan-doctrine) |
+| KnpLabs | knp-components | 771 | 140 | [link](https://github.com/KnpLabs/knp-components) |
+| markitosgv | JWTRefreshTokenBundle | 715 | 177 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
+| phpstan | phpstan-doctrine | 685 | 131 | [link](https://github.com/phpstan/phpstan-doctrine) |
 | APY | APYDataGridBundle | 491 | 335 | [link](https://github.com/APY/APYDataGridBundle) |
 | sonata-project | SonataMediaBundle | 460 | 479 | [link](https://github.com/sonata-project/SonataMediaBundle) |
 | sonata-project | exporter | 441 | 89 | [link](https://github.com/sonata-project/exporter) |
-| lexik | LexikTranslationBundle | 437 | 258 | [link](https://github.com/lexik/LexikTranslationBundle) |
-| BabDev | Pagerfanta | 427 | 166 | [link](https://github.com/BabDev/Pagerfanta) |
-| thephpleague | flysystem-bundle | 408 | 82 | [link](https://github.com/thephpleague/flysystem-bundle) |
+| lexik | LexikTranslationBundle | 436 | 258 | [link](https://github.com/lexik/LexikTranslationBundle) |
+| BabDev | Pagerfanta | 428 | 166 | [link](https://github.com/BabDev/Pagerfanta) |
+| thephpleague | flysystem-bundle | 406 | 81 | [link](https://github.com/thephpleague/flysystem-bundle) |
 | doctrine | DoctrineModule | 391 | 264 | [link](https://github.com/doctrine/DoctrineModule) |
 | doctrine | DoctrineMongoDBBundle | 383 | 226 | [link](https://github.com/doctrine/DoctrineMongoDBBundle) |
 | sonata-project | SonataUserBundle | 344 | 470 | [link](https://github.com/sonata-project/SonataUserBundle) |
@@ -40,7 +40,7 @@
 | SmartGecko | GovernorFramework | 112 | 12 | [link](https://github.com/SmartGecko/GovernorFramework) |
 | zfcampus | zf-apigility-doctrine | 105 | 47 | [link](https://github.com/zfcampus/zf-apigility-doctrine) |
 | sonata-project | SonataClassificationBundle | 90 | 112 | [link](https://github.com/sonata-project/SonataClassificationBundle) |
-| doctrine | DoctrineMongoODMModule | 82 | 81 | [link](https://github.com/doctrine/DoctrineMongoODMModule) |
+| doctrine | DoctrineMongoODMModule | 82 | 80 | [link](https://github.com/doctrine/DoctrineMongoODMModule) |
 | rectorphp | rector-doctrine | 80 | 67 | [link](https://github.com/rectorphp/rector-doctrine) |
 | h4cc | AliceFixturesBundle | 74 | 24 | [link](https://github.com/h4cc/AliceFixturesBundle) |
 | sskorc | docker-symfony | 74 | 20 | [link](https://github.com/sskorc/docker-symfony) |
@@ -67,9 +67,9 @@
 | iambrosi | IsmaAmbrosiGeneratorBundle | 26 | 12 | [link](https://github.com/iambrosi/IsmaAmbrosiGeneratorBundle) |
 
 ---
-* **Last scrape:** 2026-12-06T07:05:39.609Z
+* **Last scrape:** 2026-12-13T13:19:18.829Z
 * **Total pages scraped:** 28
-* **Repos found:** 809
-* **Repos filtered out (< 25 stars):** 748
+* **Repos found:** 808
+* **Repos filtered out (< 25 stars):** 747
 * **Total possible repositories:** 3155
 * **Percent processed:** 25.6%
