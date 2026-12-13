@@ -4,34 +4,34 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| ComposioHQ | composio | 31457 | 5019 | [link](https://github.com/ComposioHQ/composio) |
-| MervinPraison | PraisonAI | 9868 | 1638 | [link](https://github.com/MervinPraison/PraisonAI) |
-| bragai | bRAG-langchain | 4207 | 502 | [link](https://github.com/bragai/bRAG-langchain) |
-| truera | trulens | 3716 | 424 | [link](https://github.com/truera/trulens) |
-| agentstack-ai | AgentStack | 2199 | 222 | [link](https://github.com/agentstack-ai/AgentStack) |
-| a2aproject | a2a-samples | 1857 | 793 | [link](https://github.com/a2aproject/a2a-samples) |
-| HumanSignal | Adala | 1652 | 160 | [link](https://github.com/HumanSignal/Adala) |
-| BetterDB-inc | monitor | 1311 | 86 | [link](https://github.com/BetterDB-inc/monitor) |
-| wandb | weave | 1153 | 197 | [link](https://github.com/wandb/weave) |
-| elastic | elastic-labs | 1142 | 280 | [link](https://github.com/elastic/elastic-labs) |
-| docker | compose-for-agents | 1083 | 486 | [link](https://github.com/docker/compose-for-agents) |
-| splx-ai | agentic-radar | 1079 | 155 | [link](https://github.com/splx-ai/agentic-radar) |
+| ComposioHQ | composio | 31582 | 5034 | [link](https://github.com/ComposioHQ/composio) |
+| MervinPraison | PraisonAI | 10188 | 1819 | [link](https://github.com/MervinPraison/PraisonAI) |
+| bragai | bRAG-langchain | 4207 | 503 | [link](https://github.com/bragai/bRAG-langchain) |
+| truera | trulens | 3719 | 433 | [link](https://github.com/truera/trulens) |
+| agentstack-ai | AgentStack | 2198 | 221 | [link](https://github.com/agentstack-ai/AgentStack) |
+| BetterDB-inc | monitor | 2013 | 88 | [link](https://github.com/BetterDB-inc/monitor) |
+| a2aproject | a2a-samples | 1859 | 798 | [link](https://github.com/a2aproject/a2a-samples) |
+| HumanSignal | Adala | 1651 | 160 | [link](https://github.com/HumanSignal/Adala) |
+| wandb | weave | 1153 | 199 | [link](https://github.com/wandb/weave) |
+| elastic | elastic-labs | 1144 | 278 | [link](https://github.com/elastic/elastic-labs) |
+| docker | compose-for-agents | 1084 | 486 | [link](https://github.com/docker/compose-for-agents) |
+| splx-ai | agentic-radar | 1084 | 158 | [link](https://github.com/splx-ai/agentic-radar) |
 | msoedov | langcorn | 941 | 69 | [link](https://github.com/msoedov/langcorn) |
-| onlyphantom | llm-python | 932 | 313 | [link](https://github.com/onlyphantom/llm-python) |
-| andysingal | llm-course | 893 | 133 | [link](https://github.com/andysingal/llm-course) |
-| disler | multi-agent-postgres-data-analytics | 888 | 183 | [link](https://github.com/disler/multi-agent-postgres-data-analytics) |
+| onlyphantom | llm-python | 931 | 313 | [link](https://github.com/onlyphantom/llm-python) |
+| andysingal | llm-course | 894 | 133 | [link](https://github.com/andysingal/llm-course) |
+| disler | multi-agent-postgres-data-analytics | 887 | 183 | [link](https://github.com/disler/multi-agent-postgres-data-analytics) |
 | corca-ai | EVAL | 866 | 83 | [link](https://github.com/corca-ai/EVAL) |
-| alexfazio | viral-clips-crew | 776 | 120 | [link](https://github.com/alexfazio/viral-clips-crew) |
+| alexfazio | viral-clips-crew | 776 | 121 | [link](https://github.com/alexfazio/viral-clips-crew) |
 | amosjyng | langchain-visualizer | 736 | 48 | [link](https://github.com/amosjyng/langchain-visualizer) |
-| codefuse-ai | Test-Agent | 727 | 93 | [link](https://github.com/codefuse-ai/Test-Agent) |
-| rnadigital | agentcloud | 691 | 138 | [link](https://github.com/rnadigital/agentcloud) |
+| codefuse-ai | Test-Agent | 727 | 94 | [link](https://github.com/codefuse-ai/Test-Agent) |
+| rnadigital | agentcloud | 692 | 138 | [link](https://github.com/rnadigital/agentcloud) |
 | poe-platform | poe-protocol | 434 | 41 | [link](https://github.com/poe-platform/poe-protocol) |
 | alexfazio | crewAI-quickstart | 426 | 76 | [link](https://github.com/alexfazio/crewAI-quickstart) |
 | ennucore | clippinator | 411 | 51 | [link](https://github.com/ennucore/clippinator) |
-| Eng-Elias | CrewAI-Visualizer | 395 | 98 | [link](https://github.com/Eng-Elias/CrewAI-Visualizer) |
-| webisopen | OpenAgent | 357 | 51 | [link](https://github.com/webisopen/OpenAgent) |
-| meta-prompting | meta-prompting | 334 | 39 | [link](https://github.com/meta-prompting/meta-prompting) |
-| py-why | pywhyllm | 325 | 38 | [link](https://github.com/py-why/pywhyllm) |
+| Eng-Elias | CrewAI-Visualizer | 396 | 99 | [link](https://github.com/Eng-Elias/CrewAI-Visualizer) |
+| webisopen | OpenAgent | 359 | 51 | [link](https://github.com/webisopen/OpenAgent) |
+| meta-prompting | meta-prompting | 334 | 40 | [link](https://github.com/meta-prompting/meta-prompting) |
+| py-why | pywhyllm | 326 | 38 | [link](https://github.com/py-why/pywhyllm) |
 | VividGen | CMA | 321 | 20 | [link](https://github.com/VividGen/CMA) |
 | rokbenko | ai-playground | 317 | 84 | [link](https://github.com/rokbenko/ai-playground) |
 | shaman-ai | agent-actors | 275 | 24 | [link](https://github.com/shaman-ai/agent-actors) |
@@ -44,7 +44,7 @@
 | 3Alan | DocsMind | 195 | 70 | [link](https://github.com/3Alan/DocsMind) |
 | shaunthecomputerscientist | EDA-GPT | 181 | 31 | [link](https://github.com/shaunthecomputerscientist/EDA-GPT) |
 | bhancockio | automate-youtube-with-crewai | 176 | 111 | [link](https://github.com/bhancockio/automate-youtube-with-crewai) |
-| akj2018 | Multi-AI-Agent-Systems-with-crewAI | 173 | 53 | [link](https://github.com/akj2018/Multi-AI-Agent-Systems-with-crewAI) |
+| akj2018 | Multi-AI-Agent-Systems-with-crewAI | 174 | 53 | [link](https://github.com/akj2018/Multi-AI-Agent-Systems-with-crewAI) |
 | aurelio-labs | arxiv-bot | 163 | 41 | [link](https://github.com/aurelio-labs/arxiv-bot) |
 | alejandro-ao | langchain-ask-csv | 154 | 91 | [link](https://github.com/alejandro-ao/langchain-ask-csv) |
 | kspviswa | local-packet-whisperer | 153 | 39 | [link](https://github.com/kspviswa/local-packet-whisperer) |
@@ -64,7 +64,7 @@
 | SeednapseAI | clara | 95 | 6 | [link](https://github.com/SeednapseAI/clara) |
 | lbaa2022 | LLMTaskPlanning | 94 | 8 | [link](https://github.com/lbaa2022/LLMTaskPlanning) |
 | yifanzhang-pro | AutoMathText | 94 | 6 | [link](https://github.com/yifanzhang-pro/AutoMathText) |
-| OneDuckyBoy | Awesome-AI-Agents-HUB-for-CrewAI | 92 | 20 | [link](https://github.com/OneDuckyBoy/Awesome-AI-Agents-HUB-for-CrewAI) |
+| OneDuckyBoy | Awesome-AI-Agents-HUB-for-CrewAI | 92 | 21 | [link](https://github.com/OneDuckyBoy/Awesome-AI-Agents-HUB-for-CrewAI) |
 | DTiapan | ai-agents-handbook | 88 | 18 | [link](https://github.com/DTiapan/ai-agents-handbook) |
 | amosjyng | vcr-langchain | 81 | 6 | [link](https://github.com/amosjyng/vcr-langchain) |
 | NTTLuke | spotify-playlist-old | 79 | 8 | [link](https://github.com/NTTLuke/spotify-playlist-old) |
@@ -90,9 +90,9 @@
 | lordspline | DevOn | 42 | 3 | [link](https://github.com/lordspline/DevOn) |
 | minhbtrc | chatbot-template | 40 | 8 | [link](https://github.com/minhbtrc/chatbot-template) |
 | Ordinath | tool_juggler | 40 | 0 | [link](https://github.com/Ordinath/tool_juggler) |
+| DawoodTouseef | J.AR.V.I.S. | 39 | 13 | [link](https://github.com/DawoodTouseef/J.AR.V.I.S.) |
 | krishnaik06 | CrewAI-Projects | 39 | 39 | [link](https://github.com/krishnaik06/CrewAI-Projects) |
 | fetchai | uAgent-Examples | 38 | 26 | [link](https://github.com/fetchai/uAgent-Examples) |
-| DawoodTouseef | J.AR.V.I.S. | 37 | 13 | [link](https://github.com/DawoodTouseef/J.AR.V.I.S.) |
 | Abhinavk910 | GenAI | 37 | 15 | [link](https://github.com/Abhinavk910/GenAI) |
 | som-shahlab | Clinfo.AI | 37 | 11 | [link](https://github.com/som-shahlab/Clinfo.AI) |
 | adrienneyager | llama-cpp-guidance | 37 | 4 | [link](https://github.com/adrienneyager/llama-cpp-guidance) |
@@ -113,9 +113,9 @@
 | alexnodeland | crewlit | 26 | 5 | [link](https://github.com/alexnodeland/crewlit) |
 
 ---
-* **Last scrape:** 2026-12-06T08:05:04.232Z
+* **Last scrape:** 2026-12-13T15:37:54.564Z
 * **Total pages scraped:** 103
-* **Repos found:** 3020
-* **Repos filtered out (< 25 stars):** 2913
-* **Total possible repositories:** 7710
-* **Percent processed:** 39.2%
+* **Repos found:** 3022
+* **Repos filtered out (< 25 stars):** 2915
+* **Total possible repositories:** 7720
+* **Percent processed:** 39.1%
