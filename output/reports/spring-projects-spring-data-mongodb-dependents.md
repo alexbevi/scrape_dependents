@@ -4,61 +4,60 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| appsmithorg | appsmith | 41346 | 4869 | [link](https://github.com/appsmithorg/appsmith) |
-| eugenp | tutorials | 37301 | 52981 | [link](https://github.com/eugenp/tutorials) |
-| spring-projects | spring-ai | 9731 | 3126 | [link](https://github.com/spring-projects/spring-ai) |
-| openblocks-dev | openblocks | 6247 | 404 | [link](https://github.com/openblocks-dev/openblocks) |
-| zq2599 | blog_demos | 4727 | 1890 | [link](https://github.com/zq2599/blog_demos) |
-| 981011512 | -- | 4718 | 2222 | [link](https://github.com/981011512/--) |
-| alibaba | fastjson2 | 4437 | 639 | [link](https://github.com/alibaba/fastjson2) |
-| dromara | hmily | 4149 | 1386 | [link](https://github.com/dromara/hmily) |
-| javamelody | javamelody | 3043 | 751 | [link](https://github.com/javamelody/javamelody) |
-| spring-projects | spring-batch | 2978 | 2548 | [link](https://github.com/spring-projects/spring-batch) |
-| liuyangming | ByteTCC | 2858 | 899 | [link](https://github.com/liuyangming/ByteTCC) |
-| spring-attic | spring-native | 2689 | 340 | [link](https://github.com/spring-attic/spring-native) |
-| cloudtogo | pageplug | 2181 | 365 | [link](https://github.com/cloudtogo/pageplug) |
-| dromara | raincat | 1904 | 641 | [link](https://github.com/dromara/raincat) |
-| jammy928 | CoinExchange_CryptoExchange_Java | 1733 | 1308 | [link](https://github.com/jammy928/CoinExchange_CryptoExchange_Java) |
+| appsmithorg | appsmith | 41374 | 4870 | [link](https://github.com/appsmithorg/appsmith) |
+| eugenp | tutorials | 37301 | 52952 | [link](https://github.com/eugenp/tutorials) |
+| spring-projects | spring-ai | 9750 | 3140 | [link](https://github.com/spring-projects/spring-ai) |
+| openblocks-dev | openblocks | 6245 | 404 | [link](https://github.com/openblocks-dev/openblocks) |
+| zq2599 | blog_demos | 4730 | 1890 | [link](https://github.com/zq2599/blog_demos) |
+| 981011512 | -- | 4722 | 2221 | [link](https://github.com/981011512/--) |
+| alibaba | fastjson2 | 4438 | 641 | [link](https://github.com/alibaba/fastjson2) |
+| dromara | hmily | 4149 | 1385 | [link](https://github.com/dromara/hmily) |
+| javamelody | javamelody | 3043 | 752 | [link](https://github.com/javamelody/javamelody) |
+| spring-projects | spring-batch | 2979 | 2548 | [link](https://github.com/spring-projects/spring-batch) |
+| liuyangming | ByteTCC | 2857 | 899 | [link](https://github.com/liuyangming/ByteTCC) |
+| spring-attic | spring-native | 2689 | 339 | [link](https://github.com/spring-attic/spring-native) |
+| cloudtogo | pageplug | 2180 | 365 | [link](https://github.com/cloudtogo/pageplug) |
+| dromara | raincat | 1903 | 640 | [link](https://github.com/dromara/raincat) |
+| jammy928 | CoinExchange_CryptoExchange_Java | 1733 | 1305 | [link](https://github.com/jammy928/CoinExchange_CryptoExchange_Java) |
 | lowcoder-org | lowcoder | 1626 | 316 | [link](https://github.com/lowcoder-org/lowcoder) |
-| VideoData | DY-Data | 1606 | 413 | [link](https://github.com/VideoData/DY-Data) |
-| OWASP | SecurityShepherd | 1472 | 536 | [link](https://github.com/OWASP/SecurityShepherd) |
-| dromara | myth | 1472 | 589 | [link](https://github.com/dromara/myth) |
+| VideoData | DY-Data | 1614 | 413 | [link](https://github.com/VideoData/DY-Data) |
+| OWASP | SecurityShepherd | 1472 | 539 | [link](https://github.com/OWASP/SecurityShepherd) |
+| dromara | myth | 1471 | 589 | [link](https://github.com/dromara/myth) |
 | kaaproject | kaa | 1439 | 462 | [link](https://github.com/kaaproject/kaa) |
 | spring-attic | spring-data-book | 1375 | 1109 | [link](https://github.com/spring-attic/spring-data-book) |
-| hantsy | spring-reactive-sample | 1367 | 451 | [link](https://github.com/hantsy/spring-reactive-sample) |
+| hantsy | spring-reactive-sample | 1367 | 450 | [link](https://github.com/hantsy/spring-reactive-sample) |
 | superhj1987 | pragmatic-java-engineer | 1335 | 233 | [link](https://github.com/superhj1987/pragmatic-java-engineer) |
-| WebJournal | journaldev | 1332 | 1918 | [link](https://github.com/WebJournal/journaldev) |
-| pnoker | iot-dc3 | 1268 | 243 | [link](https://github.com/pnoker/iot-dc3) |
+| WebJournal | journaldev | 1333 | 1918 | [link](https://github.com/WebJournal/journaldev) |
+| pnoker | iot-dc3 | 1268 | 244 | [link](https://github.com/pnoker/iot-dc3) |
 | dubboclub | dubbokeeper | 1265 | 670 | [link](https://github.com/dubboclub/dubbokeeper) |
-| spring-projects | spring-modulith | 1216 | 247 | [link](https://github.com/spring-projects/spring-modulith) |
-| sagframe | sagacity-sqltoy | 1151 | 189 | [link](https://github.com/sagframe/sagacity-sqltoy) |
+| spring-projects | spring-modulith | 1219 | 247 | [link](https://github.com/spring-projects/spring-modulith) |
+| sagframe | sagacity-sqltoy | 1152 | 189 | [link](https://github.com/sagframe/sagacity-sqltoy) |
 | sofastack | sofa-tracer | 1125 | 380 | [link](https://github.com/sofastack/sofa-tracer) |
-| spring-ai-alibaba | Lynxe | 1112 | 242 | [link](https://github.com/spring-ai-alibaba/Lynxe) |
-| Zephery | newblog | 1094 | 331 | [link](https://github.com/Zephery/newblog) |
-| spring-projects | spring-tools | 995 | 248 | [link](https://github.com/spring-projects/spring-tools) |
-| CloudWise-OpenSource | FlyFish | 963 | 200 | [link](https://github.com/CloudWise-OpenSource/FlyFish) |
-| spring-projects | spring-data-rest | 958 | 570 | [link](https://github.com/spring-projects/spring-data-rest) |
-| flamingo-stack | openframe-oss-lib | 878 | 5 | [link](https://github.com/flamingo-stack/openframe-oss-lib) |
+| spring-ai-alibaba | Lynxe | 1110 | 243 | [link](https://github.com/spring-ai-alibaba/Lynxe) |
+| Zephery | newblog | 1094 | 329 | [link](https://github.com/Zephery/newblog) |
+| spring-projects | spring-tools | 998 | 247 | [link](https://github.com/spring-projects/spring-tools) |
+| CloudWise-OpenSource | FlyFish | 963 | 201 | [link](https://github.com/CloudWise-OpenSource/FlyFish) |
+| spring-projects | spring-data-rest | 958 | 571 | [link](https://github.com/spring-projects/spring-data-rest) |
 | PlaytikaOSS | testcontainers-spring-boot | 876 | 254 | [link](https://github.com/PlaytikaOSS/testcontainers-spring-boot) |
-| KouShenhai | KCloud-Platform-IoT | 683 | 156 | [link](https://github.com/KouShenhai/KCloud-Platform-IoT) |
+| flamingo-stack | openframe-oss-lib | 871 | 5 | [link](https://github.com/flamingo-stack/openframe-oss-lib) |
 | tapdata | tapdata | 663 | 127 | [link](https://github.com/tapdata/tapdata) |
-| exchange-server | CoinExchange | 641 | 329 | [link](https://github.com/exchange-server/CoinExchange) |
-| lyj8330328 | leyou | 639 | 434 | [link](https://github.com/lyj8330328/leyou) |
+| exchange-server | CoinExchange | 642 | 328 | [link](https://github.com/exchange-server/CoinExchange) |
+| lyj8330328 | leyou | 640 | 433 | [link](https://github.com/lyj8330328/leyou) |
 | minbox-projects | api-boot | 542 | 147 | [link](https://github.com/minbox-projects/api-boot) |
 | fakemongo | fongo | 524 | 151 | [link](https://github.com/fakemongo/fongo) |
 | mongobee | mongobee | 503 | 163 | [link](https://github.com/mongobee/mongobee) |
 | flamingock | flamingock-java | 502 | 65 | [link](https://github.com/flamingock/flamingock-java) |
-| heibaiying | spring-samples-for-all | 478 | 242 | [link](https://github.com/heibaiying/spring-samples-for-all) |
-| gravitee-io | gravitee-api-management | 474 | 123 | [link](https://github.com/gravitee-io/gravitee-api-management) |
+| gravitee-io | gravitee-api-management | 480 | 124 | [link](https://github.com/gravitee-io/gravitee-api-management) |
+| heibaiying | spring-samples-for-all | 478 | 241 | [link](https://github.com/heibaiying/spring-samples-for-all) |
 | dianping | camel | 449 | 168 | [link](https://github.com/dianping/camel) |
 | fuzui | StudentInfo | 416 | 109 | [link](https://github.com/fuzui/StudentInfo) |
 | leonindy | camel | 405 | 112 | [link](https://github.com/leonindy/camel) |
 | lordofthejars | nosql-unit | 380 | 118 | [link](https://github.com/lordofthejars/nosql-unit) |
 | yuanmabiji | spring-boot-2.1.0.RELEASE | 358 | 115 | [link](https://github.com/yuanmabiji/spring-boot-2.1.0.RELEASE) |
-| idugalic | micro-ecommerce | 353 | 186 | [link](https://github.com/idugalic/micro-ecommerce) |
-| shiyindaxiaojie | eden-architect | 332 | 83 | [link](https://github.com/shiyindaxiaojie/eden-architect) |
-| SequoiaDB | SequoiaDB_OLD | 332 | 119 | [link](https://github.com/SequoiaDB/SequoiaDB_OLD) |
-| turkraft | springfilter | 290 | 37 | [link](https://github.com/turkraft/springfilter) |
+| idugalic | micro-ecommerce | 351 | 186 | [link](https://github.com/idugalic/micro-ecommerce) |
+| shiyindaxiaojie | eden-architect | 332 | 82 | [link](https://github.com/shiyindaxiaojie/eden-architect) |
+| SequoiaDB | SequoiaDB_OLD | 331 | 119 | [link](https://github.com/SequoiaDB/SequoiaDB_OLD) |
+| turkraft | springfilter | 289 | 37 | [link](https://github.com/turkraft/springfilter) |
 | vmware-archive | springsource-cloudfoundry-samples | 260 | 176 | [link](https://github.com/vmware-archive/springsource-cloudfoundry-samples) |
 | ykameshrao | spring-hibernate-springdata-springmvc-maven-project-framework | 260 | 185 | [link](https://github.com/ykameshrao/spring-hibernate-springdata-springmvc-maven-project-framework) |
 | thymeleaf | thymeleafexamples-layouts | 257 | 172 | [link](https://github.com/thymeleaf/thymeleafexamples-layouts) |
@@ -68,7 +67,7 @@
 | wuweiit | mushroom | 222 | 186 | [link](https://github.com/wuweiit/mushroom) |
 | moonbig | Exchange | 202 | 93 | [link](https://github.com/moonbig/Exchange) |
 | SevenEX | bitrade-parent | 201 | 118 | [link](https://github.com/SevenEX/bitrade-parent) |
-| huangkangyuan | xcEdu | 201 | 77 | [link](https://github.com/huangkangyuan/xcEdu) |
+| huangkangyuan | xcEdu | 201 | 76 | [link](https://github.com/huangkangyuan/xcEdu) |
 | Kurento | kurento-java | 199 | 128 | [link](https://github.com/Kurento/kurento-java) |
 | xiangxik | castle-platform | 196 | 119 | [link](https://github.com/xiangxik/castle-platform) |
 | 360digitech | chronus | 185 | 62 | [link](https://github.com/360digitech/chronus) |
@@ -96,11 +95,11 @@
 | vladmihalcea | vladmihalcea.wordpress.com | 123 | 85 | [link](https://github.com/vladmihalcea/vladmihalcea.wordpress.com) |
 | bizzancodex | btc-eth-fil-contract-Exchange---ztuo | 123 | 99 | [link](https://github.com/bizzancodex/btc-eth-fil-contract-Exchange---ztuo) |
 | rcherara | microservice-architecture | 123 | 56 | [link](https://github.com/rcherara/microservice-architecture) |
-| danielgerlag | jworkflow | 122 | 35 | [link](https://github.com/danielgerlag/jworkflow) |
 | keets2012 | Lottor | 122 | 46 | [link](https://github.com/keets2012/Lottor) |
 | resthub | resthub-spring-stack | 122 | 65 | [link](https://github.com/resthub/resthub-spring-stack) |
+| danielgerlag | jworkflow | 121 | 35 | [link](https://github.com/danielgerlag/jworkflow) |
 | bitisanop | CryptoExchange_TradingPlatform_CoinExchange | 120 | 91 | [link](https://github.com/bitisanop/CryptoExchange_TradingPlatform_CoinExchange) |
-| BIZZAN-Exchange | BIZZAN | 118 | 82 | [link](https://github.com/BIZZAN-Exchange/BIZZAN) |
+| BIZZAN-Exchange | BIZZAN | 118 | 83 | [link](https://github.com/BIZZAN-Exchange/BIZZAN) |
 | xmolecules | jmolecules-integrations | 117 | 32 | [link](https://github.com/xmolecules/jmolecules-integrations) |
 | xwlcn | Dodder | 114 | 34 | [link](https://github.com/xwlcn/Dodder) |
 | Apress | pro-spring-6 | 112 | 86 | [link](https://github.com/Apress/pro-spring-6) |
@@ -111,7 +110,7 @@
 | zhangwei900808 | awbeci-ssb | 103 | 64 | [link](https://github.com/zhangwei900808/awbeci-ssb) |
 | ShuaiJunlan | Autumn | 102 | 73 | [link](https://github.com/ShuaiJunlan/Autumn) |
 | rhiot | rhiot | 102 | 23 | [link](https://github.com/rhiot/rhiot) |
-| srecon | ignite-book-code-samples | 95 | 56 | [link](https://github.com/srecon/ignite-book-code-samples) |
+| srecon | ignite-book-code-samples | 95 | 55 | [link](https://github.com/srecon/ignite-book-code-samples) |
 | ldcsaa | hp-soa | 94 | 10 | [link](https://github.com/ldcsaa/hp-soa) |
 | misstt123 | xuecheng | 94 | 32 | [link](https://github.com/misstt123/xuecheng) |
 | tshi0912 | baguajie | 92 | 75 | [link](https://github.com/tshi0912/baguajie) |
@@ -119,15 +118,15 @@
 | hhfcyong | xxxx-dubbo | 88 | 71 | [link](https://github.com/hhfcyong/xxxx-dubbo) |
 | Azure-Samples | acme-fitness-store | 87 | 184 | [link](https://github.com/Azure-Samples/acme-fitness-store) |
 | agoston | spring-data-mongodb-encrypt | 87 | 33 | [link](https://github.com/agoston/spring-data-mongodb-encrypt) |
-| srecon | the-apache-ignite-book | 86 | 48 | [link](https://github.com/srecon/the-apache-ignite-book) |
+| srecon | the-apache-ignite-book | 86 | 47 | [link](https://github.com/srecon/the-apache-ignite-book) |
 | maguangzu | Parking-Management-System | 85 | 20 | [link](https://github.com/maguangzu/Parking-Management-System) |
 | jknack | modern-web-app | 85 | 37 | [link](https://github.com/jknack/modern-web-app) |
 | queritylib | querity | 83 | 11 | [link](https://github.com/queritylib/querity) |
 | spring-attic | spring-init | 82 | 16 | [link](https://github.com/spring-attic/spring-init) |
 | hantsy | spring6-sandbox | 82 | 21 | [link](https://github.com/hantsy/spring6-sandbox) |
 | PAcee1 | xcEduService | 80 | 27 | [link](https://github.com/PAcee1/xcEduService) |
-| chengbinbbs | spider | 79 | 41 | [link](https://github.com/chengbinbbs/spider) |
-| FAIRDataTeam | FAIRDataPoint | 75 | 40 | [link](https://github.com/FAIRDataTeam/FAIRDataPoint) |
+| chengbinbbs | spider | 78 | 41 | [link](https://github.com/chengbinbbs/spider) |
+| FAIRDataTeam | FAIRDataPoint | 76 | 41 | [link](https://github.com/FAIRDataTeam/FAIRDataPoint) |
 | getting-started-with-spring | 4thEdition | 74 | 108 | [link](https://github.com/getting-started-with-spring/4thEdition) |
 | zhanghaj00 | netty-chat-parent | 74 | 38 | [link](https://github.com/zhanghaj00/netty-chat-parent) |
 | chenfromsz | spring-boot-db | 72 | 103 | [link](https://github.com/chenfromsz/spring-boot-db) |
@@ -145,10 +144,10 @@
 | bitwaitcom | bitwaitcom.github.io | 62 | 17 | [link](https://github.com/bitwaitcom/bitwaitcom.github.io) |
 | geosdi | geo-platform | 62 | 28 | [link](https://github.com/geosdi/geo-platform) |
 | xpadro | spring-rest | 62 | 102 | [link](https://github.com/xpadro/spring-rest) |
+| WebFuzzing | Dataset | 60 | 31 | [link](https://github.com/WebFuzzing/Dataset) |
 | PacktPublishing | -Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot | 60 | 67 | [link](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot) |
 | Loki-Afro | multi-tenant-spring-mongodb | 60 | 33 | [link](https://github.com/Loki-Afro/multi-tenant-spring-mongodb) |
 | linnykoleh | Spring | 60 | 68 | [link](https://github.com/linnykoleh/Spring) |
-| WebFuzzing | Dataset | 59 | 31 | [link](https://github.com/WebFuzzing/Dataset) |
 | respondnow | respondnow | 59 | 6 | [link](https://github.com/respondnow/respondnow) |
 | ZenWave360 | zenwave-sdk | 57 | 7 | [link](https://github.com/ZenWave360/zenwave-sdk) |
 | RutledgePaulV | q-builders | 57 | 24 | [link](https://github.com/RutledgePaulV/q-builders) |
@@ -165,12 +164,12 @@
 | wkspower | wks-platform | 51 | 25 | [link](https://github.com/wkspower/wks-platform) |
 | clowee | OpenSZZ-Cloud-Native | 51 | 44 | [link](https://github.com/clowee/OpenSZZ-Cloud-Native) |
 | henryxm | autumn | 50 | 21 | [link](https://github.com/henryxm/autumn) |
-| eGovFramework | egovframe-runtime | 50 | 72 | [link](https://github.com/eGovFramework/egovframe-runtime) |
+| eGovFramework | egovframe-runtime | 50 | 71 | [link](https://github.com/eGovFramework/egovframe-runtime) |
 | onsoul | saas-db | 50 | 26 | [link](https://github.com/onsoul/saas-db) |
 | bhdrkn | Java-Examples | 50 | 35 | [link](https://github.com/bhdrkn/Java-Examples) |
 | spring-projects | spring-data-dev-tools | 50 | 42 | [link](https://github.com/spring-projects/spring-data-dev-tools) |
+| openshift-roadshow | nationalparks | 49 | 901 | [link](https://github.com/openshift-roadshow/nationalparks) |
 | HuangLiwis | educationalManagementSystem- | 49 | 21 | [link](https://github.com/HuangLiwis/educationalManagementSystem-) |
-| openshift-roadshow | nationalparks | 48 | 901 | [link](https://github.com/openshift-roadshow/nationalparks) |
 | factcast | factcast | 47 | 22 | [link](https://github.com/factcast/factcast) |
 | diging | citesphere | 47 | 4 | [link](https://github.com/diging/citesphere) |
 | hisenyuan | IDEAPractice | 47 | 21 | [link](https://github.com/hisenyuan/IDEAPractice) |
@@ -179,18 +178,18 @@
 | krams915 | spring-mongodb-tutorial | 43 | 77 | [link](https://github.com/krams915/spring-mongodb-tutorial) |
 | spring-attic | spring-hadoop-samples-old | 42 | 49 | [link](https://github.com/spring-attic/spring-hadoop-samples-old) |
 | wlesniak | effective-oauth2-with-spring-security-and-spring-boot | 42 | 49 | [link](https://github.com/wlesniak/effective-oauth2-with-spring-security-and-spring-boot) |
-| americanexpress | synapse | 41 | 26 | [link](https://github.com/americanexpress/synapse) |
+| americanexpress | synapse | 41 | 27 | [link](https://github.com/americanexpress/synapse) |
 | appNG | appng | 41 | 15 | [link](https://github.com/appNG/appng) |
 | melthaw | spring-file-storage-service | 41 | 18 | [link](https://github.com/melthaw/spring-file-storage-service) |
 | fernandospr | spring-jetty-example | 41 | 22 | [link](https://github.com/fernandospr/spring-jetty-example) |
 | flapdoodle-oss | de.flapdoodle.embed.mongo.spring | 40 | 9 | [link](https://github.com/flapdoodle-oss/de.flapdoodle.embed.mongo.spring) |
+| RutledgePaulV | rest-query-engine | 40 | 16 | [link](https://github.com/RutledgePaulV/rest-query-engine) |
 | howsun | howsun-javaee-framework | 40 | 46 | [link](https://github.com/howsun/howsun-javaee-framework) |
-| RutledgePaulV | rest-query-engine | 39 | 16 | [link](https://github.com/RutledgePaulV/rest-query-engine) |
+| ratchet-run | ratchet | 39 | 0 | [link](https://github.com/ratchet-run/ratchet) |
 | bjornharvold | bearchoke | 39 | 18 | [link](https://github.com/bjornharvold/bearchoke) |
 | pkainulainen | java-advent-2014 | 39 | 37 | [link](https://github.com/pkainulainen/java-advent-2014) |
-| ratchet-run | ratchet | 38 | 0 | [link](https://github.com/ratchet-run/ratchet) |
 | sourcesense | joyce | 38 | 0 | [link](https://github.com/sourcesense/joyce) |
-| InditexTech | scs-outbox | 37 | 0 | [link](https://github.com/InditexTech/scs-outbox) |
+| InditexTech | scs-outbox | 37 | 1 | [link](https://github.com/InditexTech/scs-outbox) |
 | hantsy | spring-sandbox | 37 | 19 | [link](https://github.com/hantsy/spring-sandbox) |
 | fits | try_samples | 37 | 22 | [link](https://github.com/fits/try_samples) |
 | KonkerLabs | konker-platform | 37 | 11 | [link](https://github.com/KonkerLabs/konker-platform) |
@@ -210,10 +209,10 @@
 | spring-projects | spring-data-bom | 31 | 23 | [link](https://github.com/spring-projects/spring-data-bom) |
 | BlockTechCert | BTCert | 31 | 26 | [link](https://github.com/BlockTechCert/BTCert) |
 | xiaoyun94 | weapp-java-tunnel-demo | 31 | 12 | [link](https://github.com/xiaoyun94/weapp-java-tunnel-demo) |
+| archttp | parking-lot-management | 30 | 20 | [link](https://github.com/archttp/parking-lot-management) |
 | edu-sharing | edu-sharing-community-repository | 30 | 20 | [link](https://github.com/edu-sharing/edu-sharing-community-repository) |
 | shekhargulati | day22-spring-angularjs-demo-app | 30 | 18 | [link](https://github.com/shekhargulati/day22-spring-angularjs-demo-app) |
 | swapnildipankar | java_jersey_spring_hibernate_maven | 30 | 23 | [link](https://github.com/swapnildipankar/java_jersey_spring_hibernate_maven) |
-| archttp | parking-lot-management | 29 | 19 | [link](https://github.com/archttp/parking-lot-management) |
 | ProgrammeVitam | vitam-ui | 29 | 8 | [link](https://github.com/ProgrammeVitam/vitam-ui) |
 | dozd | mongo-mapper | 29 | 10 | [link](https://github.com/dozd/mongo-mapper) |
 | hygieia | hygieia-core | 28 | 200 | [link](https://github.com/hygieia/hygieia-core) |
@@ -237,9 +236,9 @@
 | shekhargulati | day23-timelinejs-demo | 25 | 8 | [link](https://github.com/shekhargulati/day23-timelinejs-demo) |
 
 ---
-* **Last scrape:** 2026-12-06T07:18:03.973Z
-* **Total pages scraped:** 205
-* **Repos found:** 6032
-* **Repos filtered out (< 25 stars):** 5801
-* **Total possible repositories:** 29582
-* **Percent processed:** 20.4%
+* **Last scrape:** 2026-12-13T13:32:17.323Z
+* **Total pages scraped:** 203
+* **Repos found:** 5995
+* **Repos filtered out (< 25 stars):** 5765
+* **Total possible repositories:** 29587
+* **Percent processed:** 20.3%
