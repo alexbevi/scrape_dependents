@@ -4,73 +4,73 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| eugenp | tutorials | 37301 | 52981 | [link](https://github.com/eugenp/tutorials) |
-| thingsboard | thingsboard | 22754 | 6581 | [link](https://github.com/thingsboard/thingsboard) |
-| theonedev | onedev | 15394 | 993 | [link](https://github.com/theonedev/onedev) |
-| apache | flink-cdc | 6497 | 2213 | [link](https://github.com/apache/flink-cdc) |
-| apache | camel | 6435 | 5210 | [link](https://github.com/apache/camel) |
-| ageerle | ruoyi-ai | 5853 | 1439 | [link](https://github.com/ageerle/ruoyi-ai) |
-| tencentmusic | supersonic | 5205 | 1027 | [link](https://github.com/tencentmusic/supersonic) |
-| zq2599 | blog_demos | 4727 | 1890 | [link](https://github.com/zq2599/blog_demos) |
-| embabel | embabel-agent | 4577 | 457 | [link](https://github.com/embabel/embabel-agent) |
-| Atmosphere | atmosphere | 3843 | 764 | [link](https://github.com/Atmosphere/atmosphere) |
-| langgraph4j | langgraph4j | 2135 | 306 | [link](https://github.com/langgraph4j/langgraph4j) |
-| langchain4j | langchain4j-examples | 1938 | 693 | [link](https://github.com/langchain4j/langchain4j-examples) |
+| eugenp | tutorials | 37301 | 52952 | [link](https://github.com/eugenp/tutorials) |
+| thingsboard | thingsboard | 22778 | 6589 | [link](https://github.com/thingsboard/thingsboard) |
+| theonedev | onedev | 15407 | 993 | [link](https://github.com/theonedev/onedev) |
+| apache | flink-cdc | 6500 | 2214 | [link](https://github.com/apache/flink-cdc) |
+| apache | camel | 6442 | 5212 | [link](https://github.com/apache/camel) |
+| ageerle | ruoyi-ai | 5859 | 1441 | [link](https://github.com/ageerle/ruoyi-ai) |
+| tencentmusic | supersonic | 5216 | 1027 | [link](https://github.com/tencentmusic/supersonic) |
+| zq2599 | blog_demos | 4730 | 1890 | [link](https://github.com/zq2599/blog_demos) |
+| embabel | embabel-agent | 4585 | 459 | [link](https://github.com/embabel/embabel-agent) |
+| Atmosphere | atmosphere | 3844 | 766 | [link](https://github.com/Atmosphere/atmosphere) |
+| langgraph4j | langgraph4j | 2144 | 308 | [link](https://github.com/langgraph4j/langgraph4j) |
+| langchain4j | langchain4j-examples | 1944 | 693 | [link](https://github.com/langchain4j/langchain4j-examples) |
 | nzymeorg | nzyme | 1594 | 152 | [link](https://github.com/nzymeorg/nzyme) |
-| joey-zhou | xiaozhi-esp32-server-java | 1442 | 523 | [link](https://github.com/joey-zhou/xiaozhi-esp32-server-java) |
-| LangChat | langchat | 1372 | 268 | [link](https://github.com/LangChat/langchat) |
-| platonai | Browser4 | 1198 | 155 | [link](https://github.com/platonai/Browser4) |
-| bytechefhq | bytechef | 1066 | 185 | [link](https://github.com/bytechefhq/bytechef) |
+| joey-zhou | xiaozhi-esp32-server-java | 1448 | 522 | [link](https://github.com/joey-zhou/xiaozhi-esp32-server-java) |
+| LangChat | langchat | 1382 | 269 | [link](https://github.com/LangChat/langchat) |
+| platonai | Browser4 | 1203 | 156 | [link](https://github.com/platonai/Browser4) |
+| bytechefhq | bytechef | 1069 | 189 | [link](https://github.com/bytechefhq/bytechef) |
 | lucky-aeon | AgentX | 850 | 148 | [link](https://github.com/lucky-aeon/AgentX) |
-| WebFuzzing | EvoMaster | 813 | 127 | [link](https://github.com/WebFuzzing/EvoMaster) |
-| apache | streampipes | 764 | 256 | [link](https://github.com/apache/streampipes) |
-| bage2014 | study | 653 | 114 | [link](https://github.com/bage2014/study) |
-| Sunagatov | Iced-Latte | 640 | 148 | [link](https://github.com/Sunagatov/Iced-Latte) |
-| microsoft | Generative-AI-for-beginners-java | 599 | 488 | [link](https://github.com/microsoft/Generative-AI-for-beginners-java) |
+| WebFuzzing | EvoMaster | 816 | 126 | [link](https://github.com/WebFuzzing/EvoMaster) |
+| apache | streampipes | 769 | 258 | [link](https://github.com/apache/streampipes) |
+| bage2014 | study | 655 | 114 | [link](https://github.com/bage2014/study) |
+| Sunagatov | Iced-Latte | 642 | 148 | [link](https://github.com/Sunagatov/Iced-Latte) |
+| microsoft | Generative-AI-for-beginners-java | 603 | 490 | [link](https://github.com/microsoft/Generative-AI-for-beginners-java) |
+| microsoft | LangChain4j-for-Beginners | 581 | 208 | [link](https://github.com/microsoft/LangChain4j-for-Beginners) |
 | Harries | springboot-demo | 577 | 276 | [link](https://github.com/Harries/springboot-demo) |
-| microsoft | LangChain4j-for-Beginners | 574 | 207 | [link](https://github.com/microsoft/LangChain4j-for-Beginners) |
 | freechat-fun | freechat | 551 | 106 | [link](https://github.com/freechat-fun/freechat) |
-| oracle | coherence | 473 | 80 | [link](https://github.com/oracle/coherence) |
+| oracle | coherence | 474 | 81 | [link](https://github.com/oracle/coherence) |
+| OpenOLAT | OpenOLAT | 455 | 167 | [link](https://github.com/OpenOLAT/OpenOLAT) |
 | clearflask | clearflask | 455 | 46 | [link](https://github.com/clearflask/clearflask) |
-| OpenOLAT | OpenOLAT | 453 | 165 | [link](https://github.com/OpenOLAT/OpenOLAT) |
-| GoogleCloudPlatform | devrel-demos | 422 | 202 | [link](https://github.com/GoogleCloudPlatform/devrel-demos) |
-| labsai | EDDI | 393 | 132 | [link](https://github.com/labsai/EDDI) |
-| langchain4j | langchain4j-spring | 391 | 160 | [link](https://github.com/langchain4j/langchain4j-spring) |
-| marcushellberg | java-ai-playground | 381 | 144 | [link](https://github.com/marcushellberg/java-ai-playground) |
-| ModelEngine-Group | DataMate | 375 | 49 | [link](https://github.com/ModelEngine-Group/DataMate) |
-| quarkiverse | quarkus-langchain4j | 324 | 273 | [link](https://github.com/quarkiverse/quarkus-langchain4j) |
+| GoogleCloudPlatform | devrel-demos | 425 | 203 | [link](https://github.com/GoogleCloudPlatform/devrel-demos) |
+| labsai | EDDI | 421 | 135 | [link](https://github.com/labsai/EDDI) |
+| langchain4j | langchain4j-spring | 392 | 163 | [link](https://github.com/langchain4j/langchain4j-spring) |
+| marcushellberg | java-ai-playground | 381 | 143 | [link](https://github.com/marcushellberg/java-ai-playground) |
+| ModelEngine-Group | DataMate | 374 | 49 | [link](https://github.com/ModelEngine-Group/DataMate) |
+| quarkiverse | quarkus-langchain4j | 325 | 275 | [link](https://github.com/quarkiverse/quarkus-langchain4j) |
+| ClickHouse | loom | 318 | 74 | [link](https://github.com/ClickHouse/loom) |
 | battcn | wemirr-platform | 312 | 83 | [link](https://github.com/battcn/wemirr-platform) |
-| apache | camel-quarkus | 305 | 238 | [link](https://github.com/apache/camel-quarkus) |
-| ClickHouse | loom | 289 | 61 | [link](https://github.com/ClickHouse/loom) |
-| google-labs-code | stax | 287 | 47 | [link](https://github.com/google-labs-code/stax) |
+| google-labs-code | stax | 307 | 49 | [link](https://github.com/google-labs-code/stax) |
+| apache | camel-quarkus | 306 | 238 | [link](https://github.com/apache/camel-quarkus) |
+| future-agi | traceAI | 272 | 57 | [link](https://github.com/future-agi/traceAI) |
 | IanDarwin | javasrc | 272 | 154 | [link](https://github.com/IanDarwin/javasrc) |
-| future-agi | traceAI | 270 | 56 | [link](https://github.com/future-agi/traceAI) |
 | mark-watson | Java-AI-Book-Code | 255 | 114 | [link](https://github.com/mark-watson/Java-AI-Book-Code) |
-| nicho92 | MtgDesktopCompanion | 251 | 40 | [link](https://github.com/nicho92/MtgDesktopCompanion) |
-| langchain4j | langchain4j-community | 231 | 154 | [link](https://github.com/langchain4j/langchain4j-community) |
+| nicho92 | MtgDesktopCompanion | 251 | 39 | [link](https://github.com/nicho92/MtgDesktopCompanion) |
+| langchain4j | langchain4j-community | 231 | 157 | [link](https://github.com/langchain4j/langchain4j-community) |
 | openxava | openxava | 217 | 51 | [link](https://github.com/openxava/openxava) |
-| mindolph | Mindolph | 208 | 18 | [link](https://github.com/mindolph/Mindolph) |
+| mindolph | Mindolph | 211 | 18 | [link](https://github.com/mindolph/Mindolph) |
 | Alanosy | exam-old | 203 | 40 | [link](https://github.com/Alanosy/exam-old) |
-| AI-WorkDeck | aiworkdeck | 196 | 34 | [link](https://github.com/AI-WorkDeck/aiworkdeck) |
+| AI-WorkDeck | aiworkdeck | 200 | 32 | [link](https://github.com/AI-WorkDeck/aiworkdeck) |
 | vishalmysore | Tools4AI | 191 | 38 | [link](https://github.com/vishalmysore/Tools4AI) |
-| thingsboard | thingsboard-edge | 180 | 122 | [link](https://github.com/thingsboard/thingsboard-edge) |
+| thingsboard | thingsboard-edge | 180 | 123 | [link](https://github.com/thingsboard/thingsboard-edge) |
 | microsoft | AzureDataRetrievalAugmentedGenerationSamples | 178 | 86 | [link](https://github.com/microsoft/AzureDataRetrievalAugmentedGenerationSamples) |
-| IYque | Iyque-SCRM | 175 | 33 | [link](https://github.com/IYque/Iyque-SCRM) |
+| IYque | Iyque-SCRM | 176 | 34 | [link](https://github.com/IYque/Iyque-SCRM) |
 | quarkusio | quarkus-platform | 166 | 108 | [link](https://github.com/quarkusio/quarkus-platform) |
-| czelabueno | jai-workflow | 164 | 22 | [link](https://github.com/czelabueno/jai-workflow) |
-| jdubois | jdubois-langchain4j-demo | 161 | 68 | [link](https://github.com/jdubois/jdubois-langchain4j-demo) |
-| cibseven | cibseven | 153 | 22 | [link](https://github.com/cibseven/cibseven) |
+| czelabueno | jai-workflow | 164 | 21 | [link](https://github.com/czelabueno/jai-workflow) |
+| jdubois | jdubois-langchain4j-demo | 162 | 68 | [link](https://github.com/jdubois/jdubois-langchain4j-demo) |
+| cibseven | cibseven | 154 | 22 | [link](https://github.com/cibseven/cibseven) |
 | taishan666 | MaxKB4j | 148 | 39 | [link](https://github.com/taishan666/MaxKB4j) |
 | vogler75 | monster-mq | 145 | 20 | [link](https://github.com/vogler75/monster-mq) |
 | springboot4 | Art | 142 | 43 | [link](https://github.com/springboot4/Art) |
+| 888newstep | ai-agent-platform | 128 | 7 | [link](https://github.com/888newstep/ai-agent-platform) |
 | Azure-Samples | azure-search-openai-demo-java | 128 | 106 | [link](https://github.com/Azure-Samples/azure-search-openai-demo-java) |
-| 888newstep | ai-agent-platform | 127 | 7 | [link](https://github.com/888newstep/ai-agent-platform) |
+| GAIGResearch | TabletopGames | 127 | 133 | [link](https://github.com/GAIGResearch/TabletopGames) |
 | apache | bigtop-manager | 127 | 52 | [link](https://github.com/apache/bigtop-manager) |
-| GAIGResearch | TabletopGames | 126 | 132 | [link](https://github.com/GAIGResearch/TabletopGames) |
 | cool-icu0 | xgent | 118 | 0 | [link](https://github.com/cool-icu0/xgent) |
 | volcengine | veadk-java | 115 | 10 | [link](https://github.com/volcengine/veadk-java) |
 | opentiny | tiny-engine-backend-java | 114 | 89 | [link](https://github.com/opentiny/tiny-engine-backend-java) |
-| vishalmysore | a2ajava | 110 | 26 | [link](https://github.com/vishalmysore/a2ajava) |
+| vishalmysore | a2ajava | 111 | 26 | [link](https://github.com/vishalmysore/a2ajava) |
 | jeecgboot | jeecg-boot-starter | 104 | 104 | [link](https://github.com/jeecgboot/jeecg-boot-starter) |
 | pig-mesh | langchain4j-course | 101 | 52 | [link](https://github.com/pig-mesh/langchain4j-course) |
 | francelabs | datafari | 96 | 30 | [link](https://github.com/francelabs/datafari) |
@@ -78,13 +78,13 @@
 | stephanj | rag-genie | 89 | 19 | [link](https://github.com/stephanj/rag-genie) |
 | Xceptance | neodymium | 85 | 11 | [link](https://github.com/Xceptance/neodymium) |
 | tinyflow-ai | tinyflow-java | 85 | 21 | [link](https://github.com/tinyflow-ai/tinyflow-java) |
-| ring1012 | r1-iot-java | 80 | 32 | [link](https://github.com/ring1012/r1-iot-java) |
+| ring1012 | r1-iot-java | 80 | 31 | [link](https://github.com/ring1012/r1-iot-java) |
 | mongodb-developer | mongodb-jvm-showcase | 79 | 2 | [link](https://github.com/mongodb-developer/mongodb-jvm-showcase) |
 | mercari | pipeline | 79 | 26 | [link](https://github.com/mercari/pipeline) |
-| SAP-samples | sap-btp-ai-best-practices | 77 | 60 | [link](https://github.com/SAP-samples/sap-btp-ai-best-practices) |
-| phoenixctms | ctsms | 76 | 38 | [link](https://github.com/phoenixctms/ctsms) |
-| camunda | connectors | 74 | 62 | [link](https://github.com/camunda/connectors) |
-| langgraph4j | langgraph4j-examples | 71 | 22 | [link](https://github.com/langgraph4j/langgraph4j-examples) |
+| SAP-samples | sap-btp-ai-best-practices | 78 | 62 | [link](https://github.com/SAP-samples/sap-btp-ai-best-practices) |
+| phoenixctms | ctsms | 77 | 38 | [link](https://github.com/phoenixctms/ctsms) |
+| camunda | connectors | 74 | 64 | [link](https://github.com/camunda/connectors) |
+| langgraph4j | langgraph4j-examples | 73 | 22 | [link](https://github.com/langgraph4j/langgraph4j-examples) |
 | smartboot | feat | 68 | 10 | [link](https://github.com/smartboot/feat) |
 | telekom | advanced-coding-assistant-backend | 66 | 11 | [link](https://github.com/telekom/advanced-coding-assistant-backend) |
 | litongjava | java-mosskb | 65 | 14 | [link](https://github.com/litongjava/java-mosskb) |
@@ -92,16 +92,16 @@
 | datastaxdevs | conference-2024-devoxx | 61 | 14 | [link](https://github.com/datastaxdevs/conference-2024-devoxx) |
 | rominirani | genai-apptemplates-googlecloud | 56 | 26 | [link](https://github.com/rominirani/genai-apptemplates-googlecloud) |
 | liyf1 | chatgpt-plus | 55 | 2 | [link](https://github.com/liyf1/chatgpt-plus) |
-| eGovFramework | egovframe-runtime | 50 | 72 | [link](https://github.com/eGovFramework/egovframe-runtime) |
+| eGovFramework | egovframe-runtime | 50 | 71 | [link](https://github.com/eGovFramework/egovframe-runtime) |
 | CodeDefenders | CodeDefenders | 50 | 21 | [link](https://github.com/CodeDefenders/CodeDefenders) |
-| itbeien | programmer-guide | 50 | 16 | [link](https://github.com/itbeien/programmer-guide) |
+| itbeien | programmer-guide | 50 | 15 | [link](https://github.com/itbeien/programmer-guide) |
 | mwinteringham | generative-ai-and-testing | 50 | 12 | [link](https://github.com/mwinteringham/generative-ai-and-testing) |
 | TestlumFramework | Testlum | 48 | 6 | [link](https://github.com/TestlumFramework/Testlum) |
 | ovh | public-cloud-examples | 48 | 20 | [link](https://github.com/ovh/public-cloud-examples) |
 | cescoffier | langchain4j-deep-dive | 47 | 26 | [link](https://github.com/cescoffier/langchain4j-deep-dive) |
 | jeddict | jeddict-ai | 47 | 18 | [link](https://github.com/jeddict/jeddict-ai) |
 | jenkinsci | explain-error-plugin | 46 | 29 | [link](https://github.com/jenkinsci/explain-error-plugin) |
-| ryu-shen | ruoyi-ai | 45 | 26 | [link](https://github.com/ryu-shen/ruoyi-ai) |
+| ryu-shen | ruoyi-ai | 46 | 26 | [link](https://github.com/ryu-shen/ruoyi-ai) |
 | anders-swanson | oracle-database-code-samples | 43 | 11 | [link](https://github.com/anders-swanson/oracle-database-code-samples) |
 | mariofusco | droolsGPT | 43 | 12 | [link](https://github.com/mariofusco/droolsGPT) |
 | alexk-dev | golemcore-bot | 42 | 6 | [link](https://github.com/alexk-dev/golemcore-bot) |
@@ -112,8 +112,8 @@
 | agoncal | agoncal-fascicle-langchain4j | 38 | 11 | [link](https://github.com/agoncal/agoncal-fascicle-langchain4j) |
 | se2p | LitterBox | 36 | 6 | [link](https://github.com/se2p/LitterBox) |
 | kpavlov | langchain4j-kotlin | 36 | 4 | [link](https://github.com/kpavlov/langchain4j-kotlin) |
-| WolfLink-DevTeam | lite-etl | 35 | 1 | [link](https://github.com/WolfLink-DevTeam/lite-etl) |
 | SaiUpadhyayula | langchain4j-pdf-assistant | 35 | 15 | [link](https://github.com/SaiUpadhyayula/langchain4j-pdf-assistant) |
+| WolfLink-DevTeam | lite-etl | 34 | 1 | [link](https://github.com/WolfLink-DevTeam/lite-etl) |
 | LiteVar | LiteAgent | 31 | 5 | [link](https://github.com/LiteVar/LiteAgent) |
 | akka | akka-sdk | 30 | 16 | [link](https://github.com/akka/akka-sdk) |
 | googleapis | mcp-toolbox-sdk-java | 30 | 14 | [link](https://github.com/googleapis/mcp-toolbox-sdk-java) |
@@ -132,9 +132,9 @@
 | marcushellberg | spring-boot-react-langchain-chatgpt | 25 | 15 | [link](https://github.com/marcushellberg/spring-boot-react-langchain-chatgpt) |
 
 ---
-* **Last scrape:** 2026-12-06T07:21:14.685Z
+* **Last scrape:** 2026-12-13T13:43:56.965Z
 * **Total pages scraped:** 51
-* **Repos found:** 1495
-* **Repos filtered out (< 25 stars):** 1369
-* **Total possible repositories:** 1995
-* **Percent processed:** 74.9%
+* **Repos found:** 1492
+* **Repos filtered out (< 25 stars):** 1366
+* **Total possible repositories:** 2000
+* **Percent processed:** 74.6%
