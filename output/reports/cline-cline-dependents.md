@@ -4,19 +4,19 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| hubotio | hubot | 16797 | 3705 | [link](https://github.com/hubotio/hubot) |
-| HarnessRouter | harnessrouter | 4648 | 518 | [link](https://github.com/HarnessRouter/harnessrouter) |
+| hubotio | hubot | 16796 | 3704 | [link](https://github.com/hubotio/hubot) |
+| HarnessRouter | harnessrouter | 4678 | 521 | [link](https://github.com/HarnessRouter/harnessrouter) |
 | botwillacceptanything | botwillacceptanything | 927 | 90 | [link](https://github.com/botwillacceptanything/botwillacceptanything) |
 | nandub | hubot-irc | 300 | 125 | [link](https://github.com/nandub/hubot-irc) |
-| juttle | juttle | 291 | 21 | [link](https://github.com/juttle/juttle) |
+| juttle | juttle | 290 | 21 | [link](https://github.com/juttle/juttle) |
 | imsky | pull-review | 209 | 15 | [link](https://github.com/imsky/pull-review) |
-| tlikai | hwamei | 198 | 26 | [link](https://github.com/tlikai/hwamei) |
+| tlikai | hwamei | 199 | 26 | [link](https://github.com/tlikai/hwamei) |
 | xmppjs | hubot-xmpp | 181 | 97 | [link](https://github.com/xmppjs/hubot-xmpp) |
 | lukefx | hubot-telegram | 160 | 41 | [link](https://github.com/lukefx/hubot-telegram) |
 | stephenyeargin | hubot-grafana | 154 | 45 | [link](https://github.com/stephenyeargin/hubot-grafana) |
 | hawkins | groupme-at-all | 109 | 288 | [link](https://github.com/hawkins/groupme-at-all) |
 | hubot-archive | hubot-business-cat | 104 | 47 | [link](https://github.com/hubot-archive/hubot-business-cat) |
-| NVIDIA | NeMo-Fabric | 85 | 54 | [link](https://github.com/NVIDIA/NeMo-Fabric) |
+| NVIDIA | NeMo-Fabric | 91 | 56 | [link](https://github.com/NVIDIA/NeMo-Fabric) |
 | hubot-archive | hubot-pager-me | 73 | 93 | [link](https://github.com/hubot-archive/hubot-pager-me) |
 | devschile | huemul | 72 | 74 | [link](https://github.com/devschile/huemul) |
 | hubotio | hubot-redis-brain | 70 | 60 | [link](https://github.com/hubotio/hubot-redis-brain) |
@@ -38,9 +38,9 @@
 | hubot-archive | hubot-seen | 25 | 12 | [link](https://github.com/hubot-archive/hubot-seen) |
 
 ---
-* **Last scrape:** 2026-12-06T08:12:50.714Z
+* **Last scrape:** 2026-12-13T15:43:33.613Z
 * **Total pages scraped:** 29
-* **Repos found:** 788
-* **Repos filtered out (< 25 stars):** 756
-* **Total possible repositories:** 3350
+* **Repos found:** 789
+* **Repos filtered out (< 25 stars):** 757
+* **Total possible repositories:** 3353
 * **Percent processed:** 23.5%
