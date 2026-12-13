@@ -4,12 +4,12 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| OWASP | crAPI | 1661 | 699 | [link](https://github.com/OWASP/crAPI) |
-| damklis | DataEngineeringProject | 1445 | 284 | [link](https://github.com/damklis/DataEngineeringProject) |
+| OWASP | crAPI | 1670 | 708 | [link](https://github.com/OWASP/crAPI) |
+| damklis | DataEngineeringProject | 1447 | 286 | [link](https://github.com/damklis/DataEngineeringProject) |
 | sajib1066 | django-event-management | 181 | 93 | [link](https://github.com/sajib1066/django-event-management) |
-| frg-fossee | eSim-Cloud | 172 | 247 | [link](https://github.com/frg-fossee/eSim-Cloud) |
+| frg-fossee | eSim-Cloud | 172 | 248 | [link](https://github.com/frg-fossee/eSim-Cloud) |
 | cyantarek | django-microservices | 164 | 86 | [link](https://github.com/cyantarek/django-microservices) |
-| drshahizan | special-topic-data-engineering | 130 | 81 | [link](https://github.com/drshahizan/special-topic-data-engineering) |
+| drshahizan | special-topic-data-engineering | 129 | 81 | [link](https://github.com/drshahizan/special-topic-data-engineering) |
 | sodrooome | django-microservice | 84 | 41 | [link](https://github.com/sodrooome/django-microservice) |
 | depictio | depictio | 80 | 5 | [link](https://github.com/depictio/depictio) |
 | alialaei1 | IOT-MQTT-Dashboard-for-ESP32-Plant-Sensor | 62 | 18 | [link](https://github.com/alialaei1/IOT-MQTT-Dashboard-for-ESP32-Plant-Sensor) |
@@ -27,9 +27,9 @@
 | leopardslab | CrawlerX | 25 | 18 | [link](https://github.com/leopardslab/CrawlerX) |
 
 ---
-* **Last scrape:** 2026-12-06T07:18:34.941Z
-* **Total pages scraped:** 137
-* **Repos found:** 4066
-* **Repos filtered out (< 25 stars):** 4045
-* **Total possible repositories:** 12632
-* **Percent processed:** 32.2%
+* **Last scrape:** 2026-12-13T13:38:52.676Z
+* **Total pages scraped:** 136
+* **Repos found:** 4036
+* **Repos filtered out (< 25 stars):** 4015
+* **Total possible repositories:** 12633
+* **Percent processed:** 31.9%
