@@ -4,15 +4,15 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| OpenSignLabs | OpenSign | 7390 | 879 | [link](https://github.com/OpenSignLabs/OpenSign) |
-| parse-community | parse-dashboard | 3808 | 1410 | [link](https://github.com/parse-community/parse-dashboard) |
-| parse-community | parse-server-example | 1900 | 5243 | [link](https://github.com/parse-community/parse-server-example) |
-| parse-community | Parse-SDK-JS | 1341 | 599 | [link](https://github.com/parse-community/Parse-SDK-JS) |
-| Eleven-Trading | TradeNote | 989 | 291 | [link](https://github.com/Eleven-Trading/TradeNote) |
+| OpenSignLabs | OpenSign | 7427 | 883 | [link](https://github.com/OpenSignLabs/OpenSign) |
+| parse-community | parse-dashboard | 3808 | 1409 | [link](https://github.com/parse-community/parse-dashboard) |
+| parse-community | parse-server-example | 1900 | 5244 | [link](https://github.com/parse-community/parse-server-example) |
+| parse-community | Parse-SDK-JS | 1341 | 598 | [link](https://github.com/parse-community/Parse-SDK-JS) |
+| Eleven-Trading | TradeNote | 994 | 291 | [link](https://github.com/Eleven-Trading/TradeNote) |
 | parse-community | parse-php-sdk | 807 | 343 | [link](https://github.com/parse-community/parse-php-sdk) |
 | yongjhih | docker-parse-server | 471 | 160 | [link](https://github.com/yongjhih/docker-parse-server) |
 | elrumo | icon-brew | 324 | 7 | [link](https://github.com/elrumo/icon-brew) |
-| shiki | kaiseki | 222 | 41 | [link](https://github.com/shiki/kaiseki) |
+| shiki | kaiseki | 221 | 41 | [link](https://github.com/shiki/kaiseki) |
 | bakery | todomvc-react-native | 150 | 33 | [link](https://github.com/bakery/todomvc-react-native) |
 | ArnaudValensi | docker-parse-server-git-deploy | 145 | 10 | [link](https://github.com/ArnaudValensi/docker-parse-server-git-deploy) |
 | bakery | baker | 105 | 17 | [link](https://github.com/bakery/baker) |
@@ -37,13 +37,13 @@
 | SashiDo | content-moderation-application | 30 | 10 | [link](https://github.com/SashiDo/content-moderation-application) |
 | zebapy | react-redux-parse-server | 29 | 7 | [link](https://github.com/zebapy/react-redux-parse-server) |
 | bakery | pokemon-map | 29 | 4 | [link](https://github.com/bakery/pokemon-map) |
-| gimdongwoo | docker-parse-mongo | 29 | 4 | [link](https://github.com/gimdongwoo/docker-parse-mongo) |
+| gimdongwoo | docker-parse-mongo | 28 | 4 | [link](https://github.com/gimdongwoo/docker-parse-mongo) |
 | UWSysLab | diamond | 27 | 3 | [link](https://github.com/UWSysLab/diamond) |
 
 ---
-* **Last scrape:** 2026-12-06T08:12:47.410Z
+* **Last scrape:** 2026-12-13T15:43:06.732Z
 * **Total pages scraped:** 26
-* **Repos found:** 731
-* **Repos filtered out (< 25 stars):** 696
-* **Total possible repositories:** 4183
-* **Percent processed:** 17.5%
+* **Repos found:** 728
+* **Repos filtered out (< 25 stars):** 693
+* **Total possible repositories:** 4184
+* **Percent processed:** 17.4%
