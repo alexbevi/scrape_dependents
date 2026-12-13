@@ -4,60 +4,60 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| voxel51 | fiftyone | 11373 | 860 | [link](https://github.com/voxel51/fiftyone) |
-| CarterPerez-dev | Cybersecurity-Projects | 9816 | 1449 | [link](https://github.com/CarterPerez-dev/Cybersecurity-Projects) |
-| openedx | openedx-platform | 8265 | 4396 | [link](https://github.com/openedx/openedx-platform) |
-| zilliztech | GPTCache | 8233 | 607 | [link](https://github.com/zilliztech/GPTCache) |
-| samuelclay | NewsBlur | 7713 | 1053 | [link](https://github.com/samuelclay/NewsBlur) |
-| guardicore | monkey | 7140 | 827 | [link](https://github.com/guardicore/monkey) |
-| StackStorm | st2 | 6572 | 801 | [link](https://github.com/StackStorm/st2) |
-| pallets-eco | flask-admin | 6077 | 1646 | [link](https://github.com/pallets-eco/flask-admin) |
-| realpython | materials | 5233 | 5262 | [link](https://github.com/realpython/materials) |
+| voxel51 | fiftyone | 11392 | 861 | [link](https://github.com/voxel51/fiftyone) |
+| CarterPerez-dev | Cybersecurity-Projects | 10057 | 1485 | [link](https://github.com/CarterPerez-dev/Cybersecurity-Projects) |
+| openedx | openedx-platform | 8270 | 4392 | [link](https://github.com/openedx/openedx-platform) |
+| zilliztech | GPTCache | 8241 | 607 | [link](https://github.com/zilliztech/GPTCache) |
+| samuelclay | NewsBlur | 7717 | 1055 | [link](https://github.com/samuelclay/NewsBlur) |
+| guardicore | monkey | 7148 | 828 | [link](https://github.com/guardicore/monkey) |
+| StackStorm | st2 | 6577 | 805 | [link](https://github.com/StackStorm/st2) |
+| pallets-eco | flask-admin | 6077 | 1648 | [link](https://github.com/pallets-eco/flask-admin) |
+| realpython | materials | 5233 | 5261 | [link](https://github.com/realpython/materials) |
 | jkbrzt | cloudtunes | 2505 | 228 | [link](https://github.com/jkbrzt/cloudtunes) |
-| hystax | optscale | 2261 | 341 | [link](https://github.com/hystax/optscale) |
-| uriyyo | fastapi-pagination | 1694 | 180 | [link](https://github.com/uriyyo/fastapi-pagination) |
-| pallets-eco | flask-security-3.0 | 1620 | 498 | [link](https://github.com/pallets-eco/flask-security-3.0) |
-| sintel-dev | Orion | 1373 | 208 | [link](https://github.com/sintel-dev/Orion) |
-| talkpython | mastering-pycharm-course | 1220 | 713 | [link](https://github.com/talkpython/mastering-pycharm-course) |
-| jowilf | starlette-admin | 1072 | 104 | [link](https://github.com/jowilf/starlette-admin) |
-| lingthio | Flask-User | 1072 | 298 | [link](https://github.com/lingthio/Flask-User) |
+| hystax | optscale | 2265 | 344 | [link](https://github.com/hystax/optscale) |
+| uriyyo | fastapi-pagination | 1697 | 181 | [link](https://github.com/uriyyo/fastapi-pagination) |
+| pallets-eco | flask-security-3.0 | 1619 | 499 | [link](https://github.com/pallets-eco/flask-security-3.0) |
+| sintel-dev | Orion | 1374 | 209 | [link](https://github.com/sintel-dev/Orion) |
+| talkpython | mastering-pycharm-course | 1220 | 712 | [link](https://github.com/talkpython/mastering-pycharm-course) |
+| lingthio | Flask-User | 1073 | 299 | [link](https://github.com/lingthio/Flask-User) |
+| jowilf | starlette-admin | 1072 | 105 | [link](https://github.com/jowilf/starlette-admin) |
 | voilet | cmdb | 1061 | 581 | [link](https://github.com/voilet/cmdb) |
-| seasonstar | bibi | 1049 | 302 | [link](https://github.com/seasonstar/bibi) |
-| 51bitquant | binance_grid_trader | 997 | 297 | [link](https://github.com/51bitquant/binance_grid_trader) |
+| seasonstar | bibi | 1050 | 302 | [link](https://github.com/seasonstar/bibi) |
+| 51bitquant | binance_grid_trader | 995 | 296 | [link](https://github.com/51bitquant/binance_grid_trader) |
 | klen | mixer | 952 | 91 | [link](https://github.com/klen/mixer) |
 | scottrogowski | mongita | 930 | 27 | [link](https://github.com/scottrogowski/mongita) |
-| huggingface | dataset-viewer | 913 | 147 | [link](https://github.com/huggingface/dataset-viewer) |
-| ristekoss | susunjadwal-backend | 858 | 11 | [link](https://github.com/ristekoss/susunjadwal-backend) |
+| huggingface | dataset-viewer | 914 | 152 | [link](https://github.com/huggingface/dataset-viewer) |
+| ristekoss | susunjadwal-backend | 857 | 11 | [link](https://github.com/ristekoss/susunjadwal-backend) |
 | MongoEngine | flask-mongoengine | 826 | 244 | [link](https://github.com/MongoEngine/flask-mongoengine) |
-| xbow-engineering | validation-benchmarks | 757 | 239 | [link](https://github.com/xbow-engineering/validation-benchmarks) |
+| xbow-engineering | validation-benchmarks | 764 | 239 | [link](https://github.com/xbow-engineering/validation-benchmarks) |
 | MongoEngine | django-mongoengine | 748 | 192 | [link](https://github.com/MongoEngine/django-mongoengine) |
 | ztosec | secscan-authcheck | 744 | 158 | [link](https://github.com/ztosec/secscan-authcheck) |
-| DataDog | dd-trace-py | 655 | 593 | [link](https://github.com/DataDog/dd-trace-py) |
+| DataDog | dd-trace-py | 654 | 598 | [link](https://github.com/DataDog/dd-trace-py) |
 | syrusakbary | Flask-SuperAdmin | 639 | 129 | [link](https://github.com/syrusakbary/Flask-SuperAdmin) |
-| gl4ssesbo1 | Nebula | 634 | 110 | [link](https://github.com/gl4ssesbo1/Nebula) |
+| gl4ssesbo1 | Nebula | 634 | 109 | [link](https://github.com/gl4ssesbo1/Nebula) |
 | wyounas | homer | 630 | 35 | [link](https://github.com/wyounas/homer) |
 | davidlatwe | montydb | 618 | 37 | [link](https://github.com/davidlatwe/montydb) |
 | umutbozkurt | django-rest-framework-mongoengine | 616 | 172 | [link](https://github.com/umutbozkurt/django-rest-framework-mongoengine) |
-| talkpython | data-driven-web-apps-with-flask | 539 | 493 | [link](https://github.com/talkpython/data-driven-web-apps-with-flask) |
-| closeio | flask-mongorest | 518 | 85 | [link](https://github.com/closeio/flask-mongorest) |
+| talkpython | data-driven-web-apps-with-flask | 539 | 494 | [link](https://github.com/talkpython/data-driven-web-apps-with-flask) |
+| closeio | flask-mongorest | 517 | 85 | [link](https://github.com/closeio/flask-mongorest) |
 | pulp | pulp | 507 | 163 | [link](https://github.com/pulp/pulp) |
 | DingGuodong | LinuxBashShellScriptForOps | 476 | 309 | [link](https://github.com/DingGuodong/LinuxBashShellScriptForOps) |
-| clearml | clearml-server | 469 | 172 | [link](https://github.com/clearml/clearml-server) |
+| clearml | clearml-server | 470 | 171 | [link](https://github.com/clearml/clearml-server) |
 | EthTx | ethtx | 454 | 72 | [link](https://github.com/EthTx/ethtx) |
 | flyhigher139 | OctBlog | 439 | 141 | [link](https://github.com/flyhigher139/OctBlog) |
-| PacktPublishing | Building-Python-Microservices-with-FastAPI | 416 | 188 | [link](https://github.com/PacktPublishing/Building-Python-Microservices-with-FastAPI) |
+| PacktPublishing | Building-Python-Microservices-with-FastAPI | 418 | 188 | [link](https://github.com/PacktPublishing/Building-Python-Microservices-with-FastAPI) |
 | TeamvisionCorp | TeamVision | 405 | 143 | [link](https://github.com/TeamvisionCorp/TeamVision) |
 | jtushman | state_machine | 405 | 27 | [link](https://github.com/jtushman/state_machine) |
 | e-m-b-a | embark | 399 | 69 | [link](https://github.com/e-m-b-a/embark) |
-| JavisVerse | JavisDiT | 389 | 33 | [link](https://github.com/JavisVerse/JavisDiT) |
+| JavisVerse | JavisDiT | 390 | 33 | [link](https://github.com/JavisVerse/JavisDiT) |
 | Den1al | JSShell | 365 | 68 | [link](https://github.com/Den1al/JSShell) |
 | arthurio | fastapi-filter | 332 | 48 | [link](https://github.com/arthurio/fastapi-filter) |
 | ant4g0nist | Susanoo | 325 | 54 | [link](https://github.com/ant4g0nist/Susanoo) |
-| CyberCX-STA | PurpleOps | 321 | 57 | [link](https://github.com/CyberCX-STA/PurpleOps) |
+| CyberCX-STA | PurpleOps | 321 | 58 | [link](https://github.com/CyberCX-STA/PurpleOps) |
 | mikeckennedy | mongodb-quickstart-course | 312 | 300 | [link](https://github.com/mikeckennedy/mongodb-quickstart-course) |
-| sahildua2305 | hackIDE | 302 | 125 | [link](https://github.com/sahildua2305/hackIDE) |
+| sahildua2305 | hackIDE | 302 | 126 | [link](https://github.com/sahildua2305/hackIDE) |
 | graphql-python | graphene-mongo | 288 | 111 | [link](https://github.com/graphql-python/graphene-mongo) |
-| digiteinfotech | kairon | 283 | 89 | [link](https://github.com/digiteinfotech/kairon) |
+| digiteinfotech | kairon | 283 | 90 | [link](https://github.com/digiteinfotech/kairon) |
 | beer-garden | beer-garden | 283 | 38 | [link](https://github.com/beer-garden/beer-garden) |
 | we45 | ThreatPlaybook | 280 | 61 | [link](https://github.com/we45/ThreatPlaybook) |
 | zhanggao2013 | AmazingQuant | 277 | 80 | [link](https://github.com/zhanggao2013/AmazingQuant) |
@@ -66,38 +66,38 @@
 | EthTx | ethtx_ce | 264 | 59 | [link](https://github.com/EthTx/ethtx_ce) |
 | hmarr | django-mumblr | 252 | 40 | [link](https://github.com/hmarr/django-mumblr) |
 | swiftsketch | SwiftSketch | 246 | 14 | [link](https://github.com/swiftsketch/SwiftSketch) |
-| INGInious | INGInious | 244 | 154 | [link](https://github.com/INGInious/INGInious) |
+| INGInious | INGInious | 244 | 153 | [link](https://github.com/INGInious/INGInious) |
 | jazzband | django-mongonaut | 238 | 61 | [link](https://github.com/jazzband/django-mongonaut) |
 | shogunlab | building-c2-implants-in-cpp | 238 | 39 | [link](https://github.com/shogunlab/building-c2-implants-in-cpp) |
-| momosecurity | Mloger | 237 | 66 | [link](https://github.com/momosecurity/Mloger) |
+| momosecurity | Mloger | 236 | 65 | [link](https://github.com/momosecurity/Mloger) |
 | UWFlow | rmc | 231 | 72 | [link](https://github.com/UWFlow/rmc) |
-| siegfried415 | portia-dashboard | 230 | 76 | [link](https://github.com/siegfried415/portia-dashboard) |
+| siegfried415 | portia-dashboard | 229 | 76 | [link](https://github.com/siegfried415/portia-dashboard) |
 | Shenyi-Z | ToCa | 228 | 11 | [link](https://github.com/Shenyi-Z/ToCa) |
+| schapman1974 | tinymongo | 218 | 34 | [link](https://github.com/schapman1974/tinymongo) |
 | scionoftech | FastAPI-Full-Stack-Samples | 218 | 42 | [link](https://github.com/scionoftech/FastAPI-Full-Stack-Samples) |
-| schapman1974 | tinymongo | 217 | 32 | [link](https://github.com/schapman1974/tinymongo) |
 | sloria | PythonORMSleepy | 209 | 37 | [link](https://github.com/sloria/PythonORMSleepy) |
 | albert-feng | blade-fury | 209 | 94 | [link](https://github.com/albert-feng/blade-fury) |
 | cap-ntu | ML-Model-CI | 198 | 34 | [link](https://github.com/cap-ntu/ML-Model-CI) |
 | baichuan-inc | Baichuan-Omni-1.5 | 196 | 9 | [link](https://github.com/baichuan-inc/Baichuan-Omni-1.5) |
 | openelections | openelections-core | 195 | 106 | [link](https://github.com/openelections/openelections-core) |
-| fredfeng0326 | Scraping | 193 | 37 | [link](https://github.com/fredfeng0326/Scraping) |
+| fredfeng0326 | Scraping | 194 | 37 | [link](https://github.com/fredfeng0326/Scraping) |
 | omegaml | minibatch | 188 | 16 | [link](https://github.com/omegaml/minibatch) |
 | BasedLabs | NoLabs | 180 | 16 | [link](https://github.com/BasedLabs/NoLabs) |
 | python-cn | firefly | 180 | 46 | [link](https://github.com/python-cn/firefly) |
 | flink-extended | ai-flow | 179 | 34 | [link](https://github.com/flink-extended/ai-flow) |
 | mikeckennedy | mongodb-for-python-developers | 175 | 97 | [link](https://github.com/mikeckennedy/mongodb-for-python-developers) |
 | AdaCache-DiT | AdaCache | 173 | 11 | [link](https://github.com/AdaCache-DiT/AdaCache) |
-| MolSSI | QCFractal | 171 | 58 | [link](https://github.com/MolSSI/QCFractal) |
+| MolSSI | QCFractal | 171 | 59 | [link](https://github.com/MolSSI/QCFractal) |
 | thu-nics | ViDiT-Q | 170 | 28 | [link](https://github.com/thu-nics/ViDiT-Q) |
-| Patrowl | PatrowlHears | 170 | 51 | [link](https://github.com/Patrowl/PatrowlHears) |
+| Patrowl | PatrowlHears | 170 | 50 | [link](https://github.com/Patrowl/PatrowlHears) |
 | realpython | book2-exercises | 169 | 194 | [link](https://github.com/realpython/book2-exercises) |
 | ML-TANGO | TANGO | 168 | 44 | [link](https://github.com/ML-TANGO/TANGO) |
 | rozza | flask-tumblelog | 166 | 60 | [link](https://github.com/rozza/flask-tumblelog) |
 | marcopaz | is-service-up | 166 | 26 | [link](https://github.com/marcopaz/is-service-up) |
 | senghoo | wordai | 163 | 17 | [link](https://github.com/senghoo/wordai) |
 | day0market | pyalgotrader | 160 | 57 | [link](https://github.com/day0market/pyalgotrader) |
+| benjihillard | English-Dictionary-Database | 154 | 21 | [link](https://github.com/benjihillard/English-Dictionary-Database) |
 | mrjoes | flask-admin | 154 | 77 | [link](https://github.com/mrjoes/flask-admin) |
-| benjihillard | English-Dictionary-Database | 153 | 22 | [link](https://github.com/benjihillard/English-Dictionary-Database) |
 | gofynd | flask-full | 151 | 32 | [link](https://github.com/gofynd/flask-full) |
 | potpie-ai | momentum-core | 148 | 18 | [link](https://github.com/potpie-ai/momentum-core) |
 | jamf | JAWA | 148 | 12 | [link](https://github.com/jamf/JAWA) |
@@ -105,8 +105,8 @@
 | hansonkd | FlaskBootstrapSecurity | 145 | 35 | [link](https://github.com/hansonkd/FlaskBootstrapSecurity) |
 | cyhex | streamcrab | 144 | 45 | [link](https://github.com/cyhex/streamcrab) |
 | nocproject | noc | 140 | 39 | [link](https://github.com/nocproject/noc) |
-| eai-lab | On-device-Sora | 140 | 18 | [link](https://github.com/eai-lab/On-device-Sora) |
-| InterDigitalInc | CompressAI-Vision | 133 | 11 | [link](https://github.com/InterDigitalInc/CompressAI-Vision) |
+| eai-lab | On-device-Sora | 139 | 17 | [link](https://github.com/eai-lab/On-device-Sora) |
+| InterDigitalInc | CompressAI-Vision | 134 | 11 | [link](https://github.com/InterDigitalInc/CompressAI-Vision) |
 | mernjs | create-mern-app | 129 | 16 | [link](https://github.com/mernjs/create-mern-app) |
 | ip-tools | patzilla | 128 | 34 | [link](https://github.com/ip-tools/patzilla) |
 | hustvl | OmniMamba | 126 | 5 | [link](https://github.com/hustvl/OmniMamba) |
@@ -119,7 +119,7 @@
 | KCarretto | Arsenal | 111 | 33 | [link](https://github.com/KCarretto/Arsenal) |
 | alexandre-old | flask-rest-template | 111 | 21 | [link](https://github.com/alexandre-old/flask-rest-template) |
 | jschrewe | django-mongoadmin | 111 | 35 | [link](https://github.com/jschrewe/django-mongoadmin) |
-| guiqiqi | leaf | 110 | 11 | [link](https://github.com/guiqiqi/leaf) |
+| guiqiqi | leaf | 110 | 10 | [link](https://github.com/guiqiqi/leaf) |
 | cnbeining | autotimecode | 109 | 4 | [link](https://github.com/cnbeining/autotimecode) |
 | defshine | cleanblog | 109 | 28 | [link](https://github.com/defshine/cleanblog) |
 | omegaml | omegaml | 108 | 18 | [link](https://github.com/omegaml/omegaml) |
@@ -144,8 +144,8 @@
 | janusz-skonieczny | flask-social-blueprint | 83 | 27 | [link](https://github.com/janusz-skonieczny/flask-social-blueprint) |
 | BillBillBillBill | NewsCrawler | 82 | 11 | [link](https://github.com/BillBillBillBill/NewsCrawler) |
 | imvinaypatil | kinetick | 81 | 34 | [link](https://github.com/imvinaypatil/kinetick) |
+| BurkovBA | django-rest-framework-mongoengine-example | 81 | 41 | [link](https://github.com/BurkovBA/django-rest-framework-mongoengine-example) |
 | project-anuvaad | anuvaad | 80 | 53 | [link](https://github.com/project-anuvaad/anuvaad) |
-| BurkovBA | django-rest-framework-mongoengine-example | 80 | 41 | [link](https://github.com/BurkovBA/django-rest-framework-mongoengine-example) |
 | QiCodeCN | TestProjectManagement | 79 | 26 | [link](https://github.com/QiCodeCN/TestProjectManagement) |
 | Akagi201 | learning-python | 79 | 101 | [link](https://github.com/Akagi201/learning-python) |
 | rdkls | gps-tracker-server | 79 | 46 | [link](https://github.com/rdkls/gps-tracker-server) |
@@ -167,11 +167,11 @@
 | waynerv | originblog | 66 | 10 | [link](https://github.com/waynerv/originblog) |
 | koblas | spiro | 66 | 20 | [link](https://github.com/koblas/spiro) |
 | Seraf | LISA | 65 | 11 | [link](https://github.com/Seraf/LISA) |
+| vision-x-nyu | pisa-experiments | 63 | 3 | [link](https://github.com/vision-x-nyu/pisa-experiments) |
 | NatLabRockies | alfalfa | 63 | 20 | [link](https://github.com/NatLabRockies/alfalfa) |
 | PanAndy | quant_share | 63 | 22 | [link](https://github.com/PanAndy/quant_share) |
 | rehe0x | bthello | 63 | 30 | [link](https://github.com/rehe0x/bthello) |
 | dongweiming | daenerys | 63 | 28 | [link](https://github.com/dongweiming/daenerys) |
-| vision-x-nyu | pisa-experiments | 62 | 3 | [link](https://github.com/vision-x-nyu/pisa-experiments) |
 | hiroaki-yamamoto | mongoengine-goodjson | 62 | 19 | [link](https://github.com/hiroaki-yamamoto/mongoengine-goodjson) |
 | hzeyuan | funTools | 62 | 6 | [link](https://github.com/hzeyuan/funTools) |
 | Wintellect | WintellectWebinars | 62 | 101 | [link](https://github.com/Wintellect/WintellectWebinars) |
@@ -187,11 +187,11 @@
 | kaiyuanshe | open-hackathon | 56 | 38 | [link](https://github.com/kaiyuanshe/open-hackathon) |
 | UNSW-CEEM | energy-market-deep-learning | 56 | 19 | [link](https://github.com/UNSW-CEEM/energy-market-deep-learning) |
 | better-sre | sre-script | 56 | 21 | [link](https://github.com/better-sre/sre-script) |
-| nicholaskajoh | devsearch | 56 | 13 | [link](https://github.com/nicholaskajoh/devsearch) |
 | ashcrow | flask-track-usage | 56 | 35 | [link](https://github.com/ashcrow/flask-track-usage) |
 | DoubleCiti | daimaduan.com | 56 | 16 | [link](https://github.com/DoubleCiti/daimaduan.com) |
 | msoedov | flask-graphql-example | 55 | 7 | [link](https://github.com/msoedov/flask-graphql-example) |
-| KubeDev | rotten-potatoes | 54 | 945 | [link](https://github.com/KubeDev/rotten-potatoes) |
+| KubeDev | rotten-potatoes | 54 | 944 | [link](https://github.com/KubeDev/rotten-potatoes) |
+| nicholaskajoh | devsearch | 54 | 13 | [link](https://github.com/nicholaskajoh/devsearch) |
 | closeio | cleancat | 53 | 9 | [link](https://github.com/closeio/cleancat) |
 | tychen-SJTU | MECD-Benchmark | 52 | 2 | [link](https://github.com/tychen-SJTU/MECD-Benchmark) |
 | thanh-cao | ms3-stock-management | 52 | 29 | [link](https://github.com/thanh-cao/ms3-stock-management) |
@@ -199,15 +199,15 @@
 | alp82 | goodwatch-monorepo | 51 | 7 | [link](https://github.com/alp82/goodwatch-monorepo) |
 | Relph1119 | fastapi-learning-notes | 51 | 7 | [link](https://github.com/Relph1119/fastapi-learning-notes) |
 | MongoEngine | extras-mongoengine | 50 | 34 | [link](https://github.com/MongoEngine/extras-mongoengine) |
+| reducto-sigcomm-2020 | reducto | 49 | 20 | [link](https://github.com/reducto-sigcomm-2020/reducto) |
 | mgilangjanuar | line-chatbot-boilerplate | 49 | 17 | [link](https://github.com/mgilangjanuar/line-chatbot-boilerplate) |
 | fastlane-queue | fastlane | 48 | 13 | [link](https://github.com/fastlane-queue/fastlane) |
 | DiscordGIR | GIRRewrite | 48 | 35 | [link](https://github.com/DiscordGIR/GIRRewrite) |
-| reducto-sigcomm-2020 | reducto | 48 | 20 | [link](https://github.com/reducto-sigcomm-2020/reducto) |
 | osteele | matrix-archive | 48 | 14 | [link](https://github.com/osteele/matrix-archive) |
 | SPuerBRead | kun | 47 | 12 | [link](https://github.com/SPuerBRead/kun) |
 | s-tip | stip-common | 47 | 11 | [link](https://github.com/s-tip/stip-common) |
 | GetmeUK | MongoFrames | 47 | 8 | [link](https://github.com/GetmeUK/MongoFrames) |
-| mburaksayici | FinancialAdvisorGPT | 46 | 10 | [link](https://github.com/mburaksayici/FinancialAdvisorGPT) |
+| mburaksayici | FinancialAdvisorGPT | 46 | 9 | [link](https://github.com/mburaksayici/FinancialAdvisorGPT) |
 | YH0517 | AFLoc | 46 | 2 | [link](https://github.com/YH0517/AFLoc) |
 | blprnt | dataart_old | 46 | 58 | [link](https://github.com/blprnt/dataart_old) |
 | Jigsaw-Code | altitude | 45 | 10 | [link](https://github.com/Jigsaw-Code/altitude) |
@@ -220,6 +220,7 @@
 | yuzeming | CEACStatTracker | 42 | 13 | [link](https://github.com/yuzeming/CEACStatTracker) |
 | rajagurunath | lakehouse-sharing | 42 | 11 | [link](https://github.com/rajagurunath/lakehouse-sharing) |
 | splunk | splunk-connect-for-snmp | 42 | 26 | [link](https://github.com/splunk/splunk-connect-for-snmp) |
+| FirmwareDroid | FirmwareDroid | 42 | 3 | [link](https://github.com/FirmwareDroid/FirmwareDroid) |
 | DahaWong | castpod | 42 | 4 | [link](https://github.com/DahaWong/castpod) |
 | cve-search | CveXplore | 42 | 23 | [link](https://github.com/cve-search/CveXplore) |
 | materialsproject | MPContribs | 42 | 30 | [link](https://github.com/materialsproject/MPContribs) |
@@ -228,7 +229,6 @@
 | wpjunior | django-mongotools | 41 | 11 | [link](https://github.com/wpjunior/django-mongotools) |
 | PacktPublishing | Flask-Building-Python-Web-Services | 41 | 34 | [link](https://github.com/PacktPublishing/Flask-Building-Python-Web-Services) |
 | wlanslovenija | PiplMesh | 40 | 15 | [link](https://github.com/wlanslovenija/PiplMesh) |
-| FirmwareDroid | FirmwareDroid | 40 | 3 | [link](https://github.com/FirmwareDroid/FirmwareDroid) |
 | usnistgov | MDCS | 40 | 40 | [link](https://github.com/usnistgov/MDCS) |
 | huntwelch | MongoBot | 40 | 14 | [link](https://github.com/huntwelch/MongoBot) |
 | LeeMendelowitz | DCMetroMetrics | 40 | 11 | [link](https://github.com/LeeMendelowitz/DCMetroMetrics) |
@@ -243,14 +243,14 @@
 | yuzhanglong | EasyQuestionnaire-backend | 37 | 20 | [link](https://github.com/yuzhanglong/EasyQuestionnaire-backend) |
 | dcrosta | plog | 37 | 4 | [link](https://github.com/dcrosta/plog) |
 | gufolabs | noc | 36 | 6 | [link](https://github.com/gufolabs/noc) |
-| PacktPublishing | Mastering-Flask-Web-Development | 36 | 18 | [link](https://github.com/PacktPublishing/Mastering-Flask-Web-Development) |
 | lqrhy3 | skin-disease-recognition | 36 | 5 | [link](https://github.com/lqrhy3/skin-disease-recognition) |
 | immuni-app | immuni-backend-otp | 36 | 5 | [link](https://github.com/immuni-app/immuni-backend-otp) |
-| codefresh-io | steps | 36 | 91 | [link](https://github.com/codefresh-io/steps) |
+| codefresh-io | steps | 36 | 90 | [link](https://github.com/codefresh-io/steps) |
 | DiscordGIR | Bloo | 36 | 7 | [link](https://github.com/DiscordGIR/Bloo) |
 | touilleMan | marshmallow-mongoengine | 36 | 10 | [link](https://github.com/touilleMan/marshmallow-mongoengine) |
 | ryansmccoy | spreadsheets-to-dataframes | 36 | 7 | [link](https://github.com/ryansmccoy/spreadsheets-to-dataframes) |
 | JeanKossaifi | valence_arousal_annotator | 36 | 13 | [link](https://github.com/JeanKossaifi/valence_arousal_annotator) |
+| PacktPublishing | Mastering-Flask-Web-Development | 35 | 18 | [link](https://github.com/PacktPublishing/Mastering-Flask-Web-Development) |
 | LucasHild | revue | 35 | 25 | [link](https://github.com/LucasHild/revue) |
 | GoIT-Python-Web | Py16Web | 34 | 23 | [link](https://github.com/GoIT-Python-Web/Py16Web) |
 | PRIS-CV | seal | 34 | 1 | [link](https://github.com/PRIS-CV/seal) |
@@ -308,9 +308,9 @@
 | berinhard | mongoengine_fuel | 25 | 1 | [link](https://github.com/berinhard/mongoengine_fuel) |
 
 ---
-* **Last scrape:** 2026-12-06T06:44:52.521Z
-* **Total pages scraped:** 278
-* **Repos found:** 8206
-* **Repos filtered out (< 25 stars):** 7904
-* **Total possible repositories:** 27684
-* **Percent processed:** 29.6%
+* **Last scrape:** 2026-12-13T12:30:39.402Z
+* **Total pages scraped:** 277
+* **Repos found:** 8159
+* **Repos filtered out (< 25 stars):** 7857
+* **Total possible repositories:** 27692
+* **Percent processed:** 29.5%
