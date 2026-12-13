@@ -16,84 +16,84 @@ Legend:
 
 | Organization | Repository | Language | Last Scrape | Pages | Found | Filtered | Total Possible | Percent |
 |---|---|---|---|---|---|---|---:|---:|
-| agno-agi | [agno](reports/agno-agi-agno-dependents.md) | Python | 2026-12-06T08:15:28.765Z | 77 | 2273 | 2179 | 3153 | 72.1% |
-| Chainlit | [chainlit](reports/Chainlit-chainlit-dependents.md) | Python | 2026-12-06T07:49:08.348Z | 5 | 133 | 132 | 205 | 64.9% |
-| cline | [cline](reports/cline-cline-dependents.md) | TypeScript | 2026-12-06T08:12:50.714Z | 29 | 788 | 756 | 3350 | 23.5% |
-| crewAIInc | [crewAI](reports/crewAIInc-crewAI-dependents.md) | Python | 2026-12-06T07:55:49.780Z | 448 | 13306 | 12938 | 19713 | 67.5% |
-| deepset-ai | [haystack](reports/deepset-ai-haystack-dependents.md) | Python | 2026-12-06T08:18:27.590Z | 38 | 1109 | 1038 | 1593 | 69.6% |
-| docarray | [docarray](reports/docarray-docarray-dependents.md) | Python | 2026-12-06T08:05:15.745Z | 0 | 0 | 0 | unknown | unknown |
-| e2b-dev | [E2B](reports/e2b-dev-E2B-dependents.md) | TypeScript | 2026-12-06T08:17:47.113Z | 75 | 2131 | 2008 | 3465 | 61.5% |
-| genkit-ai | [genkit](reports/genkit-ai-genkit-dependents.md) | TypeScript | 2026-12-06T07:48:54.755Z | 290 | 8546 | 8501 | 16129 | 53.0% |
-| langchain-ai | [langchain](reports/langchain-ai-langchain-dependents.md) | Python | 2026-12-06T07:07:35.930Z | 452 | 13320 | 12698 | 289126 | 4.6% |
-| langchain-ai | [langchain-mongodb](reports/langchain-ai-langchain-mongodb-dependents.md) | Python | 2026-12-06T06:47:01.575Z | 29 | 857 | 827 | 1278 | 67.1% |
-| langchain-ai | [langchainjs](reports/langchain-ai-langchainjs-dependents.md) | JavaScript | 2026-12-06T07:32:57.384Z | 1003 | 29499 | 28582 | 53638 | 55.0% |
-| langchain-ai | [langgraph](reports/langchain-ai-langgraph-dependents.md) | Python | 2026-12-06T08:28:23.501Z | 1142 | 33921 | 32423 | 47787 | 71.0% |
-| langchain4j | [langchain4j](reports/langchain4j-langchain4j-dependents.md) | Java | 2026-12-06T07:21:14.685Z | 51 | 1495 | 1369 | 1995 | 74.9% |
-| langflow-ai | [langflow](reports/langflow-ai-langflow-dependents.md) | Python | 2026-12-06T08:18:48.663Z | 20 | 578 | 570 | 1499 | 38.6% |
-| mastra-ai | [mastra](reports/mastra-ai-mastra-dependents.md) | TypeScript | 2026-12-06T08:17:52.393Z | 48 | 1399 | 1356 | 2171 | 64.4% |
-| microsoft | [autogen](reports/microsoft-autogen-dependents.md) | Python | 2026-12-06T08:12:13.933Z | 93 | 2731 | 2594 | 4342 | 62.9% |
-| microsoft | [semantic-kernel](reports/microsoft-semantic-kernel-dependents.md) | CSharp | 2026-12-06T08:15:14.836Z | 64 | 1866 | 1779 | 2963 | 63.0% |
-| PrefectHQ | [fastmcp](reports/PrefectHQ-fastmcp-dependents.md) | Python | 2026-12-06T08:07:45.549Z | 382 | 11301 | 10095 | 14955 | 75.6% |
-| pydantic | [pydantic-ai](reports/pydantic-pydantic-ai-dependents.md) | Python | 2026-12-06T08:12:20.017Z | 116 | 3417 | 3218 | 4945 | 69.1% |
-| run-llama | [llama_index](reports/run-llama-llama_index-dependents.md) | Python | 2026-12-06T07:11:46.525Z | 516 | 15267 | 14689 | 25091 | 60.8% |
-| stanfordnlp | [dspy](reports/stanfordnlp-dspy-dependents.md) | Python | 2026-12-06T08:20:09.934Z | 57 | 1664 | 1535 | 2316 | 71.8% |
-| tmc | [langchaingo](reports/tmc-langchaingo-dependents.md) | Go | 2026-12-06T06:42:30.469Z | 46 | 1321 | 1217 | 2194 | 60.2% |
-| vercel | [ai](reports/vercel-ai-dependents.md) | TypeScript | 2026-12-06T09:27:49.943Z | 2341 | 68932 | 65554 | 112170 | 61.5% |
-| zilliztech | [GPTCache](reports/zilliztech-GPTCache-dependents.md) | Python | 2026-12-06T08:05:04.232Z | 103 | 3020 | 2913 | 7710 | 39.2% |
+| agno-agi | [agno](reports/agno-agi-agno-dependents.md) | Python | 2026-12-13T15:47:44.897Z | 77 | 2275 | 2181 | 3179 | 71.6% |
+| Chainlit | [chainlit](reports/Chainlit-chainlit-dependents.md) | Python | 2026-12-13T15:19:26.362Z | 5 | 132 | 131 | 205 | 64.4% |
+| cline | [cline](reports/cline-cline-dependents.md) | TypeScript | 2026-12-13T15:43:33.613Z | 29 | 789 | 757 | 3353 | 23.5% |
+| crewAIInc | [crewAI](reports/crewAIInc-crewAI-dependents.md) | Python | 2026-12-13T15:19:07.167Z | 449 | 13327 | 12958 | 19785 | 67.4% |
+| deepset-ai | [haystack](reports/deepset-ai-haystack-dependents.md) | Python | 2026-12-13T15:50:44.794Z | 38 | 1114 | 1044 | 1608 | 69.3% |
+| docarray | [docarray](reports/docarray-docarray-dependents.md) | Python | 2026-12-13T15:38:10.114Z | 0 | 0 | 0 | unknown | unknown |
+| e2b-dev | [E2B](reports/e2b-dev-E2B-dependents.md) | TypeScript | 2026-12-13T15:48:30.510Z | 76 | 2164 | 2040 | 3530 | 61.3% |
+| genkit-ai | [genkit](reports/genkit-ai-genkit-dependents.md) | TypeScript | 2026-12-13T15:28:43.250Z | 289 | 8540 | 8495 | 16144 | 52.9% |
+| langchain-ai | [langchain](reports/langchain-ai-langchain-dependents.md) | Python | 2026-12-13T17:34:32.244Z | 5907 | 175728 | 171679 | 289526 | 60.7% |
+| langchain-ai | [langchain-mongodb](reports/langchain-ai-langchain-mongodb-dependents.md) | Python | 2026-12-13T12:50:47.298Z | 30 | 864 | 834 | 1288 | 67.1% |
+| langchain-ai | [langchainjs](reports/langchain-ai-langchainjs-dependents.md) | JavaScript | 2026-12-13T13:21:54.795Z | 999 | 29396 | 28473 | 53770 | 54.7% |
+| langchain-ai | [langgraph](reports/langchain-ai-langgraph-dependents.md) | Python | 2026-12-13T14:56:18.013Z | 1150 | 34169 | 32658 | 48229 | 70.8% |
+| langchain4j | [langchain4j](reports/langchain4j-langchain4j-dependents.md) | Java | 2026-12-13T13:43:56.965Z | 51 | 1492 | 1366 | 2000 | 74.6% |
+| langflow-ai | [langflow](reports/langflow-ai-langflow-dependents.md) | Python | 2026-12-13T15:51:14.903Z | 20 | 565 | 556 | 1501 | 37.6% |
+| mastra-ai | [mastra](reports/mastra-ai-mastra-dependents.md) | TypeScript | 2026-12-13T15:50:07.647Z | 48 | 1399 | 1355 | 2184 | 64.1% |
+| microsoft | [autogen](reports/microsoft-autogen-dependents.md) | Python | 2026-12-13T15:45:13.606Z | 92 | 2715 | 2580 | 4348 | 62.4% |
+| microsoft | [semantic-kernel](reports/microsoft-semantic-kernel-dependents.md) | CSharp | 2026-12-13T15:45:58.449Z | 64 | 1858 | 1773 | 2978 | 62.4% |
+| PrefectHQ | [fastmcp](reports/PrefectHQ-fastmcp-dependents.md) | Python | 2026-12-13T15:38:03.019Z | 388 | 11469 | 10252 | 15233 | 75.3% |
+| pydantic | [pydantic-ai](reports/pydantic-pydantic-ai-dependents.md) | Python | 2026-12-13T15:42:40.205Z | 116 | 3422 | 3223 | 4979 | 68.7% |
+| run-llama | [llama_index](reports/run-llama-llama_index-dependents.md) | Python | 2026-12-13T13:15:47.474Z | 514 | 15204 | 14628 | 25126 | 60.5% |
+| stanfordnlp | [dspy](reports/stanfordnlp-dspy-dependents.md) | Python | 2026-12-13T15:50:52.081Z | 57 | 1679 | 1549 | 2345 | 71.6% |
+| tmc | [langchaingo](reports/tmc-langchaingo-dependents.md) | Go | 2026-12-13T12:32:53.219Z | 46 | 1317 | 1213 | 2210 | 59.6% |
+| vercel | [ai](reports/vercel-ai-dependents.md) | TypeScript | 2026-12-13T15:52:42.342Z | 2351 | 69199 | 65784 | 112909 | 61.3% |
+| zilliztech | [GPTCache](reports/zilliztech-GPTCache-dependents.md) | Python | 2026-12-13T15:37:54.564Z | 103 | 3022 | 2915 | 7720 | 39.1% |
 
 ## Driver
 
 | Organization | Repository | Language | Last Scrape | Pages | Found | Filtered | Total Possible | Percent |
 |---|---|---|---|---|---|---|---:|---:|
-| mongo-dart | [mongo_dart](reports/mongo-dart-mongo_dart-dependents.md) | Dart | 2026-12-06T07:20:24.967Z | 51 | 1516 | 1499 | 5681 | 26.7% |
-| mongodb | [mongo-csharp-driver](reports/mongodb-mongo-csharp-driver-dependents.md) | .NET | 2026-12-06T06:30:07.183Z | 31 | 905 | 869 | 89026 | 1.0% |
-| mongodb | [mongo-go-driver](reports/mongodb-mongo-go-driver-dependents.md) | Go | 2026-12-06T06:32:18.157Z | 156 | 4531 | 4179 | 104800 | 4.3% |
-| mongodb | [mongo-java-driver](reports/mongodb-mongo-java-driver-dependents.md) | Java | 2026-12-06T06:33:50.956Z | 266 | 7884 | 7600 | 18603 | 42.4% |
-| mongodb | [mongo-php-library](reports/mongodb-mongo-php-library-dependents.md) | PHP | 2026-12-06T07:31:00.809Z | 221 | 6530 | 6384 | 22614 | 28.9% |
-| mongodb | [mongo-python-driver](reports/mongodb-mongo-python-driver-dependents.md) | Python | 2026-12-06T06:36:12.317Z | 315 | 9181 | 8844 | 412645 | 2.2% |
-| mongodb | [mongo-ruby-driver](reports/mongodb-mongo-ruby-driver-dependents.md) | Ruby | 2026-12-06T06:21:27.922Z | 18 | 507 | 501 | 23203 | 2.2% |
-| mongodb | [mongo-rust-driver](reports/mongodb-mongo-rust-driver-dependents.md) | Rust | 2026-12-06T07:30:09.781Z | 137 | 4006 | 3792 | 12167 | 32.9% |
-| mongodb | [node-mongodb-native](reports/mongodb-node-mongodb-native-dependents.md) | JavaScript | 2026-12-06T07:02:04.995Z | 805 | 23691 | 23267 | 5738275 | 0.4% |
-| twisted | [txmongo](reports/twisted-txmongo-dependents.md) | Python | 2026-12-06T07:12:01.562Z | 2 | 39 | 34 | 111 | 35.1% |
+| mongo-dart | [mongo_dart](reports/mongo-dart-mongo_dart-dependents.md) | Dart | 2026-12-13T13:41:20.723Z | 51 | 1506 | 1489 | 5683 | 26.5% |
+| mongodb | [mongo-csharp-driver](reports/mongodb-mongo-csharp-driver-dependents.md) | .NET | 2026-12-13T12:16:48.207Z | 31 | 903 | 867 | 89039 | 1.0% |
+| mongodb | [mongo-go-driver](reports/mongodb-mongo-go-driver-dependents.md) | Go | 2026-12-13T12:16:17.558Z | 158 | 4576 | 4222 | 104894 | 4.4% |
+| mongodb | [mongo-java-driver](reports/mongodb-mongo-java-driver-dependents.md) | Java | 2026-12-13T12:21:54.850Z | 265 | 7838 | 7554 | 18631 | 42.1% |
+| mongodb | [mongo-php-library](reports/mongodb-mongo-php-library-dependents.md) | PHP | 2026-12-13T13:54:23.210Z | 219 | 6485 | 6339 | 22623 | 28.7% |
+| mongodb | [mongo-python-driver](reports/mongodb-mongo-python-driver-dependents.md) | Python | 2026-12-13T12:26:05.216Z | 325 | 9525 | 9184 | 413097 | 2.3% |
+| mongodb | [mongo-ruby-driver](reports/mongodb-mongo-ruby-driver-dependents.md) | Ruby | 2026-12-13T12:09:28.759Z | 18 | 515 | 509 | 23218 | 2.2% |
+| mongodb | [mongo-rust-driver](reports/mongodb-mongo-rust-driver-dependents.md) | Rust | 2026-12-13T13:58:58.272Z | 136 | 3982 | 3762 | 12198 | 32.6% |
+| mongodb | [node-mongodb-native](reports/mongodb-node-mongodb-native-dependents.md) | JavaScript | 2026-12-13T12:50:18.016Z | 819 | 24159 | 23731 | 5738935 | 0.4% |
+| twisted | [txmongo](reports/twisted-txmongo-dependents.md) | Python | 2026-12-13T13:32:28.946Z | 2 | 39 | 34 | 111 | 35.1% |
 
 ## Framework
 
 | Organization | Repository | Language | Last Scrape | Pages | Found | Filtered | Total Possible | Percent |
 |---|---|---|---|---|---|---|---:|---:|
-| apache | [airflow](reports/apache-airflow-dependents.md) | Python | 2026-12-06T07:33:08.892Z | 2 | 35 | 34 | 43 | 81.4% |
-| dagster-io | [dagster](reports/dagster-io-dagster-dependents.md) | Python | 2026-12-06T08:07:51.944Z | 79 | 2324 | 2241 | 4695 | 49.5% |
-| doableware | [djongo](reports/doableware-djongo-dependents.md) | Python | 2026-12-06T07:18:34.941Z | 137 | 4066 | 4045 | 12632 | 32.2% |
-| doctrine | [DoctrineMongoDBBundle](reports/doctrine-DoctrineMongoDBBundle-dependents.md) | PHP | 2026-12-06T07:31:04.202Z | 22 | 646 | 607 | 2530 | 25.5% |
-| meteor | [meteor](reports/meteor-meteor-dependents.md) | JavaScript | 2026-12-06T06:46:36.540Z | 206 | 6046 | 5833 | 50361 | 12.0% |
-| mongodb | [django-mongodb-backend](reports/mongodb-django-mongodb-backend-dependents.md) | Python | 2026-12-06T07:31:15.346Z | 3 | 77 | 74 | 90 | 85.6% |
-| mongodb | [laravel-mongodb](reports/mongodb-laravel-mongodb-dependents.md) | PHP | 2026-12-06T07:23:42.593Z | 61 | 1786 | 1756 | 9375 | 19.1% |
-| mongodb | [mongo-efcore-provider](reports/mongodb-mongo-efcore-provider-dependents.md) | CSharp | 2026-12-06T07:30:39.106Z | 27 | 802 | 791 | 1255 | 63.9% |
-| MorphiaOrg | [morphia](reports/MorphiaOrg-morphia-dependents.md) | Java | 2026-12-06T07:18:52.700Z | 5 | 138 | 124 | 336 | 41.1% |
-| parse-community | [parse-server](reports/parse-community-parse-server-dependents.md) | JavaScript | 2026-12-06T08:12:47.410Z | 26 | 731 | 696 | 4183 | 17.5% |
-| PrefectHQ | [prefect](reports/PrefectHQ-prefect-dependents.md) | Python | 2026-12-06T08:00:26.993Z | 115 | 3406 | 3276 | 8194 | 41.6% |
+| apache | [airflow](reports/apache-airflow-dependents.md) | Python | 2026-12-13T14:56:29.091Z | 2 | 37 | 36 | 45 | 82.2% |
+| dagster-io | [dagster](reports/dagster-io-dagster-dependents.md) | Python | 2026-12-13T15:40:46.012Z | 79 | 2328 | 2244 | 4716 | 49.4% |
+| doableware | [djongo](reports/doableware-djongo-dependents.md) | Python | 2026-12-13T13:38:52.676Z | 136 | 4036 | 4015 | 12633 | 31.9% |
+| doctrine | [DoctrineMongoDBBundle](reports/doctrine-DoctrineMongoDBBundle-dependents.md) | PHP | 2026-12-13T13:55:16.871Z | 22 | 644 | 605 | 2530 | 25.5% |
+| meteor | [meteor](reports/meteor-meteor-dependents.md) | JavaScript | 2026-12-13T12:36:27.770Z | 205 | 6014 | 5801 | 50364 | 11.9% |
+| mongodb | [django-mongodb-backend](reports/mongodb-django-mongodb-backend-dependents.md) | Python | 2026-12-13T13:55:34.137Z | 3 | 78 | 75 | 91 | 85.7% |
+| mongodb | [laravel-mongodb](reports/mongodb-laravel-mongodb-dependents.md) | PHP | 2026-12-13T13:52:28.945Z | 60 | 1779 | 1749 | 9375 | 19.0% |
+| mongodb | [mongo-efcore-provider](reports/mongodb-mongo-efcore-provider-dependents.md) | CSharp | 2026-12-13T13:54:48.919Z | 27 | 799 | 788 | 1257 | 63.6% |
+| MorphiaOrg | [morphia](reports/MorphiaOrg-morphia-dependents.md) | Java | 2026-12-13T13:41:33.007Z | 5 | 138 | 124 | 338 | 40.8% |
+| parse-community | [parse-server](reports/parse-community-parse-server-dependents.md) | JavaScript | 2026-12-13T15:43:06.732Z | 26 | 728 | 693 | 4184 | 17.4% |
+| PrefectHQ | [prefect](reports/PrefectHQ-prefect-dependents.md) | Python | 2026-12-13T15:33:20.249Z | 115 | 3410 | 3280 | 8216 | 41.5% |
 | quarkusio | [quarkus](reports/quarkusio-quarkus-dependents.md) | Java | 2026-06-22T11:10:27.432Z | 0 | 0 | 0 | unknown | unknown |
-| quarkusio | [quarkus-platform](reports/quarkusio-quarkus-platform-dependents.md) | Java | 2026-12-06T08:39:41.979Z | 439 | 13093 | 12835 | 38155 | 34.3% |
-| spring-projects | [spring-data-mongodb](reports/spring-projects-spring-data-mongodb-dependents.md) | Java | 2026-12-06T07:18:03.973Z | 205 | 6032 | 5801 | 29582 | 20.4% |
+| quarkusio | [quarkus-platform](reports/quarkusio-quarkus-platform-dependents.md) | Java | 2026-12-13T16:11:44.356Z | 435 | 12964 | 12704 | 38192 | 33.9% |
+| spring-projects | [spring-data-mongodb](reports/spring-projects-spring-data-mongodb-dependents.md) | Java | 2026-12-13T13:32:17.323Z | 203 | 5995 | 5765 | 29587 | 20.3% |
 
 ## ODM
 
 | Organization | Repository | Language | Last Scrape | Pages | Found | Filtered | Total Possible | Percent |
 |---|---|---|---|---|---|---|---:|---:|
-| Automattic | [mongoose](reports/Automattic-mongoose-dependents.md) | JavaScript | 2026-12-06T07:34:34.278Z | 589 | 17264 | 17065 | 5681960 | 0.3% |
-| BeanieODM | [beanie](reports/BeanieODM-beanie-dependents.md) | Python | 2026-12-06T07:05:04.092Z | 72 | 2130 | 2070 | 4623 | 46.1% |
-| doctrine | [mongodb-odm](reports/doctrine-mongodb-odm-dependents.md) | PHP | 2026-12-06T07:05:39.609Z | 28 | 809 | 748 | 3155 | 25.6% |
-| mongodb | [mongoid](reports/mongodb-mongoid-dependents.md) | Ruby | 2026-12-06T06:25:39.776Z | 119 | 3461 | 3159 | 23939 | 14.5% |
-| MongoEngine | [mongoengine](reports/MongoEngine-mongoengine-dependents.md) | Python | 2026-12-06T06:44:52.521Z | 278 | 8206 | 7904 | 27684 | 29.6% |
-| mongomapper | [mongomapper](reports/mongomapper-mongomapper-dependents.md) | Ruby | 2026-12-06T07:02:26.877Z | 18 | 451 | 398 | 2820 | 16.0% |
+| Automattic | [mongoose](reports/Automattic-mongoose-dependents.md) | JavaScript | 2026-12-13T13:50:06.287Z | 601 | 17567 | 17362 | 5682377 | 0.3% |
+| BeanieODM | [beanie](reports/BeanieODM-beanie-dependents.md) | Python | 2026-12-13T13:18:45.615Z | 72 | 2122 | 2062 | 4630 | 45.8% |
+| doctrine | [mongodb-odm](reports/doctrine-mongodb-odm-dependents.md) | PHP | 2026-12-13T13:19:18.829Z | 28 | 808 | 747 | 3155 | 25.6% |
+| mongodb | [mongoid](reports/mongodb-mongoid-dependents.md) | Ruby | 2026-12-13T12:09:29.796Z | 6 | 155 | 152 | 23941 | 0.6% |
+| MongoEngine | [mongoengine](reports/MongoEngine-mongoengine-dependents.md) | Python | 2026-12-13T12:30:39.402Z | 277 | 8159 | 7857 | 27692 | 29.5% |
+| mongomapper | [mongomapper](reports/mongomapper-mongomapper-dependents.md) | Ruby | 2026-12-13T13:16:18.649Z | 18 | 451 | 398 | 2820 | 16.0% |
 
 ## ORM
 
 | Organization | Repository | Language | Last Scrape | Pages | Found | Filtered | Total Possible | Percent |
 |---|---|---|---|---|---|---|---:|---:|
-| drizzle-team | [drizzle-orm](reports/drizzle-team-drizzle-orm-dependents.md) | JavaScript | 2026-12-06T09:27:18.812Z | 3500 | 103824 | 101529 | 173097 | 60.0% |
-| hibernate | [hibernate-orm](reports/hibernate-hibernate-orm-dependents.md) | Java | 2026-12-06T08:20:39.429Z | 27 | 780 | 769 | 466811 | 0.2% |
-| mikro-orm | [mikro-orm](reports/mikro-orm-mikro-orm-dependents.md) | TypeScript | 2026-12-06T06:29:37.118Z | 192 | 5650 | 5485 | 16793 | 33.6% |
-| mongodb | [mongo-hibernate](reports/mongodb-mongo-hibernate-dependents.md) | Java | 2026-12-06T08:20:55.544Z | 0 | 0 | 0 | unknown | unknown |
+| drizzle-team | [drizzle-orm](reports/drizzle-team-drizzle-orm-dependents.md) | JavaScript | 2026-12-13T15:14:15.376Z | 3514 | 104228 | 101914 | 174100 | 59.9% |
+| hibernate | [hibernate-orm](reports/hibernate-hibernate-orm-dependents.md) | Java | 2026-12-13T15:51:43.772Z | 28 | 816 | 804 | 466858 | 0.2% |
+| mikro-orm | [mikro-orm](reports/mikro-orm-mikro-orm-dependents.md) | TypeScript | 2026-12-13T12:17:46.709Z | 192 | 5643 | 5477 | 16833 | 33.5% |
+| mongodb | [mongo-hibernate](reports/mongodb-mongo-hibernate-dependents.md) | Java | 2026-12-13T15:51:57.129Z | 0 | 0 | 0 | unknown | unknown |
 | prisma | [prisma](reports/prisma-prisma-dependents.md) | TypeScript | 2026-08-23T01:26:22.425Z | 57 | 1704 | 1686 | 776867 | 0.2% |
-| typeorm | [typeorm](reports/typeorm-typeorm-dependents.md) | JavaScript | 2026-12-06T06:40:14.939Z | 135 | 3980 | 3880 | 433323 | 0.9% |
+| typeorm | [typeorm](reports/typeorm-typeorm-dependents.md) | JavaScript | 2026-12-13T15:59:52.716Z | 4334 | 128532 | 126948 | 433450 | 29.7% |
 
