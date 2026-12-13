@@ -4,57 +4,57 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| binary-husky | gpt_academic | 71762 | 8274 | [link](https://github.com/binary-husky/gpt_academic) |
-| ComposioHQ | composio | 31457 | 5019 | [link](https://github.com/ComposioHQ/composio) |
-| microsoft | promptflow | 11282 | 1127 | [link](https://github.com/microsoft/promptflow) |
-| MervinPraison | PraisonAI | 9868 | 1638 | [link](https://github.com/MervinPraison/PraisonAI) |
-| AI4Finance-Foundation | FinRobot | 8527 | 1441 | [link](https://github.com/AI4Finance-Foundation/FinRobot) |
-| AgentOps-AI | agentops | 5990 | 667 | [link](https://github.com/AgentOps-AI/agentops) |
-| bragai | bRAG-langchain | 4207 | 502 | [link](https://github.com/bragai/bRAG-langchain) |
-| Paper2Poster | Paper2Poster | 4073 | 289 | [link](https://github.com/Paper2Poster/Paper2Poster) |
-| AI-Citizen | SolidGPT | 1797 | 131 | [link](https://github.com/AI-Citizen/SolidGPT) |
-| lvgalvao | data-engineering-roadmap | 1462 | 377 | [link](https://github.com/lvgalvao/data-engineering-roadmap) |
-| EmergenceAI | Agent-E | 1258 | 194 | [link](https://github.com/EmergenceAI/Agent-E) |
-| tylerprogramming | ai | 1192 | 315 | [link](https://github.com/tylerprogramming/ai) |
-| massgen | MassGen | 1162 | 185 | [link](https://github.com/massgen/MassGen) |
-| microsoft | AIOpsLab | 1043 | 186 | [link](https://github.com/microsoft/AIOpsLab) |
-| goat-sdk | goat | 1018 | 316 | [link](https://github.com/goat-sdk/goat) |
+| binary-husky | gpt_academic | 71775 | 8265 | [link](https://github.com/binary-husky/gpt_academic) |
+| ComposioHQ | composio | 31582 | 5034 | [link](https://github.com/ComposioHQ/composio) |
+| microsoft | promptflow | 11292 | 1125 | [link](https://github.com/microsoft/promptflow) |
+| MervinPraison | PraisonAI | 10191 | 1820 | [link](https://github.com/MervinPraison/PraisonAI) |
+| AI4Finance-Foundation | FinRobot | 8574 | 1453 | [link](https://github.com/AI4Finance-Foundation/FinRobot) |
+| AgentOps-AI | agentops | 6002 | 669 | [link](https://github.com/AgentOps-AI/agentops) |
+| bragai | bRAG-langchain | 4207 | 503 | [link](https://github.com/bragai/bRAG-langchain) |
+| Paper2Poster | Paper2Poster | 4108 | 290 | [link](https://github.com/Paper2Poster/Paper2Poster) |
+| AI-Citizen | SolidGPT | 1796 | 131 | [link](https://github.com/AI-Citizen/SolidGPT) |
+| lvgalvao | data-engineering-roadmap | 1463 | 377 | [link](https://github.com/lvgalvao/data-engineering-roadmap) |
+| EmergenceAI | Agent-E | 1259 | 194 | [link](https://github.com/EmergenceAI/Agent-E) |
+| tylerprogramming | ai | 1195 | 313 | [link](https://github.com/tylerprogramming/ai) |
+| massgen | MassGen | 1165 | 185 | [link](https://github.com/massgen/MassGen) |
+| microsoft | AIOpsLab | 1051 | 186 | [link](https://github.com/microsoft/AIOpsLab) |
+| goat-sdk | goat | 1017 | 320 | [link](https://github.com/goat-sdk/goat) |
 | victordibia | autogen-ui | 1007 | 133 | [link](https://github.com/victordibia/autogen-ui) |
-| finaldie | auto-news | 915 | 111 | [link](https://github.com/finaldie/auto-news) |
-| andysingal | llm-course | 893 | 133 | [link](https://github.com/andysingal/llm-course) |
-| disler | multi-agent-postgres-data-analytics | 888 | 183 | [link](https://github.com/disler/multi-agent-postgres-data-analytics) |
+| finaldie | auto-news | 914 | 111 | [link](https://github.com/finaldie/auto-news) |
+| andysingal | llm-course | 894 | 133 | [link](https://github.com/andysingal/llm-course) |
+| disler | multi-agent-postgres-data-analytics | 887 | 183 | [link](https://github.com/disler/multi-agent-postgres-data-analytics) |
 | karthikvenkatesan-eaton | Autogen_GraphRAG_Ollama | 847 | 160 | [link](https://github.com/karthikvenkatesan-eaton/Autogen_GraphRAG_Ollama) |
-| microsoft | Trace | 767 | 66 | [link](https://github.com/microsoft/Trace) |
-| microsoft | OptiGuide | 738 | 134 | [link](https://github.com/microsoft/OptiGuide) |
-| Dillettant | Athena | 707 | 129 | [link](https://github.com/Dillettant/Athena) |
-| QuantaAlpha | RepoMaster | 559 | 72 | [link](https://github.com/QuantaAlpha/RepoMaster) |
-| TheAgenticAI | CortexON | 456 | 77 | [link](https://github.com/TheAgenticAI/CortexON) |
+| microsoft | Trace | 769 | 67 | [link](https://github.com/microsoft/Trace) |
+| microsoft | OptiGuide | 743 | 136 | [link](https://github.com/microsoft/OptiGuide) |
+| Dillettant | Athena | 708 | 129 | [link](https://github.com/Dillettant/Athena) |
+| QuantaAlpha | RepoMaster | 560 | 72 | [link](https://github.com/QuantaAlpha/RepoMaster) |
+| TheAgenticAI | CortexON | 455 | 77 | [link](https://github.com/TheAgenticAI/CortexON) |
 | TheAgenticAI | TheAgenticBrowser | 435 | 84 | [link](https://github.com/TheAgenticAI/TheAgenticBrowser) |
-| lyuai | agentok | 426 | 66 | [link](https://github.com/lyuai/agentok) |
-| NVISOsecurity | cyber-security-llm-agents | 409 | 75 | [link](https://github.com/NVISOsecurity/cyber-security-llm-agents) |
-| rhesis-ai | rhesis | 407 | 49 | [link](https://github.com/rhesis-ai/rhesis) |
-| NGYB | Stocks | 380 | 208 | [link](https://github.com/NGYB/Stocks) |
-| dyabel | AnyTool | 319 | 22 | [link](https://github.com/dyabel/AnyTool) |
+| lyuai | agentok | 427 | 66 | [link](https://github.com/lyuai/agentok) |
+| NVISOsecurity | cyber-security-llm-agents | 411 | 76 | [link](https://github.com/NVISOsecurity/cyber-security-llm-agents) |
+| rhesis-ai | rhesis | 409 | 54 | [link](https://github.com/rhesis-ai/rhesis) |
+| NGYB | Stocks | 381 | 208 | [link](https://github.com/NGYB/Stocks) |
+| dyabel | AnyTool | 318 | 22 | [link](https://github.com/dyabel/AnyTool) |
 | PromptEngineer48 | MemGPT-AutoGEN-LLM | 317 | 87 | [link](https://github.com/PromptEngineer48/MemGPT-AutoGEN-LLM) |
 | iflytek | spark-ai-python | 305 | 20 | [link](https://github.com/iflytek/spark-ai-python) |
-| future-agi | traceAI | 270 | 56 | [link](https://github.com/future-agi/traceAI) |
-| SageMindAI | autogen-agi | 267 | 40 | [link](https://github.com/SageMindAI/autogen-agi) |
-| cxbxmxcx | GPT-Agents | 266 | 146 | [link](https://github.com/cxbxmxcx/GPT-Agents) |
+| future-agi | traceAI | 272 | 57 | [link](https://github.com/future-agi/traceAI) |
+| cxbxmxcx | GPT-Agents | 268 | 148 | [link](https://github.com/cxbxmxcx/GPT-Agents) |
+| SageMindAI | autogen-agi | 268 | 40 | [link](https://github.com/SageMindAI/autogen-agi) |
 | FSoft-AI4Code | HyperAgent | 259 | 34 | [link](https://github.com/FSoft-AI4Code/HyperAgent) |
-| XSpoonAi | spoon-core | 250 | 53 | [link](https://github.com/XSpoonAi/spoon-core) |
+| XSpoonAi | spoon-core | 250 | 55 | [link](https://github.com/XSpoonAi/spoon-core) |
+| PacktPublishing | Building-AI-Agents-for-Finance | 242 | 112 | [link](https://github.com/PacktPublishing/Building-AI-Agents-for-Finance) |
 | amd | HPCTrainingExamples | 233 | 100 | [link](https://github.com/amd/HPCTrainingExamples) |
-| PacktPublishing | Building-AI-Agents-for-Finance | 218 | 104 | [link](https://github.com/PacktPublishing/Building-AI-Agents-for-Finance) |
 | allenai | autodiscovery-neurips | 217 | 39 | [link](https://github.com/allenai/autodiscovery-neurips) |
-| SALT-NLP | collaborative-gym | 174 | 23 | [link](https://github.com/SALT-NLP/collaborative-gym) |
-| MAX-API-Next | Academic-Agents-Studio | 171 | 25 | [link](https://github.com/MAX-API-Next/Academic-Agents-Studio) |
+| SALT-NLP | collaborative-gym | 173 | 24 | [link](https://github.com/SALT-NLP/collaborative-gym) |
+| MAX-API-Next | Academic-Agents-Studio | 172 | 25 | [link](https://github.com/MAX-API-Next/Academic-Agents-Studio) |
 | MikeyBeez | Ollama_Agents | 167 | 53 | [link](https://github.com/MikeyBeez/Ollama_Agents) |
-| microsoft | SecRL | 167 | 29 | [link](https://github.com/microsoft/SecRL) |
+| microsoft | SecRL | 167 | 30 | [link](https://github.com/microsoft/SecRL) |
 | Hoanganhvu123 | ShoppingGPT | 166 | 70 | [link](https://github.com/Hoanganhvu123/ShoppingGPT) |
 | microsoft | AgenticCookBook | 162 | 39 | [link](https://github.com/microsoft/AgenticCookBook) |
 | vividfog | nordpool-predict-fi | 151 | 31 | [link](https://github.com/vividfog/nordpool-predict-fi) |
 | bonadio | autogenwebdemo | 149 | 48 | [link](https://github.com/bonadio/autogenwebdemo) |
 | wshi83 | EhrAgent | 145 | 21 | [link](https://github.com/wshi83/EhrAgent) |
-| eliranwong | letmedoit | 135 | 25 | [link](https://github.com/eliranwong/letmedoit) |
+| eliranwong | letmedoit | 134 | 25 | [link](https://github.com/eliranwong/letmedoit) |
 | JieyuZ2 | EcoAssistant | 132 | 8 | [link](https://github.com/JieyuZ2/EcoAssistant) |
 | PacktPublishing | Mastering-NLP-from-Foundations-to-LLMs | 130 | 64 | [link](https://github.com/PacktPublishing/Mastering-NLP-from-Foundations-to-LLMs) |
 | YourTechBud | ytb-practical-guide | 127 | 43 | [link](https://github.com/YourTechBud/ytb-practical-guide) |
@@ -74,56 +74,55 @@
 | Poly186-AI-DAO | PolyGPT-alpha | 89 | 16 | [link](https://github.com/Poly186-AI-DAO/PolyGPT-alpha) |
 | MSNP1381 | kaggle-Agent | 87 | 15 | [link](https://github.com/MSNP1381/kaggle-Agent) |
 | aymenfurter | smartrag | 87 | 13 | [link](https://github.com/aymenfurter/smartrag) |
-| sfu-db | CleanAgent | 82 | 12 | [link](https://github.com/sfu-db/CleanAgent) |
+| sfu-db | CleanAgent | 81 | 12 | [link](https://github.com/sfu-db/CleanAgent) |
 | docqai | docq | 78 | 11 | [link](https://github.com/docqai/docq) |
 | denonrailz | obsidian-autogen | 78 | 3 | [link](https://github.com/denonrailz/obsidian-autogen) |
 | namuan | llm-playground | 76 | 12 | [link](https://github.com/namuan/llm-playground) |
 | sugarforever | autogen-streamlit | 74 | 58 | [link](https://github.com/sugarforever/autogen-streamlit) |
-| getaxonflow | axonflow | 72 | 9 | [link](https://github.com/getaxonflow/axonflow) |
+| getaxonflow | axonflow | 71 | 9 | [link](https://github.com/getaxonflow/axonflow) |
 | lakshmanok | lakblogs | 70 | 29 | [link](https://github.com/lakshmanok/lakblogs) |
-| AgentX-ai | AgentX-Python | 69 | 9 | [link](https://github.com/AgentX-ai/AgentX-Python) |
 | pooyahrtn | RunpodOllama | 67 | 37 | [link](https://github.com/pooyahrtn/RunpodOllama) |
+| respanai | respan | 63 | 16 | [link](https://github.com/respanai/respan) |
 | ucl-docaider | docAider | 63 | 11 | [link](https://github.com/ucl-docaider/docAider) |
 | jakeatmsft | AzureOpenAIExamples | 63 | 29 | [link](https://github.com/jakeatmsft/AzureOpenAIExamples) |
-| respanai | respan | 61 | 17 | [link](https://github.com/respanai/respan) |
 | schauppi | MultimodalWebAgent | 61 | 16 | [link](https://github.com/schauppi/MultimodalWebAgent) |
-| cruiseresearchgroup | SOCIA | 60 | 17 | [link](https://github.com/cruiseresearchgroup/SOCIA) |
+| cruiseresearchgroup | SOCIA | 60 | 16 | [link](https://github.com/cruiseresearchgroup/SOCIA) |
 | ljwztc | MedChain | 60 | 9 | [link](https://github.com/ljwztc/MedChain) |
 | kenhuangus | ZeroTrustAgent | 60 | 20 | [link](https://github.com/kenhuangus/ZeroTrustAgent) |
 | mrwadams | honeyagents | 59 | 10 | [link](https://github.com/mrwadams/honeyagents) |
 | Kyros-494 | kyros-ai | 58 | 2 | [link](https://github.com/Kyros-494/kyros-ai) |
 | Josephrp | scitonic | 55 | 7 | [link](https://github.com/Josephrp/scitonic) |
-| zhattention | ticktick-ai | 53 | 4 | [link](https://github.com/zhattention/ticktick-ai) |
 | agentcoinorg | predictionprophet | 53 | 14 | [link](https://github.com/agentcoinorg/predictionprophet) |
 | hertz-ai | HARTOS | 52 | 7 | [link](https://github.com/hertz-ai/HARTOS) |
 | guanyilin428 | Dynamic-Speculative-Planning | 52 | 3 | [link](https://github.com/guanyilin428/Dynamic-Speculative-Planning) |
 | tobeatraceur | Organized-LLM-Agents | 52 | 7 | [link](https://github.com/tobeatraceur/Organized-LLM-Agents) |
-| guardagent | code | 50 | 15 | [link](https://github.com/guardagent/code) |
+| zhattention | ticktick-ai | 51 | 4 | [link](https://github.com/zhattention/ticktick-ai) |
+| guardagent | code | 49 | 15 | [link](https://github.com/guardagent/code) |
 | john-adeojo | autogen_flights_tutorial | 49 | 26 | [link](https://github.com/john-adeojo/autogen_flights_tutorial) |
 | opscart | docker-security-practical-guide | 48 | 9 | [link](https://github.com/opscart/docker-security-practical-guide) |
+| microsoft | ACV | 48 | 9 | [link](https://github.com/microsoft/ACV) |
 | RAIVNLab | mnms | 47 | 5 | [link](https://github.com/RAIVNLab/mnms) |
 | abhaymathur21 | TensionCode | 47 | 16 | [link](https://github.com/abhaymathur21/TensionCode) |
 | AiFlowSolutions | MADS | 46 | 8 | [link](https://github.com/AiFlowSolutions/MADS) |
-| microsoft | ACV | 45 | 9 | [link](https://github.com/microsoft/ACV) |
 | PathOnAIOrg | awesome-ai-agents | 45 | 18 | [link](https://github.com/PathOnAIOrg/awesome-ai-agents) |
-| karthikvenkatesan-eaton | autogen_FEA | 43 | 12 | [link](https://github.com/karthikvenkatesan-eaton/autogen_FEA) |
+| karthikvenkatesan-eaton | autogen_FEA | 43 | 11 | [link](https://github.com/karthikvenkatesan-eaton/autogen_FEA) |
 | jtanningbed | mcp-ag2-example | 42 | 6 | [link](https://github.com/jtanningbed/mcp-ag2-example) |
 | LegendZDY | AI-IELTS-Speaking | 42 | 9 | [link](https://github.com/LegendZDY/AI-IELTS-Speaking) |
 | BlueBash | Autogen_Video_Refinement | 42 | 2 | [link](https://github.com/BlueBash/Autogen_Video_Refinement) |
 | wgong | py4kids | 41 | 15 | [link](https://github.com/wgong/py4kids) |
 | FredericVAN | PKU_MDAgent | 40 | 6 | [link](https://github.com/FredericVAN/PKU_MDAgent) |
 | sonnhfit | SonAgent | 40 | 11 | [link](https://github.com/sonnhfit/SonAgent) |
-| YSocialTwin | YSocial | 38 | 7 | [link](https://github.com/YSocialTwin/YSocial) |
+| DawoodTouseef | J.AR.V.I.S. | 39 | 13 | [link](https://github.com/DawoodTouseef/J.AR.V.I.S.) |
+| YSocialTwin | YSocial | 39 | 7 | [link](https://github.com/YSocialTwin/YSocial) |
 | siyuan-harry | OmniTutor | 38 | 14 | [link](https://github.com/siyuan-harry/OmniTutor) |
 | microsoft | PixelCraft | 37 | 4 | [link](https://github.com/microsoft/PixelCraft) |
-| DawoodTouseef | J.AR.V.I.S. | 37 | 13 | [link](https://github.com/DawoodTouseef/J.AR.V.I.S.) |
 | antoineross | autogen-article-generator | 37 | 10 | [link](https://github.com/antoineross/autogen-article-generator) |
 | lllindsey0615 | ComposerX | 36 | 7 | [link](https://github.com/lllindsey0615/ComposerX) |
 | Zc0812 | Edu_Planner | 35 | 10 | [link](https://github.com/Zc0812/Edu_Planner) |
 | XiangLi1999 | AutoBencher | 35 | 10 | [link](https://github.com/XiangLi1999/AutoBencher) |
 | ChaosJu | deepseek-finrobot | 34 | 12 | [link](https://github.com/ChaosJu/deepseek-finrobot) |
 | Wannabeasmartguy | RAGENT | 33 | 6 | [link](https://github.com/Wannabeasmartguy/RAGENT) |
-| lewisExternal | AI-Grant-Writer-Tool | 33 | 7 | [link](https://github.com/lewisExternal/AI-Grant-Writer-Tool) |
+| lewisExternal | AI-Grant-Writer-Tool | 33 | 6 | [link](https://github.com/lewisExternal/AI-Grant-Writer-Tool) |
 | Poly186-AI-DAO | AutoGen-Snake-Game | 33 | 8 | [link](https://github.com/Poly186-AI-DAO/AutoGen-Snake-Game) |
 | allenai | signal-and-noise | 32 | 2 | [link](https://github.com/allenai/signal-and-noise) |
 | yih301 | LLMFP | 32 | 8 | [link](https://github.com/yih301/LLMFP) |
@@ -135,7 +134,6 @@
 | john-adeojo | autogen_tutorial | 30 | 9 | [link](https://github.com/john-adeojo/autogen_tutorial) |
 | pablosalvador10 | gbbai-agent-architecture-lab | 29 | 12 | [link](https://github.com/pablosalvador10/gbbai-agent-architecture-lab) |
 | EnkrateiaLucca | oreilly_live_training_autogen | 28 | 25 | [link](https://github.com/EnkrateiaLucca/oreilly_live_training_autogen) |
-| EmergenceAI | embodied-drone-agents | 27 | 6 | [link](https://github.com/EmergenceAI/embodied-drone-agents) |
 | shoutsid | townhall | 27 | 7 | [link](https://github.com/shoutsid/townhall) |
 | raymond0208 | CashCatalyst | 26 | 5 | [link](https://github.com/raymond0208/CashCatalyst) |
 | grll | mistral-finetuning-hackathon | 26 | 2 | [link](https://github.com/grll/mistral-finetuning-hackathon) |
@@ -143,9 +141,9 @@
 | alexchaomander | semantic-kernel-v1.0-hackathon | 25 | 12 | [link](https://github.com/alexchaomander/semantic-kernel-v1.0-hackathon) |
 
 ---
-* **Last scrape:** 2026-12-06T08:12:13.933Z
-* **Total pages scraped:** 93
-* **Repos found:** 2731
-* **Repos filtered out (< 25 stars):** 2594
-* **Total possible repositories:** 4342
-* **Percent processed:** 62.9%
+* **Last scrape:** 2026-12-13T15:45:13.606Z
+* **Total pages scraped:** 92
+* **Repos found:** 2715
+* **Repos filtered out (< 25 stars):** 2580
+* **Total possible repositories:** 4348
+* **Percent processed:** 62.4%
