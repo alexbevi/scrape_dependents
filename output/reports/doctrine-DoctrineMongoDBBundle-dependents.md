@@ -4,18 +4,18 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| api-platform | core | 2583 | 987 | [link](https://github.com/api-platform/core) |
-| php-enqueue | enqueue-dev | 2221 | 426 | [link](https://github.com/php-enqueue/enqueue-dev) |
-| illacceptanything | illacceptanything | 1960 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
-| LLPhant | LLPhant | 1719 | 189 | [link](https://github.com/LLPhant/LLPhant) |
-| FriendsOfSymfony | FOSElasticaBundle | 1264 | 780 | [link](https://github.com/FriendsOfSymfony/FOSElasticaBundle) |
-| Cocolabs-SAS | cocorico | 873 | 588 | [link](https://github.com/Cocolabs-SAS/cocorico) |
+| api-platform | core | 2583 | 990 | [link](https://github.com/api-platform/core) |
+| php-enqueue | enqueue-dev | 2222 | 426 | [link](https://github.com/php-enqueue/enqueue-dev) |
+| illacceptanything | illacceptanything | 1961 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
+| LLPhant | LLPhant | 1719 | 191 | [link](https://github.com/LLPhant/LLPhant) |
+| FriendsOfSymfony | FOSElasticaBundle | 1263 | 779 | [link](https://github.com/FriendsOfSymfony/FOSElasticaBundle) |
+| Cocolabs-SAS | cocorico | 874 | 588 | [link](https://github.com/Cocolabs-SAS/cocorico) |
 | zenstruck | foundry | 810 | 118 | [link](https://github.com/zenstruck/foundry) |
-| markitosgv | JWTRefreshTokenBundle | 714 | 175 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
-| lexik | LexikTranslationBundle | 437 | 258 | [link](https://github.com/lexik/LexikTranslationBundle) |
+| markitosgv | JWTRefreshTokenBundle | 715 | 177 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
+| lexik | LexikTranslationBundle | 436 | 258 | [link](https://github.com/lexik/LexikTranslationBundle) |
 | Elao | PhpEnums | 327 | 29 | [link](https://github.com/Elao/PhpEnums) |
 | theofidry | AliceDataFixtures | 322 | 76 | [link](https://github.com/theofidry/AliceDataFixtures) |
-| php-enqueue | enqueue-bundle | 273 | 29 | [link](https://github.com/php-enqueue/enqueue-bundle) |
+| php-enqueue | enqueue-bundle | 271 | 29 | [link](https://github.com/php-enqueue/enqueue-bundle) |
 | TheBigBrainsCompany | TbbcMoneyBundle | 197 | 77 | [link](https://github.com/TheBigBrainsCompany/TbbcMoneyBundle) |
 | vespolina | vespolina-sandbox | 179 | 24 | [link](https://github.com/vespolina/vespolina-sandbox) |
 | liip | LiipTestFixturesBundle | 178 | 47 | [link](https://github.com/liip/LiipTestFixturesBundle) |
@@ -45,9 +45,9 @@
 | GromNaN | symfony-chatgpt-ux | 27 | 0 | [link](https://github.com/GromNaN/symfony-chatgpt-ux) |
 
 ---
-* **Last scrape:** 2026-12-06T07:31:04.202Z
+* **Last scrape:** 2026-12-13T13:55:16.871Z
 * **Total pages scraped:** 22
-* **Repos found:** 646
-* **Repos filtered out (< 25 stars):** 607
+* **Repos found:** 644
+* **Repos filtered out (< 25 stars):** 605
 * **Total possible repositories:** 2530
 * **Percent processed:** 25.5%
