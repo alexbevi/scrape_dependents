@@ -4,41 +4,41 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| a2ui-project | a2ui | 19399 | 1550 | [link](https://github.com/a2ui-project/a2ui) |
-| googleapis | mcp-toolbox | 17081 | 1831 | [link](https://github.com/googleapis/mcp-toolbox) |
-| firebase | functions-samples | 12215 | 3807 | [link](https://github.com/firebase/functions-samples) |
-| a2aproject | a2a-samples | 1857 | 793 | [link](https://github.com/a2aproject/a2a-samples) |
-| unipds-engenharia-de-ia-aplicada | engenharia-de-software-com-ia-aplicada | 1400 | 742 | [link](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada) |
-| GoogleCloudPlatform | genmedia-creative-studio | 1244 | 375 | [link](https://github.com/GoogleCloudPlatform/genmedia-creative-studio) |
+| a2ui-project | a2ui | 19717 | 1573 | [link](https://github.com/a2ui-project/a2ui) |
+| googleapis | mcp-toolbox | 17217 | 1854 | [link](https://github.com/googleapis/mcp-toolbox) |
+| firebase | functions-samples | 12218 | 3807 | [link](https://github.com/firebase/functions-samples) |
+| a2aproject | a2a-samples | 1859 | 798 | [link](https://github.com/a2aproject/a2a-samples) |
+| unipds-engenharia-de-ia-aplicada | engenharia-de-software-com-ia-aplicada | 1418 | 753 | [link](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada) |
+| GoogleCloudPlatform | genmedia-creative-studio | 1256 | 375 | [link](https://github.com/GoogleCloudPlatform/genmedia-creative-studio) |
 | firebase | firebase-functions | 1067 | 232 | [link](https://github.com/firebase/firebase-functions) |
-| firebase | extensions | 979 | 433 | [link](https://github.com/firebase/extensions) |
-| PostHog | posthog-js | 727 | 627 | [link](https://github.com/PostHog/posthog-js) |
-| arcjet | arcjet-js | 703 | 34 | [link](https://github.com/arcjet/arcjet-js) |
-| a2aproject | a2a-js | 663 | 191 | [link](https://github.com/a2aproject/a2a-js) |
+| firebase | extensions | 978 | 434 | [link](https://github.com/firebase/extensions) |
+| PostHog | posthog-js | 727 | 518 | [link](https://github.com/PostHog/posthog-js) |
+| arcjet | arcjet-js | 704 | 34 | [link](https://github.com/arcjet/arcjet-js) |
+| a2aproject | a2a-js | 664 | 200 | [link](https://github.com/a2aproject/a2a-js) |
+| toolsdk-ai | toolsdk-mcp-registry | 614 | 1341 | [link](https://github.com/toolsdk-ai/toolsdk-mcp-registry) |
 | firebase | friendlyeats-web | 597 | 458 | [link](https://github.com/firebase/friendlyeats-web) |
-| toolsdk-ai | toolsdk-mcp-registry | 487 | 1181 | [link](https://github.com/toolsdk-ai/toolsdk-mcp-registry) |
 | Deyweaver | DeyWeaver | 373 | 33 | [link](https://github.com/Deyweaver/DeyWeaver) |
-| davideast | dataprompt | 275 | 12 | [link](https://github.com/davideast/dataprompt) |
-| future-agi | traceAI | 270 | 56 | [link](https://github.com/future-agi/traceAI) |
+| davideast | dataprompt | 279 | 12 | [link](https://github.com/davideast/dataprompt) |
+| future-agi | traceAI | 272 | 57 | [link](https://github.com/future-agi/traceAI) |
 | jimmykane | quantified-self | 240 | 34 | [link](https://github.com/jimmykane/quantified-self) |
-| firebase-studio | community-templates | 210 | 61 | [link](https://github.com/firebase-studio/community-templates) |
+| firebase-studio | community-templates | 211 | 61 | [link](https://github.com/firebase-studio/community-templates) |
 | firebase-studio | templates | 199 | 83 | [link](https://github.com/firebase-studio/templates) |
 | ishanExtreme | a2a_mcp-example | 184 | 45 | [link](https://github.com/ishanExtreme/a2a_mcp-example) |
-| oddbit | tanam | 181 | 38 | [link](https://github.com/oddbit/tanam) |
-| BloomLabsInc | genkit-plugins | 181 | 51 | [link](https://github.com/BloomLabsInc/genkit-plugins) |
-| genkit-ai | genkit-dart | 178 | 41 | [link](https://github.com/genkit-ai/genkit-dart) |
+| oddbit | tanam | 181 | 40 | [link](https://github.com/oddbit/tanam) |
+| BloomLabsInc | genkit-plugins | 181 | 50 | [link](https://github.com/BloomLabsInc/genkit-plugins) |
+| genkit-ai | genkit-dart | 177 | 40 | [link](https://github.com/genkit-ai/genkit-dart) |
 | mreichhoff | HanziGraph | 172 | 12 | [link](https://github.com/mreichhoff/HanziGraph) |
-| flutter | demos | 162 | 106 | [link](https://github.com/flutter/demos) |
-| assalas | pcb-designer-ai-agent | 160 | 21 | [link](https://github.com/assalas/pcb-designer-ai-agent) |
-| genkit-ai | genkit-by-example | 144 | 41 | [link](https://github.com/genkit-ai/genkit-by-example) |
-| GoogleCloudPlatform | firebase-extensions | 124 | 68 | [link](https://github.com/GoogleCloudPlatform/firebase-extensions) |
-| CloudSecurityAlliance | MAESTRO | 100 | 34 | [link](https://github.com/CloudSecurityAlliance/MAESTRO) |
+| assalas | pcb-designer-ai-agent | 161 | 21 | [link](https://github.com/assalas/pcb-designer-ai-agent) |
+| flutter | demos | 161 | 106 | [link](https://github.com/flutter/demos) |
+| genkit-ai | genkit-by-example | 145 | 41 | [link](https://github.com/genkit-ai/genkit-by-example) |
+| GoogleCloudPlatform | firebase-extensions | 125 | 68 | [link](https://github.com/GoogleCloudPlatform/firebase-extensions) |
+| CloudSecurityAlliance | MAESTRO | 101 | 35 | [link](https://github.com/CloudSecurityAlliance/MAESTRO) |
 | jakobap | aaron | 98 | 86 | [link](https://github.com/jakobap/aaron) |
 | FirebaseExtended | compass-ai-travel-planning-sample-flutter | 84 | 87 | [link](https://github.com/FirebaseExtended/compass-ai-travel-planning-sample-flutter) |
 | NodePassProject | NodePanel | 50 | 49 | [link](https://github.com/NodePassProject/NodePanel) |
 | mgechev | resourceful-suspense | 50 | 13 | [link](https://github.com/mgechev/resourceful-suspense) |
 | FirebaseExtended | solution-ai-barista | 47 | 42 | [link](https://github.com/FirebaseExtended/solution-ai-barista) |
-| FirebaseExtended | codelab-ai-genkit-rag | 44 | 111 | [link](https://github.com/FirebaseExtended/codelab-ai-genkit-rag) |
+| FirebaseExtended | codelab-ai-genkit-rag | 44 | 112 | [link](https://github.com/FirebaseExtended/codelab-ai-genkit-rag) |
 | xavidop | genkitx-github | 44 | 5 | [link](https://github.com/xavidop/genkitx-github) |
 | ilanami | ctf_writeup_builder | 41 | 7 | [link](https://github.com/ilanami/ctf_writeup_builder) |
 | DenisovAV | ai_fireside_chat | 41 | 4 | [link](https://github.com/DenisovAV/ai_fireside_chat) |
@@ -51,9 +51,9 @@
 | VGVentures | io_crossword_backend | 26 | 4 | [link](https://github.com/VGVentures/io_crossword_backend) |
 
 ---
-* **Last scrape:** 2026-12-06T07:48:54.755Z
-* **Total pages scraped:** 290
-* **Repos found:** 8546
-* **Repos filtered out (< 25 stars):** 8501
-* **Total possible repositories:** 16129
-* **Percent processed:** 53.0%
+* **Last scrape:** 2026-12-13T15:28:43.250Z
+* **Total pages scraped:** 289
+* **Repos found:** 8540
+* **Repos filtered out (< 25 stars):** 8495
+* **Total possible repositories:** 16144
+* **Percent processed:** 52.9%
