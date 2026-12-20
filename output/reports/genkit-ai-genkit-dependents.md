@@ -4,37 +4,37 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| a2ui-project | a2ui | 19717 | 1573 | [link](https://github.com/a2ui-project/a2ui) |
-| googleapis | mcp-toolbox | 17217 | 1854 | [link](https://github.com/googleapis/mcp-toolbox) |
-| firebase | functions-samples | 12218 | 3807 | [link](https://github.com/firebase/functions-samples) |
-| a2aproject | a2a-samples | 1859 | 798 | [link](https://github.com/a2aproject/a2a-samples) |
-| unipds-engenharia-de-ia-aplicada | engenharia-de-software-com-ia-aplicada | 1418 | 753 | [link](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada) |
-| GoogleCloudPlatform | genmedia-creative-studio | 1256 | 375 | [link](https://github.com/GoogleCloudPlatform/genmedia-creative-studio) |
-| firebase | firebase-functions | 1067 | 232 | [link](https://github.com/firebase/firebase-functions) |
-| firebase | extensions | 978 | 434 | [link](https://github.com/firebase/extensions) |
-| PostHog | posthog-js | 727 | 518 | [link](https://github.com/PostHog/posthog-js) |
+| a2ui-project | a2ui | 19944 | 1587 | [link](https://github.com/a2ui-project/a2ui) |
+| googleapis | mcp-toolbox | 17310 | 1864 | [link](https://github.com/googleapis/mcp-toolbox) |
+| firebase | functions-samples | 12221 | 3808 | [link](https://github.com/firebase/functions-samples) |
+| a2aproject | a2a-samples | 1864 | 799 | [link](https://github.com/a2aproject/a2a-samples) |
+| unipds-engenharia-de-ia-aplicada | engenharia-de-software-com-ia-aplicada | 1437 | 759 | [link](https://github.com/unipds-engenharia-de-ia-aplicada/engenharia-de-software-com-ia-aplicada) |
+| GoogleCloudPlatform | genmedia-creative-studio | 1259 | 376 | [link](https://github.com/GoogleCloudPlatform/genmedia-creative-studio) |
+| firebase | firebase-functions | 1069 | 231 | [link](https://github.com/firebase/firebase-functions) |
+| firebase | extensions | 979 | 436 | [link](https://github.com/firebase/extensions) |
+| PostHog | posthog-js | 726 | 511 | [link](https://github.com/PostHog/posthog-js) |
+| toolsdk-ai | toolsdk-mcp-registry | 710 | 1461 | [link](https://github.com/toolsdk-ai/toolsdk-mcp-registry) |
 | arcjet | arcjet-js | 704 | 34 | [link](https://github.com/arcjet/arcjet-js) |
-| a2aproject | a2a-js | 664 | 200 | [link](https://github.com/a2aproject/a2a-js) |
-| toolsdk-ai | toolsdk-mcp-registry | 614 | 1341 | [link](https://github.com/toolsdk-ai/toolsdk-mcp-registry) |
-| firebase | friendlyeats-web | 597 | 458 | [link](https://github.com/firebase/friendlyeats-web) |
+| a2aproject | a2a-js | 665 | 204 | [link](https://github.com/a2aproject/a2a-js) |
+| firebase | friendlyeats-web | 598 | 458 | [link](https://github.com/firebase/friendlyeats-web) |
 | Deyweaver | DeyWeaver | 373 | 33 | [link](https://github.com/Deyweaver/DeyWeaver) |
 | davideast | dataprompt | 279 | 12 | [link](https://github.com/davideast/dataprompt) |
-| future-agi | traceAI | 272 | 57 | [link](https://github.com/future-agi/traceAI) |
-| jimmykane | quantified-self | 240 | 34 | [link](https://github.com/jimmykane/quantified-self) |
+| future-agi | traceAI | 275 | 61 | [link](https://github.com/future-agi/traceAI) |
+| jimmykane | quantified-self | 251 | 34 | [link](https://github.com/jimmykane/quantified-self) |
 | firebase-studio | community-templates | 211 | 61 | [link](https://github.com/firebase-studio/community-templates) |
 | firebase-studio | templates | 199 | 83 | [link](https://github.com/firebase-studio/templates) |
 | ishanExtreme | a2a_mcp-example | 184 | 45 | [link](https://github.com/ishanExtreme/a2a_mcp-example) |
 | oddbit | tanam | 181 | 40 | [link](https://github.com/oddbit/tanam) |
 | BloomLabsInc | genkit-plugins | 181 | 50 | [link](https://github.com/BloomLabsInc/genkit-plugins) |
-| genkit-ai | genkit-dart | 177 | 40 | [link](https://github.com/genkit-ai/genkit-dart) |
+| genkit-ai | genkit-dart | 178 | 40 | [link](https://github.com/genkit-ai/genkit-dart) |
 | mreichhoff | HanziGraph | 172 | 12 | [link](https://github.com/mreichhoff/HanziGraph) |
-| assalas | pcb-designer-ai-agent | 161 | 21 | [link](https://github.com/assalas/pcb-designer-ai-agent) |
-| flutter | demos | 161 | 106 | [link](https://github.com/flutter/demos) |
-| genkit-ai | genkit-by-example | 145 | 41 | [link](https://github.com/genkit-ai/genkit-by-example) |
+| assalas | pcb-designer-ai-agent | 163 | 20 | [link](https://github.com/assalas/pcb-designer-ai-agent) |
+| flutter | demos | 162 | 105 | [link](https://github.com/flutter/demos) |
+| genkit-ai | genkit-by-example | 144 | 41 | [link](https://github.com/genkit-ai/genkit-by-example) |
 | GoogleCloudPlatform | firebase-extensions | 125 | 68 | [link](https://github.com/GoogleCloudPlatform/firebase-extensions) |
-| CloudSecurityAlliance | MAESTRO | 101 | 35 | [link](https://github.com/CloudSecurityAlliance/MAESTRO) |
+| CloudSecurityAlliance | MAESTRO | 103 | 35 | [link](https://github.com/CloudSecurityAlliance/MAESTRO) |
 | jakobap | aaron | 98 | 86 | [link](https://github.com/jakobap/aaron) |
-| FirebaseExtended | compass-ai-travel-planning-sample-flutter | 84 | 87 | [link](https://github.com/FirebaseExtended/compass-ai-travel-planning-sample-flutter) |
+| FirebaseExtended | compass-ai-travel-planning-sample-flutter | 85 | 86 | [link](https://github.com/FirebaseExtended/compass-ai-travel-planning-sample-flutter) |
 | NodePassProject | NodePanel | 50 | 49 | [link](https://github.com/NodePassProject/NodePanel) |
 | mgechev | resourceful-suspense | 50 | 13 | [link](https://github.com/mgechev/resourceful-suspense) |
 | FirebaseExtended | solution-ai-barista | 47 | 42 | [link](https://github.com/FirebaseExtended/solution-ai-barista) |
@@ -45,15 +45,15 @@
 | genkit-ai | genkit-notebooklm | 40 | 9 | [link](https://github.com/genkit-ai/genkit-notebooklm) |
 | aayushraj1010 | med-genie | 39 | 138 | [link](https://github.com/aayushraj1010/med-genie) |
 | genkit-ai | samples | 35 | 9 | [link](https://github.com/genkit-ai/samples) |
-| braintrustdata | braintrust-sdk-javascript | 33 | 34 | [link](https://github.com/braintrustdata/braintrust-sdk-javascript) |
+| braintrustdata | braintrust-sdk-javascript | 33 | 37 | [link](https://github.com/braintrustdata/braintrust-sdk-javascript) |
 | xavidop | cardex | 33 | 6 | [link](https://github.com/xavidop/cardex) |
 | brightdev124 | bright_portfolio | 28 | 0 | [link](https://github.com/brightdev124/bright_portfolio) |
 | VGVentures | io_crossword_backend | 26 | 4 | [link](https://github.com/VGVentures/io_crossword_backend) |
 
 ---
-* **Last scrape:** 2026-12-13T15:28:43.250Z
+* **Last scrape:** 2026-12-20T07:23:38.731Z
 * **Total pages scraped:** 289
-* **Repos found:** 8540
-* **Repos filtered out (< 25 stars):** 8495
-* **Total possible repositories:** 16144
-* **Percent processed:** 52.9%
+* **Repos found:** 8538
+* **Repos filtered out (< 25 stars):** 8493
+* **Total possible repositories:** 16161
+* **Percent processed:** 52.8%
