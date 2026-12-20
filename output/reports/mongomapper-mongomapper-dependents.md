@@ -7,11 +7,11 @@
 | public-activity | public_activity | 2986 | 327 | [link](https://github.com/public-activity/public_activity) |
 | DatabaseCleaner | database_cleaner | 2961 | 485 | [link](https://github.com/DatabaseCleaner/database_cleaner) |
 | maccman | abba | 1350 | 70 | [link](https://github.com/maccman/abba) |
-| crowdint | rails3-jquery-autocomplete | 907 | 357 | [link](https://github.com/crowdint/rails3-jquery-autocomplete) |
-| nasser | --- | 805 | 84 | [link](https://github.com/nasser/---) |
+| crowdint | rails3-jquery-autocomplete | 907 | 356 | [link](https://github.com/crowdint/rails3-jquery-autocomplete) |
+| nasser | --- | 807 | 84 | [link](https://github.com/nasser/---) |
 | hotsh | rstat.us | 711 | 211 | [link](https://github.com/hotsh/rstat.us) |
 | omniauth | omniauth-identity | 364 | 98 | [link](https://github.com/omniauth/omniauth-identity) |
-| 0x000NULL | CSSR | 360 | 118 | [link](https://github.com/0x000NULL/CSSR) |
+| 0x000NULL | CSSR | 361 | 117 | [link](https://github.com/0x000NULL/CSSR) |
 | opengovernment | opengovernment | 308 | 231 | [link](https://github.com/opengovernment/opengovernment) |
 | stripe-archive | gaps | 285 | 37 | [link](https://github.com/stripe-archive/gaps) |
 | jeffkreeftmeijer | navvy | 211 | 21 | [link](https://github.com/jeffkreeftmeijer/navvy) |
@@ -59,9 +59,9 @@
 | djsun | sinatra_resource | 25 | 2 | [link](https://github.com/djsun/sinatra_resource) |
 
 ---
-* **Last scrape:** 2026-12-13T13:16:18.649Z
-* **Total pages scraped:** 18
-* **Repos found:** 451
-* **Repos filtered out (< 25 stars):** 398
+* **Last scrape:** 2026-12-20T05:17:34.498Z
+* **Total pages scraped:** 17
+* **Repos found:** 444
+* **Repos filtered out (< 25 stars):** 391
 * **Total possible repositories:** 2820
-* **Percent processed:** 16.0%
+* **Percent processed:** 15.7%
