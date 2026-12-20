@@ -4,23 +4,23 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| doctrine-extensions | DoctrineExtensions | 4129 | 1247 | [link](https://github.com/doctrine-extensions/DoctrineExtensions) |
+| doctrine-extensions | DoctrineExtensions | 4129 | 1249 | [link](https://github.com/doctrine-extensions/DoctrineExtensions) |
 | doctrine | data-fixtures | 2844 | 228 | [link](https://github.com/doctrine/data-fixtures) |
-| api-platform | core | 2583 | 990 | [link](https://github.com/api-platform/core) |
-| illacceptanything | illacceptanything | 1961 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
-| dustin10 | VichUploaderBundle | 1899 | 520 | [link](https://github.com/dustin10/VichUploaderBundle) |
-| LLPhant | LLPhant | 1719 | 191 | [link](https://github.com/LLPhant/LLPhant) |
+| api-platform | core | 2583 | 989 | [link](https://github.com/api-platform/core) |
+| illacceptanything | illacceptanything | 1963 | 588 | [link](https://github.com/illacceptanything/illacceptanything) |
+| dustin10 | VichUploaderBundle | 1899 | 518 | [link](https://github.com/dustin10/VichUploaderBundle) |
+| LLPhant | LLPhant | 1721 | 194 | [link](https://github.com/LLPhant/LLPhant) |
 | FriendsOfSymfony | FOSElasticaBundle | 1263 | 779 | [link](https://github.com/FriendsOfSymfony/FOSElasticaBundle) |
-| FriendsOfSymfony | FOSOAuthServerBundle | 1074 | 444 | [link](https://github.com/FriendsOfSymfony/FOSOAuthServerBundle) |
+| FriendsOfSymfony | FOSOAuthServerBundle | 1074 | 445 | [link](https://github.com/FriendsOfSymfony/FOSOAuthServerBundle) |
 | Cocolabs-SAS | cocorico | 874 | 588 | [link](https://github.com/Cocolabs-SAS/cocorico) |
 | zenstruck | foundry | 810 | 118 | [link](https://github.com/zenstruck/foundry) |
 | KnpLabs | knp-components | 771 | 140 | [link](https://github.com/KnpLabs/knp-components) |
-| markitosgv | JWTRefreshTokenBundle | 715 | 177 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
-| phpstan | phpstan-doctrine | 685 | 131 | [link](https://github.com/phpstan/phpstan-doctrine) |
+| markitosgv | JWTRefreshTokenBundle | 715 | 176 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
+| phpstan | phpstan-doctrine | 686 | 131 | [link](https://github.com/phpstan/phpstan-doctrine) |
 | APY | APYDataGridBundle | 491 | 335 | [link](https://github.com/APY/APYDataGridBundle) |
-| sonata-project | SonataMediaBundle | 460 | 479 | [link](https://github.com/sonata-project/SonataMediaBundle) |
+| sonata-project | SonataMediaBundle | 461 | 479 | [link](https://github.com/sonata-project/SonataMediaBundle) |
 | sonata-project | exporter | 441 | 89 | [link](https://github.com/sonata-project/exporter) |
-| lexik | LexikTranslationBundle | 436 | 258 | [link](https://github.com/lexik/LexikTranslationBundle) |
+| lexik | LexikTranslationBundle | 436 | 259 | [link](https://github.com/lexik/LexikTranslationBundle) |
 | BabDev | Pagerfanta | 428 | 166 | [link](https://github.com/BabDev/Pagerfanta) |
 | thephpleague | flysystem-bundle | 406 | 81 | [link](https://github.com/thephpleague/flysystem-bundle) |
 | doctrine | DoctrineModule | 391 | 264 | [link](https://github.com/doctrine/DoctrineModule) |
@@ -28,7 +28,7 @@
 | sonata-project | SonataUserBundle | 344 | 470 | [link](https://github.com/sonata-project/SonataUserBundle) |
 | Elao | PhpEnums | 327 | 29 | [link](https://github.com/Elao/PhpEnums) |
 | theofidry | AliceDataFixtures | 322 | 76 | [link](https://github.com/theofidry/AliceDataFixtures) |
-| Baldinof | roadrunner-bundle | 307 | 60 | [link](https://github.com/Baldinof/roadrunner-bundle) |
+| Baldinof | roadrunner-bundle | 308 | 60 | [link](https://github.com/Baldinof/roadrunner-bundle) |
 | sonata-project | sonata-doctrine-extensions | 266 | 40 | [link](https://github.com/sonata-project/sonata-doctrine-extensions) |
 | TheBigBrainsCompany | TbbcMoneyBundle | 197 | 77 | [link](https://github.com/TheBigBrainsCompany/TbbcMoneyBundle) |
 | liip | LiipTestFixturesBundle | 178 | 47 | [link](https://github.com/liip/LiipTestFixturesBundle) |
@@ -47,13 +47,13 @@
 | Terraform-GUI | terraform-gui | 72 | 14 | [link](https://github.com/Terraform-GUI/terraform-gui) |
 | henter | HenterGEO | 63 | 26 | [link](https://github.com/henter/HenterGEO) |
 | sonata-project | SonataDoctrineMongoDBAdminBundle | 63 | 97 | [link](https://github.com/sonata-project/SonataDoctrineMongoDBAdminBundle) |
-| pumukit | PuMuKIT | 60 | 14 | [link](https://github.com/pumukit/PuMuKIT) |
+| pumukit | PuMuKIT | 60 | 13 | [link](https://github.com/pumukit/PuMuKIT) |
 | anyx | LoginGateBundle | 59 | 22 | [link](https://github.com/anyx/LoginGateBundle) |
 | khepin | KhepinYamlFixturesBundle | 58 | 39 | [link](https://github.com/khepin/KhepinYamlFixturesBundle) |
 | teamdeeson | warden | 50 | 18 | [link](https://github.com/teamdeeson/warden) |
 | Zeega | Zeega | 48 | 18 | [link](https://github.com/Zeega/Zeega) |
 | pixelhumain | GoGoCarto | 44 | 8 | [link](https://github.com/pixelhumain/GoGoCarto) |
-| jbouzekri | free-bet | 43 | 31 | [link](https://github.com/jbouzekri/free-bet) |
+| jbouzekri | free-bet | 43 | 32 | [link](https://github.com/jbouzekri/free-bet) |
 | makasim | PayumBundleSandbox | 36 | 27 | [link](https://github.com/makasim/PayumBundleSandbox) |
 | doctrine | mongodb-odm-softdelete | 35 | 9 | [link](https://github.com/doctrine/mongodb-odm-softdelete) |
 | romainneutron | MongoDB-ODM-Silex-Provider | 35 | 14 | [link](https://github.com/romainneutron/MongoDB-ODM-Silex-Provider) |
@@ -67,9 +67,9 @@
 | iambrosi | IsmaAmbrosiGeneratorBundle | 26 | 12 | [link](https://github.com/iambrosi/IsmaAmbrosiGeneratorBundle) |
 
 ---
-* **Last scrape:** 2026-12-13T13:19:18.829Z
+* **Last scrape:** 2026-12-20T05:20:39.345Z
 * **Total pages scraped:** 28
-* **Repos found:** 808
-* **Repos filtered out (< 25 stars):** 747
-* **Total possible repositories:** 3155
-* **Percent processed:** 25.6%
+* **Repos found:** 800
+* **Repos filtered out (< 25 stars):** 739
+* **Total possible repositories:** 3157
+* **Percent processed:** 25.3%
