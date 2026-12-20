@@ -7,11 +7,11 @@
 | pd4d10 | unpub | 483 | 157 | [link](https://github.com/pd4d10/unpub) |
 | Jaguar-dart | jaguar | 468 | 30 | [link](https://github.com/Jaguar-dart/jaguar) |
 | vania-dart | framework | 253 | 22 | [link](https://github.com/vania-dart/framework) |
-| dart-backend | angel | 178 | 23 | [link](https://github.com/dart-backend/angel) |
+| dart-backend | angel | 179 | 23 | [link](https://github.com/dart-backend/angel) |
 | Jaguar-dart | jaguar_serializer | 171 | 34 | [link](https://github.com/Jaguar-dart/jaguar_serializer) |
 | shorebirdtech | old_repo | 96 | 7 | [link](https://github.com/shorebirdtech/old_repo) |
 | rgroult | MobDistTool | 94 | 20 | [link](https://github.com/rgroult/MobDistTool) |
-| vedfi | mondroid | 90 | 11 | [link](https://github.com/vedfi/mondroid) |
+| vedfi | mondroid | 89 | 11 | [link](https://github.com/vedfi/mondroid) |
 | angel-example | flutter | 77 | 23 | [link](https://github.com/angel-example/flutter) |
 | aortem | dartstream | 64 | 71 | [link](https://github.com/aortem/dartstream) |
 | Scorpiion | vane | 61 | 11 | [link](https://github.com/Scorpiion/vane) |
@@ -23,9 +23,9 @@
 | graphicbeacon | dart_spa_boilerplate | 25 | 7 | [link](https://github.com/graphicbeacon/dart_spa_boilerplate) |
 
 ---
-* **Last scrape:** 2026-12-13T13:41:20.723Z
+* **Last scrape:** 2026-12-20T05:41:25.510Z
 * **Total pages scraped:** 51
-* **Repos found:** 1506
-* **Repos filtered out (< 25 stars):** 1489
+* **Repos found:** 1494
+* **Repos filtered out (< 25 stars):** 1477
 * **Total possible repositories:** 5683
-* **Percent processed:** 26.5%
+* **Percent processed:** 26.3%
