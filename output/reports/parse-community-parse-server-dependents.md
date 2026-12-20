@@ -4,13 +4,13 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| OpenSignLabs | OpenSign | 7427 | 883 | [link](https://github.com/OpenSignLabs/OpenSign) |
-| parse-community | parse-dashboard | 3808 | 1409 | [link](https://github.com/parse-community/parse-dashboard) |
-| parse-community | parse-server-example | 1900 | 5244 | [link](https://github.com/parse-community/parse-server-example) |
-| parse-community | Parse-SDK-JS | 1341 | 598 | [link](https://github.com/parse-community/Parse-SDK-JS) |
-| Eleven-Trading | TradeNote | 994 | 291 | [link](https://github.com/Eleven-Trading/TradeNote) |
+| OpenSignLabs | OpenSign | 7454 | 884 | [link](https://github.com/OpenSignLabs/OpenSign) |
+| parse-community | parse-dashboard | 3807 | 1409 | [link](https://github.com/parse-community/parse-dashboard) |
+| parse-community | parse-server-example | 1900 | 5240 | [link](https://github.com/parse-community/parse-server-example) |
+| parse-community | Parse-SDK-JS | 1340 | 598 | [link](https://github.com/parse-community/Parse-SDK-JS) |
+| Eleven-Trading | TradeNote | 997 | 291 | [link](https://github.com/Eleven-Trading/TradeNote) |
 | parse-community | parse-php-sdk | 807 | 343 | [link](https://github.com/parse-community/parse-php-sdk) |
-| yongjhih | docker-parse-server | 471 | 160 | [link](https://github.com/yongjhih/docker-parse-server) |
+| yongjhih | docker-parse-server | 470 | 160 | [link](https://github.com/yongjhih/docker-parse-server) |
 | elrumo | icon-brew | 324 | 7 | [link](https://github.com/elrumo/icon-brew) |
 | shiki | kaiseki | 221 | 41 | [link](https://github.com/shiki/kaiseki) |
 | bakery | todomvc-react-native | 150 | 33 | [link](https://github.com/bakery/todomvc-react-native) |
@@ -25,7 +25,7 @@
 | sailstech | multiple-apps-parse-server | 55 | 13 | [link](https://github.com/sailstech/multiple-apps-parse-server) |
 | ftdebugger | whole-npm | 53 | 7 | [link](https://github.com/ftdebugger/whole-npm) |
 | TGIO | ParseLiveQuery | 48 | 10 | [link](https://github.com/TGIO/ParseLiveQuery) |
-| dplewis | parse-server-mysql-adapter | 48 | 12 | [link](https://github.com/dplewis/parse-server-mysql-adapter) |
+| dplewis | parse-server-mysql-adapter | 48 | 11 | [link](https://github.com/dplewis/parse-server-mysql-adapter) |
 | jsdevkr | Dumbledore | 41 | 29 | [link](https://github.com/jsdevkr/Dumbledore) |
 | andrewimm | parse-lite | 40 | 8 | [link](https://github.com/andrewimm/parse-lite) |
 | parse-community | parse-blockchain | 39 | 8 | [link](https://github.com/parse-community/parse-blockchain) |
@@ -41,9 +41,9 @@
 | UWSysLab | diamond | 27 | 3 | [link](https://github.com/UWSysLab/diamond) |
 
 ---
-* **Last scrape:** 2026-12-13T15:43:06.732Z
+* **Last scrape:** 2026-12-20T07:33:52.919Z
 * **Total pages scraped:** 26
-* **Repos found:** 728
-* **Repos filtered out (< 25 stars):** 693
+* **Repos found:** 726
+* **Repos filtered out (< 25 stars):** 691
 * **Total possible repositories:** 4184
 * **Percent processed:** 17.4%
