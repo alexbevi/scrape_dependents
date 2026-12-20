@@ -4,23 +4,23 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| ComposioHQ | composio | 31582 | 5034 | [link](https://github.com/ComposioHQ/composio) |
-| MervinPraison | PraisonAI | 10188 | 1819 | [link](https://github.com/MervinPraison/PraisonAI) |
-| bragai | bRAG-langchain | 4207 | 503 | [link](https://github.com/bragai/bRAG-langchain) |
-| truera | trulens | 3719 | 433 | [link](https://github.com/truera/trulens) |
-| agentstack-ai | AgentStack | 2198 | 221 | [link](https://github.com/agentstack-ai/AgentStack) |
-| BetterDB-inc | monitor | 2013 | 88 | [link](https://github.com/BetterDB-inc/monitor) |
-| a2aproject | a2a-samples | 1859 | 798 | [link](https://github.com/a2aproject/a2a-samples) |
-| HumanSignal | Adala | 1651 | 160 | [link](https://github.com/HumanSignal/Adala) |
-| wandb | weave | 1153 | 199 | [link](https://github.com/wandb/weave) |
-| elastic | elastic-labs | 1144 | 278 | [link](https://github.com/elastic/elastic-labs) |
-| docker | compose-for-agents | 1084 | 486 | [link](https://github.com/docker/compose-for-agents) |
-| splx-ai | agentic-radar | 1084 | 158 | [link](https://github.com/splx-ai/agentic-radar) |
-| msoedov | langcorn | 941 | 69 | [link](https://github.com/msoedov/langcorn) |
+| ComposioHQ | composio | 31671 | 5048 | [link](https://github.com/ComposioHQ/composio) |
+| MervinPraison | PraisonAI | 10561 | 1742 | [link](https://github.com/MervinPraison/PraisonAI) |
+| bragai | bRAG-langchain | 4210 | 503 | [link](https://github.com/bragai/bRAG-langchain) |
+| truera | trulens | 3727 | 438 | [link](https://github.com/truera/trulens) |
+| agentstack-ai | AgentStack | 2197 | 222 | [link](https://github.com/agentstack-ai/AgentStack) |
+| BetterDB-inc | monitor | 2007 | 87 | [link](https://github.com/BetterDB-inc/monitor) |
+| a2aproject | a2a-samples | 1864 | 799 | [link](https://github.com/a2aproject/a2a-samples) |
+| HumanSignal | Adala | 1651 | 159 | [link](https://github.com/HumanSignal/Adala) |
+| wandb | weave | 1156 | 202 | [link](https://github.com/wandb/weave) |
+| elastic | elastic-labs | 1147 | 279 | [link](https://github.com/elastic/elastic-labs) |
+| splx-ai | agentic-radar | 1088 | 160 | [link](https://github.com/splx-ai/agentic-radar) |
+| docker | compose-for-agents | 1085 | 487 | [link](https://github.com/docker/compose-for-agents) |
+| msoedov | langcorn | 940 | 68 | [link](https://github.com/msoedov/langcorn) |
 | onlyphantom | llm-python | 931 | 313 | [link](https://github.com/onlyphantom/llm-python) |
-| andysingal | llm-course | 894 | 133 | [link](https://github.com/andysingal/llm-course) |
-| disler | multi-agent-postgres-data-analytics | 887 | 183 | [link](https://github.com/disler/multi-agent-postgres-data-analytics) |
-| corca-ai | EVAL | 866 | 83 | [link](https://github.com/corca-ai/EVAL) |
+| andysingal | llm-course | 894 | 134 | [link](https://github.com/andysingal/llm-course) |
+| disler | multi-agent-postgres-data-analytics | 886 | 183 | [link](https://github.com/disler/multi-agent-postgres-data-analytics) |
+| corca-ai | EVAL | 865 | 83 | [link](https://github.com/corca-ai/EVAL) |
 | alexfazio | viral-clips-crew | 776 | 121 | [link](https://github.com/alexfazio/viral-clips-crew) |
 | amosjyng | langchain-visualizer | 736 | 48 | [link](https://github.com/amosjyng/langchain-visualizer) |
 | codefuse-ai | Test-Agent | 727 | 94 | [link](https://github.com/codefuse-ai/Test-Agent) |
@@ -31,7 +31,7 @@
 | Eng-Elias | CrewAI-Visualizer | 396 | 99 | [link](https://github.com/Eng-Elias/CrewAI-Visualizer) |
 | webisopen | OpenAgent | 359 | 51 | [link](https://github.com/webisopen/OpenAgent) |
 | meta-prompting | meta-prompting | 334 | 40 | [link](https://github.com/meta-prompting/meta-prompting) |
-| py-why | pywhyllm | 326 | 38 | [link](https://github.com/py-why/pywhyllm) |
+| py-why | pywhyllm | 326 | 39 | [link](https://github.com/py-why/pywhyllm) |
 | VividGen | CMA | 321 | 20 | [link](https://github.com/VividGen/CMA) |
 | rokbenko | ai-playground | 317 | 84 | [link](https://github.com/rokbenko/ai-playground) |
 | shaman-ai | agent-actors | 275 | 24 | [link](https://github.com/shaman-ai/agent-actors) |
@@ -41,12 +41,12 @@
 | McGill-NLP | VinePPO | 200 | 23 | [link](https://github.com/McGill-NLP/VinePPO) |
 | prof-frink-lab | slangchain | 199 | 12 | [link](https://github.com/prof-frink-lab/slangchain) |
 | Div-Infinity | InternetOfAgents | 196 | 15 | [link](https://github.com/Div-Infinity/InternetOfAgents) |
-| 3Alan | DocsMind | 195 | 70 | [link](https://github.com/3Alan/DocsMind) |
+| 3Alan | DocsMind | 194 | 70 | [link](https://github.com/3Alan/DocsMind) |
 | shaunthecomputerscientist | EDA-GPT | 181 | 31 | [link](https://github.com/shaunthecomputerscientist/EDA-GPT) |
 | bhancockio | automate-youtube-with-crewai | 176 | 111 | [link](https://github.com/bhancockio/automate-youtube-with-crewai) |
-| akj2018 | Multi-AI-Agent-Systems-with-crewAI | 174 | 53 | [link](https://github.com/akj2018/Multi-AI-Agent-Systems-with-crewAI) |
+| akj2018 | Multi-AI-Agent-Systems-with-crewAI | 174 | 54 | [link](https://github.com/akj2018/Multi-AI-Agent-Systems-with-crewAI) |
 | aurelio-labs | arxiv-bot | 163 | 41 | [link](https://github.com/aurelio-labs/arxiv-bot) |
-| alejandro-ao | langchain-ask-csv | 154 | 91 | [link](https://github.com/alejandro-ao/langchain-ask-csv) |
+| alejandro-ao | langchain-ask-csv | 155 | 90 | [link](https://github.com/alejandro-ao/langchain-ask-csv) |
 | kspviswa | local-packet-whisperer | 153 | 39 | [link](https://github.com/kspviswa/local-packet-whisperer) |
 | bhancockio | crewai-rag-deep-dive | 151 | 78 | [link](https://github.com/bhancockio/crewai-rag-deep-dive) |
 | robindekoster | chatgpt-custom-knowledge-chatbot | 139 | 37 | [link](https://github.com/robindekoster/chatgpt-custom-knowledge-chatbot) |
@@ -60,8 +60,8 @@
 | zhiyuanhubj | UoT | 110 | 8 | [link](https://github.com/zhiyuanhubj/UoT) |
 | alejandro-ao | crewai-instagram-example | 102 | 47 | [link](https://github.com/alejandro-ao/crewai-instagram-example) |
 | alejandro-ao | exa-crewai | 97 | 52 | [link](https://github.com/alejandro-ao/exa-crewai) |
+| SeednapseAI | clara | 96 | 6 | [link](https://github.com/SeednapseAI/clara) |
 | bhancockio | crewai-groq-tutorial | 95 | 58 | [link](https://github.com/bhancockio/crewai-groq-tutorial) |
-| SeednapseAI | clara | 95 | 6 | [link](https://github.com/SeednapseAI/clara) |
 | lbaa2022 | LLMTaskPlanning | 94 | 8 | [link](https://github.com/lbaa2022/LLMTaskPlanning) |
 | yifanzhang-pro | AutoMathText | 94 | 6 | [link](https://github.com/yifanzhang-pro/AutoMathText) |
 | OneDuckyBoy | Awesome-AI-Agents-HUB-for-CrewAI | 92 | 21 | [link](https://github.com/OneDuckyBoy/Awesome-AI-Agents-HUB-for-CrewAI) |
@@ -71,7 +71,7 @@
 | relari-ai | agent-examples | 77 | 26 | [link](https://github.com/relari-ai/agent-examples) |
 | adithya-s-k | Storyblocks | 75 | 9 | [link](https://github.com/adithya-s-k/Storyblocks) |
 | AI-Makerspace | AI-Makerspace | 74 | 38 | [link](https://github.com/AI-Makerspace/AI-Makerspace) |
-| whyashthakker | ai-agents | 72 | 59 | [link](https://github.com/whyashthakker/ai-agents) |
+| whyashthakker | ai-agents | 73 | 59 | [link](https://github.com/whyashthakker/ai-agents) |
 | priya-dwivedi | chat-with-code | 72 | 35 | [link](https://github.com/priya-dwivedi/chat-with-code) |
 | ExamProCo | GenAI-Essentials | 67 | 46 | [link](https://github.com/ExamProCo/GenAI-Essentials) |
 | tylerprogramming | master-crewai-course | 65 | 36 | [link](https://github.com/tylerprogramming/master-crewai-course) |
@@ -96,10 +96,10 @@
 | Abhinavk910 | GenAI | 37 | 15 | [link](https://github.com/Abhinavk910/GenAI) |
 | som-shahlab | Clinfo.AI | 37 | 11 | [link](https://github.com/som-shahlab/Clinfo.AI) |
 | adrienneyager | llama-cpp-guidance | 37 | 4 | [link](https://github.com/adrienneyager/llama-cpp-guidance) |
-| Agentic-AI-Coach | AgenticAICoach | 33 | 31 | [link](https://github.com/Agentic-AI-Coach/AgenticAICoach) |
+| Agentic-AI-Coach | AgenticAICoach | 34 | 31 | [link](https://github.com/Agentic-AI-Coach/AgenticAICoach) |
+| youssefHosni | Agentic-RAG-Application-DeepSeek | 33 | 13 | [link](https://github.com/youssefHosni/Agentic-RAG-Application-DeepSeek) |
 | curiousily | tweetcrafter | 33 | 9 | [link](https://github.com/curiousily/tweetcrafter) |
 | pisterlabs | promptset | 33 | 12 | [link](https://github.com/pisterlabs/promptset) |
-| youssefHosni | Agentic-RAG-Application-DeepSeek | 32 | 13 | [link](https://github.com/youssefHosni/Agentic-RAG-Application-DeepSeek) |
 | getbasedai | basedai | 32 | 9 | [link](https://github.com/getbasedai/basedai) |
 | sethcoast | cover-letter-builder | 32 | 4 | [link](https://github.com/sethcoast/cover-letter-builder) |
 | repollo | llm_data_parser | 30 | 1 | [link](https://github.com/repollo/llm_data_parser) |
@@ -113,9 +113,9 @@
 | alexnodeland | crewlit | 26 | 5 | [link](https://github.com/alexnodeland/crewlit) |
 
 ---
-* **Last scrape:** 2026-12-13T15:37:54.564Z
+* **Last scrape:** 2026-12-20T07:28:09.901Z
 * **Total pages scraped:** 103
-* **Repos found:** 3022
-* **Repos filtered out (< 25 stars):** 2915
-* **Total possible repositories:** 7720
-* **Percent processed:** 39.1%
+* **Repos found:** 3012
+* **Repos filtered out (< 25 stars):** 2905
+* **Total possible repositories:** 7727
+* **Percent processed:** 39.0%
