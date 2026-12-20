@@ -4,16 +4,16 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| illacceptanything | illacceptanything | 1961 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
+| illacceptanything | illacceptanything | 1963 | 588 | [link](https://github.com/illacceptanything/illacceptanything) |
 | lxerxa | actionview | 1804 | 364 | [link](https://github.com/lxerxa/actionview) |
 | doubleleft | hook | 769 | 79 | [link](https://github.com/doubleleft/hook) |
-| jikan-me | jikan-rest | 571 | 302 | [link](https://github.com/jikan-me/jikan-rest) |
+| jikan-me | jikan-rest | 571 | 303 | [link](https://github.com/jikan-me/jikan-rest) |
 | jiannei | lumen-api-starter | 350 | 54 | [link](https://github.com/jiannei/lumen-api-starter) |
 | GordonChen13 | jianzhi-v2 | 321 | 81 | [link](https://github.com/GordonChen13/jianzhi-v2) |
-| laynefyc | php-monitor | 234 | 33 | [link](https://github.com/laynefyc/php-monitor) |
+| laynefyc | php-monitor | 234 | 32 | [link](https://github.com/laynefyc/php-monitor) |
 | danielme85 | laravel-log-to-db | 133 | 28 | [link](https://github.com/danielme85/laravel-log-to-db) |
 | purocean | laravel-template | 124 | 36 | [link](https://github.com/purocean/laravel-template) |
-| mostafamaklad | laravel-permission-mongodb | 110 | 82 | [link](https://github.com/mostafamaklad/laravel-permission-mongodb) |
+| mostafamaklad | laravel-permission-mongodb | 109 | 82 | [link](https://github.com/mostafamaklad/laravel-permission-mongodb) |
 | jiannei | laravel-api-starter | 104 | 25 | [link](https://github.com/jiannei/laravel-api-starter) |
 | Nebo15 | gandalf.api | 103 | 46 | [link](https://github.com/Nebo15/gandalf.api) |
 | hoangsonww | Moodify-Emotion-Music-App | 83 | 23 | [link](https://github.com/hoangsonww/Moodify-Emotion-Music-App) |
@@ -36,9 +36,9 @@
 | rajneeshXpandey | B.Tech-NIT-Trichy-CSE-23 | 25 | 6 | [link](https://github.com/rajneeshXpandey/B.Tech-NIT-Trichy-CSE-23) |
 
 ---
-* **Last scrape:** 2026-12-13T13:52:28.945Z
+* **Last scrape:** 2026-12-20T05:54:10.563Z
 * **Total pages scraped:** 60
-* **Repos found:** 1779
-* **Repos filtered out (< 25 stars):** 1749
+* **Repos found:** 1765
+* **Repos filtered out (< 25 stars):** 1735
 * **Total possible repositories:** 9375
-* **Percent processed:** 19.0%
+* **Percent processed:** 18.8%
