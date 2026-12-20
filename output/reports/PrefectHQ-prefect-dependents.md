@@ -4,32 +4,33 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| PrefectHQ | fastmcp | 28972 | 2731 | [link](https://github.com/PrefectHQ/fastmcp) |
-| pydantic | pydantic-ai | 21674 | 3457 | [link](https://github.com/pydantic/pydantic-ai) |
-| dagster-io | dagster | 16543 | 2478 | [link](https://github.com/dagster-io/dagster) |
-| microsoft | RD-Agent | 15726 | 2118 | [link](https://github.com/microsoft/RD-Agent) |
-| DataTalksClub | mlops-zoomcamp | 15652 | 3096 | [link](https://github.com/DataTalksClub/mlops-zoomcamp) |
-| PrefectHQ | marvin | 6220 | 434 | [link](https://github.com/PrefectHQ/marvin) |
-| katanaml | sparrow | 5234 | 515 | [link](https://github.com/katanaml/sparrow) |
-| intuitem | ciso-assistant-community | 4756 | 935 | [link](https://github.com/intuitem/ciso-assistant-community) |
-| trymirai | uzu | 3633 | 263 | [link](https://github.com/trymirai/uzu) |
-| OpenLineage | OpenLineage | 2824 | 588 | [link](https://github.com/OpenLineage/OpenLineage) |
-| apache | hamilton | 2656 | 251 | [link](https://github.com/apache/hamilton) |
-| friuns2 | Leaked-GPTs | 2493 | 380 | [link](https://github.com/friuns2/Leaked-GPTs) |
-| BinNong | meet-libai | 1895 | 224 | [link](https://github.com/BinNong/meet-libai) |
-| Azure-Samples | openai | 1362 | 455 | [link](https://github.com/Azure-Samples/openai) |
-| vstorm-co | agenticos | 1028 | 226 | [link](https://github.com/vstorm-co/agenticos) |
+| PrefectHQ | fastmcp | 29066 | 2777 | [link](https://github.com/PrefectHQ/fastmcp) |
+| pydantic | pydantic-ai | 21807 | 3513 | [link](https://github.com/pydantic/pydantic-ai) |
+| dagster-io | dagster | 16566 | 2503 | [link](https://github.com/dagster-io/dagster) |
+| microsoft | RD-Agent | 15826 | 2154 | [link](https://github.com/microsoft/RD-Agent) |
+| DataTalksClub | mlops-zoomcamp | 15678 | 3101 | [link](https://github.com/DataTalksClub/mlops-zoomcamp) |
+| PrefectHQ | marvin | 6225 | 436 | [link](https://github.com/PrefectHQ/marvin) |
+| katanaml | sparrow | 5233 | 516 | [link](https://github.com/katanaml/sparrow) |
+| intuitem | ciso-assistant-community | 4791 | 944 | [link](https://github.com/intuitem/ciso-assistant-community) |
+| trymirai | uzu | 3662 | 257 | [link](https://github.com/trymirai/uzu) |
+| OpenLineage | OpenLineage | 2832 | 592 | [link](https://github.com/OpenLineage/OpenLineage) |
+| apache | hamilton | 2658 | 256 | [link](https://github.com/apache/hamilton) |
+| friuns2 | Leaked-GPTs | 2494 | 378 | [link](https://github.com/friuns2/Leaked-GPTs) |
+| BinNong | meet-libai | 1896 | 224 | [link](https://github.com/BinNong/meet-libai) |
+| Sec-Link | Argus-Agentic-SOC-Platform | 1588 | 113 | [link](https://github.com/Sec-Link/Argus-Agentic-SOC-Platform) |
+| Azure-Samples | openai | 1362 | 456 | [link](https://github.com/Azure-Samples/openai) |
+| vstorm-co | agenticos | 1071 | 244 | [link](https://github.com/vstorm-co/agenticos) |
 | CodeCutTech | data-science-template | 852 | 216 | [link](https://github.com/CodeCutTech/data-science-template) |
 | SkafteNicki | dtu_mlops | 807 | 674 | [link](https://github.com/SkafteNicki/dtu_mlops) |
-| opsmill | infrahub | 558 | 77 | [link](https://github.com/opsmill/infrahub) |
+| opsmill | infrahub | 561 | 77 | [link](https://github.com/opsmill/infrahub) |
 | Quantum-Accelerators | quacc | 305 | 82 | [link](https://github.com/Quantum-Accelerators/quacc) |
-| hongbo-miao | hongbomiao.com | 302 | 47 | [link](https://github.com/hongbo-miao/hongbomiao.com) |
+| hongbo-miao | hongbomiao.com | 303 | 48 | [link](https://github.com/hongbo-miao/hongbomiao.com) |
 | airbytehq | quickstarts | 215 | 48 | [link](https://github.com/airbytehq/quickstarts) |
 | Div-Infinity | InternetOfAgents | 196 | 15 | [link](https://github.com/Div-Infinity/InternetOfAgents) |
 | prefect-archive | legacy-ui | 181 | 37 | [link](https://github.com/prefect-archive/legacy-ui) |
-| NatLabRockies | resstock | 147 | 86 | [link](https://github.com/NatLabRockies/resstock) |
+| NatLabRockies | resstock | 148 | 86 | [link](https://github.com/NatLabRockies/resstock) |
 | seanchatmangpt | dspygen | 135 | 22 | [link](https://github.com/seanchatmangpt/dspygen) |
-| zenstory-ai | zenstory | 124 | 47 | [link](https://github.com/zenstory-ai/zenstory) |
+| zenstory-ai | zenstory | 132 | 49 | [link](https://github.com/zenstory-ai/zenstory) |
 | ion-elgreco | rivers | 120 | 10 | [link](https://github.com/ion-elgreco/rivers) |
 | anna-geller | dataflow-ops | 114 | 24 | [link](https://github.com/anna-geller/dataflow-ops) |
 | lucidrains | progen | 114 | 17 | [link](https://github.com/lucidrains/progen) |
@@ -41,47 +42,45 @@
 | dpleus | mlops | 103 | 19 | [link](https://github.com/dpleus/mlops) |
 | simovilab | databus | 101 | 1 | [link](https://github.com/simovilab/databus) |
 | Flowminder | FlowKit | 98 | 27 | [link](https://github.com/Flowminder/FlowKit) |
-| benitomartin | substack-newsletters-search-course | 95 | 21 | [link](https://github.com/benitomartin/substack-newsletters-search-course) |
+| sunblaze-ucb | verina | 94 | 13 | [link](https://github.com/sunblaze-ucb/verina) |
 | cxbxmxcx | GPTAssistantsPlayground | 94 | 55 | [link](https://github.com/cxbxmxcx/GPTAssistantsPlayground) |
-| sunblaze-ucb | verina | 93 | 13 | [link](https://github.com/sunblaze-ucb/verina) |
-| jomariya23156 | sales-forecast-mlops-at-scale | 93 | 28 | [link](https://github.com/jomariya23156/sales-forecast-mlops-at-scale) |
+| jomariya23156 | sales-forecast-mlops-at-scale | 92 | 28 | [link](https://github.com/jomariya23156/sales-forecast-mlops-at-scale) |
 | Lossfunk | indiaml-tracker | 90 | 10 | [link](https://github.com/Lossfunk/indiaml-tracker) |
 | PublicDataWorks | verdad | 88 | 4 | [link](https://github.com/PublicDataWorks/verdad) |
 | khuyentran1401 | customer_segmentation | 83 | 27 | [link](https://github.com/khuyentran1401/customer_segmentation) |
 | prakashdk | video-creator | 81 | 43 | [link](https://github.com/prakashdk/video-creator) |
 | iobruno | data-engineering-labs | 81 | 7 | [link](https://github.com/iobruno/data-engineering-labs) |
 | ThinamXx | MLOps | 79 | 29 | [link](https://github.com/ThinamXx/MLOps) |
-| hackforla | 311-data | 72 | 73 | [link](https://github.com/hackforla/311-data) |
+| hackforla | 311-data | 73 | 73 | [link](https://github.com/hackforla/311-data) |
 | homanp | nagato | 68 | 8 | [link](https://github.com/homanp/nagato) |
 | datarootsio | prefect-dbt-flow | 66 | 7 | [link](https://github.com/datarootsio/prefect-dbt-flow) |
 | goFrendiAsgard | zaruba | 63 | 5 | [link](https://github.com/goFrendiAsgard/zaruba) |
-| observingClouds | xbitinfo | 60 | 22 | [link](https://github.com/observingClouds/xbitinfo) |
+| docling-project | docling-pipelines | 60 | 66 | [link](https://github.com/docling-project/docling-pipelines) |
+| observingClouds | xbitinfo | 60 | 21 | [link](https://github.com/observingClouds/xbitinfo) |
 | aaalexlit | faq-slack-bot | 60 | 10 | [link](https://github.com/aaalexlit/faq-slack-bot) |
-| lentrekin1 | devmind | 59 | 8 | [link](https://github.com/lentrekin1/devmind) |
+| PrefectHQ | prefect-mcp-server | 59 | 39 | [link](https://github.com/PrefectHQ/prefect-mcp-server) |
 | jomariya23156 | full-stack-on-prem-cv-mlops | 59 | 9 | [link](https://github.com/jomariya23156/full-stack-on-prem-cv-mlops) |
-| docling-project | docling-pipelines | 58 | 65 | [link](https://github.com/docling-project/docling-pipelines) |
-| PrefectHQ | prefect-mcp-server | 58 | 38 | [link](https://github.com/PrefectHQ/prefect-mcp-server) |
 | SorryDB | SorryDB | 58 | 10 | [link](https://github.com/SorryDB/SorryDB) |
 | TeoCalvo | DotaScience | 58 | 4 | [link](https://github.com/TeoCalvo/DotaScience) |
 | searchableai | KitanaQA | 56 | 9 | [link](https://github.com/searchableai/KitanaQA) |
 | oqtopus-team | qdash | 55 | 24 | [link](https://github.com/oqtopus-team/qdash) |
-| GSA-TTS | devCrew_s1 | 53 | 12 | [link](https://github.com/GSA-TTS/devCrew_s1) |
+| Stephen137 | end_to_end_data_pipeline | 54 | 26 | [link](https://github.com/Stephen137/end_to_end_data_pipeline) |
+| manta-plan | manta | 53 | 19 | [link](https://github.com/manta-plan/manta) |
+| GSA-TTS | devCrew_s1 | 53 | 13 | [link](https://github.com/GSA-TTS/devCrew_s1) |
+| OHDSI | Data2Evidence | 53 | 15 | [link](https://github.com/OHDSI/Data2Evidence) |
 | gizatechxyz | Giza-zkml-Hub | 53 | 26 | [link](https://github.com/gizatechxyz/Giza-zkml-Hub) |
-| Stephen137 | end_to_end_data_pipeline | 53 | 26 | [link](https://github.com/Stephen137/end_to_end_data_pipeline) |
 | PatrickCmd | mlops-project | 53 | 28 | [link](https://github.com/PatrickCmd/mlops-project) |
 | basedosdados | pipelines | 53 | 26 | [link](https://github.com/basedosdados/pipelines) |
-| OHDSI | Data2Evidence | 52 | 15 | [link](https://github.com/OHDSI/Data2Evidence) |
 | luizvbo | kstars | 51 | 5 | [link](https://github.com/luizvbo/kstars) |
 | dathere | datapusher-plus | 49 | 33 | [link](https://github.com/dathere/datapusher-plus) |
 | kingabzpro | ML-Workflow-Orchestration-With-Prefect | 49 | 14 | [link](https://github.com/kingabzpro/ML-Workflow-Orchestration-With-Prefect) |
-| manta-plan | manta | 48 | 16 | [link](https://github.com/manta-plan/manta) |
-| network-observability | network-observability-lab | 47 | 167 | [link](https://github.com/network-observability/network-observability-lab) |
 | Paulescu | real-time-technical-indicators | 47 | 14 | [link](https://github.com/Paulescu/real-time-technical-indicators) |
+| network-observability | network-observability-lab | 46 | 167 | [link](https://github.com/network-observability/network-observability-lab) |
 | xNok | infra-bootstrap-tools | 45 | 21 | [link](https://github.com/xNok/infra-bootstrap-tools) |
 | arn-c0de | ANPS-TradeMeUp | 44 | 0 | [link](https://github.com/arn-c0de/ANPS-TradeMeUp) |
+| PrefectHQ | prefect-background-task-examples | 44 | 3 | [link](https://github.com/PrefectHQ/prefect-background-task-examples) |
 | AICrafterZheng | AI-Frontiers-Digest | 43 | 3 | [link](https://github.com/AICrafterZheng/AI-Frontiers-Digest) |
 | PacktPublishing | Modern-Network-Observability | 43 | 23 | [link](https://github.com/PacktPublishing/Modern-Network-Observability) |
-| PrefectHQ | prefect-background-task-examples | 43 | 2 | [link](https://github.com/PrefectHQ/prefect-background-task-examples) |
 | VincenzoGalante | magic-the-gathering | 43 | 3 | [link](https://github.com/VincenzoGalante/magic-the-gathering) |
 | prefeitura-rio | pipelines | 43 | 4 | [link](https://github.com/prefeitura-rio/pipelines) |
 | MTES-MCT | monitorfish | 43 | 10 | [link](https://github.com/MTES-MCT/monitorfish) |
@@ -136,9 +135,9 @@
 | szelenka | prefect-webscraper-example | 25 | 7 | [link](https://github.com/szelenka/prefect-webscraper-example) |
 
 ---
-* **Last scrape:** 2026-12-13T15:33:20.249Z
-* **Total pages scraped:** 115
-* **Repos found:** 3410
-* **Repos filtered out (< 25 stars):** 3280
-* **Total possible repositories:** 8216
-* **Percent processed:** 41.5%
+* **Last scrape:** 2026-12-20T07:25:52.926Z
+* **Total pages scraped:** 114
+* **Repos found:** 3391
+* **Repos filtered out (< 25 stars):** 3262
+* **Total possible repositories:** 8230
+* **Percent processed:** 41.2%
