@@ -4,10 +4,10 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| Chainlit | cookbook | 1433 | 436 | [link](https://github.com/Chainlit/cookbook) |
+| Chainlit | cookbook | 1434 | 435 | [link](https://github.com/Chainlit/cookbook) |
 
 ---
-* **Last scrape:** 2026-12-13T15:19:26.362Z
+* **Last scrape:** 2026-12-20T07:15:15.213Z
 * **Total pages scraped:** 5
 * **Repos found:** 132
 * **Repos filtered out (< 25 stars):** 131
