@@ -4,22 +4,22 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| api-platform | core | 2583 | 990 | [link](https://github.com/api-platform/core) |
-| php-enqueue | enqueue-dev | 2222 | 426 | [link](https://github.com/php-enqueue/enqueue-dev) |
-| illacceptanything | illacceptanything | 1961 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
-| LLPhant | LLPhant | 1719 | 191 | [link](https://github.com/LLPhant/LLPhant) |
+| api-platform | core | 2583 | 989 | [link](https://github.com/api-platform/core) |
+| php-enqueue | enqueue-dev | 2222 | 425 | [link](https://github.com/php-enqueue/enqueue-dev) |
+| illacceptanything | illacceptanything | 1963 | 588 | [link](https://github.com/illacceptanything/illacceptanything) |
+| LLPhant | LLPhant | 1721 | 194 | [link](https://github.com/LLPhant/LLPhant) |
 | FriendsOfSymfony | FOSElasticaBundle | 1263 | 779 | [link](https://github.com/FriendsOfSymfony/FOSElasticaBundle) |
 | Cocolabs-SAS | cocorico | 874 | 588 | [link](https://github.com/Cocolabs-SAS/cocorico) |
 | zenstruck | foundry | 810 | 118 | [link](https://github.com/zenstruck/foundry) |
-| markitosgv | JWTRefreshTokenBundle | 715 | 177 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
-| lexik | LexikTranslationBundle | 436 | 258 | [link](https://github.com/lexik/LexikTranslationBundle) |
+| markitosgv | JWTRefreshTokenBundle | 715 | 176 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
+| lexik | LexikTranslationBundle | 436 | 259 | [link](https://github.com/lexik/LexikTranslationBundle) |
 | Elao | PhpEnums | 327 | 29 | [link](https://github.com/Elao/PhpEnums) |
 | theofidry | AliceDataFixtures | 322 | 76 | [link](https://github.com/theofidry/AliceDataFixtures) |
 | php-enqueue | enqueue-bundle | 271 | 29 | [link](https://github.com/php-enqueue/enqueue-bundle) |
 | TheBigBrainsCompany | TbbcMoneyBundle | 197 | 77 | [link](https://github.com/TheBigBrainsCompany/TbbcMoneyBundle) |
 | vespolina | vespolina-sandbox | 179 | 24 | [link](https://github.com/vespolina/vespolina-sandbox) |
 | liip | LiipTestFixturesBundle | 178 | 47 | [link](https://github.com/liip/LiipTestFixturesBundle) |
-| getparthenon | parthenon | 173 | 12 | [link](https://github.com/getparthenon/parthenon) |
+| getparthenon | parthenon | 173 | 13 | [link](https://github.com/getparthenon/parthenon) |
 | KnpLabs | KnpIpsum | 139 | 26 | [link](https://github.com/KnpLabs/KnpIpsum) |
 | floriansemm | SolrBundle | 122 | 71 | [link](https://github.com/floriansemm/SolrBundle) |
 | h4cc | AliceFixturesBundle | 74 | 24 | [link](https://github.com/h4cc/AliceFixturesBundle) |
@@ -28,14 +28,14 @@
 | henter | HenterGEO | 63 | 26 | [link](https://github.com/henter/HenterGEO) |
 | sonata-project | SonataDoctrineMongoDBAdminBundle | 63 | 97 | [link](https://github.com/sonata-project/SonataDoctrineMongoDBAdminBundle) |
 | MacPaw | symfony-health-check-bundle | 62 | 10 | [link](https://github.com/MacPaw/symfony-health-check-bundle) |
-| pumukit | PuMuKIT | 60 | 14 | [link](https://github.com/pumukit/PuMuKIT) |
+| pumukit | PuMuKIT | 60 | 13 | [link](https://github.com/pumukit/PuMuKIT) |
 | anyx | LoginGateBundle | 59 | 22 | [link](https://github.com/anyx/LoginGateBundle) |
 | khepin | KhepinYamlFixturesBundle | 58 | 39 | [link](https://github.com/khepin/KhepinYamlFixturesBundle) |
 | teamdeeson | warden | 50 | 18 | [link](https://github.com/teamdeeson/warden) |
 | Zeega | Zeega | 48 | 18 | [link](https://github.com/Zeega/Zeega) |
 | V-labs | VlabsMediaBundle | 44 | 17 | [link](https://github.com/V-labs/VlabsMediaBundle) |
 | pixelhumain | GoGoCarto | 44 | 8 | [link](https://github.com/pixelhumain/GoGoCarto) |
-| jbouzekri | free-bet | 43 | 31 | [link](https://github.com/jbouzekri/free-bet) |
+| jbouzekri | free-bet | 43 | 32 | [link](https://github.com/jbouzekri/free-bet) |
 | SpiriitLabs | form-filter-bundle | 38 | 15 | [link](https://github.com/SpiriitLabs/form-filter-bundle) |
 | theofidry | AliceBundleExtension | 36 | 23 | [link](https://github.com/theofidry/AliceBundleExtension) |
 | makasim | PayumBundleSandbox | 36 | 27 | [link](https://github.com/makasim/PayumBundleSandbox) |
@@ -45,9 +45,9 @@
 | GromNaN | symfony-chatgpt-ux | 27 | 0 | [link](https://github.com/GromNaN/symfony-chatgpt-ux) |
 
 ---
-* **Last scrape:** 2026-12-13T13:55:16.871Z
+* **Last scrape:** 2026-12-20T05:55:44.108Z
 * **Total pages scraped:** 22
-* **Repos found:** 644
-* **Repos filtered out (< 25 stars):** 605
-* **Total possible repositories:** 2530
-* **Percent processed:** 25.5%
+* **Repos found:** 637
+* **Repos filtered out (< 25 stars):** 598
+* **Total possible repositories:** 2531
+* **Percent processed:** 25.2%
