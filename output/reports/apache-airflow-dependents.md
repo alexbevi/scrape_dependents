@@ -7,7 +7,7 @@
 | HIDORAKAI002 | ai-workspace-archive | 42 | 11 | [link](https://github.com/HIDORAKAI002/ai-workspace-archive) |
 
 ---
-* **Last scrape:** 2026-12-13T14:56:29.091Z
+* **Last scrape:** 2026-12-20T06:58:41.843Z
 * **Total pages scraped:** 2
 * **Repos found:** 37
 * **Repos filtered out (< 25 stars):** 36
