@@ -4,27 +4,27 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| heartcombo | devise | 24339 | 5450 | [link](https://github.com/heartcombo/devise) |
-| antiwork | gumroad | 10327 | 2152 | [link](https://github.com/antiwork/gumroad) |
-| alexreisner | geocoder | 6449 | 1199 | [link](https://github.com/alexreisner/geocoder) |
-| ryanb | cancan | 6193 | 769 | [link](https://github.com/ryanb/cancan) |
-| activerecord-hackery | ransack | 5860 | 824 | [link](https://github.com/activerecord-hackery/ransack) |
-| mislav | will_paginate | 5674 | 848 | [link](https://github.com/mislav/will_paginate) |
-| drapergem | draper | 5267 | 520 | [link](https://github.com/drapergem/draper) |
+| heartcombo | devise | 24335 | 5448 | [link](https://github.com/heartcombo/devise) |
+| antiwork | gumroad | 10342 | 2155 | [link](https://github.com/antiwork/gumroad) |
+| alexreisner | geocoder | 6453 | 1209 | [link](https://github.com/alexreisner/geocoder) |
+| ryanb | cancan | 6193 | 768 | [link](https://github.com/ryanb/cancan) |
+| activerecord-hackery | ransack | 5861 | 824 | [link](https://github.com/activerecord-hackery/ransack) |
+| mislav | will_paginate | 5673 | 847 | [link](https://github.com/mislav/will_paginate) |
+| drapergem | draper | 5265 | 520 | [link](https://github.com/drapergem/draper) |
 | ankane | ahoy | 4484 | 383 | [link](https://github.com/ankane/ahoy) |
-| errbit | errbit | 4267 | 984 | [link](https://github.com/errbit/errbit) |
+| errbit | errbit | 4266 | 985 | [link](https://github.com/errbit/errbit) |
 | lynndylanhurley | devise_token_auth | 3565 | 1119 | [link](https://github.com/lynndylanhurley/devise_token_auth) |
-| synthetichealth | synthea | 3529 | 992 | [link](https://github.com/synthetichealth/synthea) |
+| synthetichealth | synthea | 3538 | 996 | [link](https://github.com/synthetichealth/synthea) |
 | public-activity | public_activity | 2986 | 327 | [link](https://github.com/public-activity/public_activity) |
-| DatabaseCleaner | database_cleaner | 2961 | 485 | [link](https://github.com/DatabaseCleaner/database_cleaner) |
-| scambra | devise_invitable | 2673 | 542 | [link](https://github.com/scambra/devise_invitable) |
-| locomotivecms | engine | 2320 | 612 | [link](https://github.com/locomotivecms/engine) |
-| galetahub | ckeditor | 2220 | 855 | [link](https://github.com/galetahub/ckeditor) |
-| NatLabRockies | api-umbrella | 2218 | 378 | [link](https://github.com/NatLabRockies/api-umbrella) |
+| DatabaseCleaner | database_cleaner | 2961 | 487 | [link](https://github.com/DatabaseCleaner/database_cleaner) |
+| scambra | devise_invitable | 2674 | 540 | [link](https://github.com/scambra/devise_invitable) |
+| locomotivecms | engine | 2320 | 611 | [link](https://github.com/locomotivecms/engine) |
+| NatLabRockies | api-umbrella | 2221 | 379 | [link](https://github.com/NatLabRockies/api-umbrella) |
+| galetahub | ckeditor | 2220 | 854 | [link](https://github.com/galetahub/ckeditor) |
 | karmi | retire | 1845 | 514 | [link](https://github.com/karmi/retire) |
-| ankane | lockbox | 1612 | 77 | [link](https://github.com/ankane/lockbox) |
+| ankane | lockbox | 1614 | 79 | [link](https://github.com/ankane/lockbox) |
 | tute | merit | 1527 | 194 | [link](https://github.com/tute/merit) |
-| gonzalo-bulnes | simple_token_authentication | 1502 | 235 | [link](https://github.com/gonzalo-bulnes/simple_token_authentication) |
+| gonzalo-bulnes | simple_token_authentication | 1501 | 235 | [link](https://github.com/gonzalo-bulnes/simple_token_authentication) |
 | kontena | kontena | 1452 | 121 | [link](https://github.com/kontena/kontena) |
 | activescaffold | active_scaffold | 1136 | 329 | [link](https://github.com/activescaffold/active_scaffold) |
 | bogdan | datagrid | 1113 | 110 | [link](https://github.com/bogdan/datagrid) |
@@ -32,10 +32,10 @@
 | rsl | stringex | 984 | 155 | [link](https://github.com/rsl/stringex) |
 | chloerei | writings | 939 | 298 | [link](https://github.com/chloerei/writings) |
 | crowdint | rails3-jquery-autocomplete | 907 | 356 | [link](https://github.com/crowdint/rails3-jquery-autocomplete) |
-| openshift | origin-server | 885 | 499 | [link](https://github.com/openshift/origin-server) |
-| ryanb | railscasts-episodes | 836 | 635 | [link](https://github.com/ryanb/railscasts-episodes) |
-| igrigorik | vimgolf | 778 | 63 | [link](https://github.com/igrigorik/vimgolf) |
-| salimt | Courses- | 717 | 695 | [link](https://github.com/salimt/Courses-) |
+| openshift | origin-server | 884 | 499 | [link](https://github.com/openshift/origin-server) |
+| ryanb | railscasts-episodes | 836 | 634 | [link](https://github.com/ryanb/railscasts-episodes) |
+| igrigorik | vimgolf | 779 | 64 | [link](https://github.com/igrigorik/vimgolf) |
+| salimt | Courses- | 716 | 695 | [link](https://github.com/salimt/Courses-) |
 | huacnlee | quora | 683 | 192 | [link](https://github.com/huacnlee/quora) |
 | devise-security | devise-security | 637 | 157 | [link](https://github.com/devise-security/devise-security) |
 | tombh | peas | 596 | 27 | [link](https://github.com/tombh/peas) |
@@ -45,9 +45,9 @@
 | simukappu | activity_notification | 523 | 79 | [link](https://github.com/simukappu/activity_notification) |
 | cenit-io | cenit | 509 | 133 | [link](https://github.com/cenit-io/cenit) |
 | fabrik42 | acts_as_api | 500 | 67 | [link](https://github.com/fabrik42/acts_as_api) |
-| mongoid | mongoid-rspec | 493 | 174 | [link](https://github.com/mongoid/mongoid-rspec) |
+| mongoid | mongoid-rspec | 494 | 174 | [link](https://github.com/mongoid/mongoid-rspec) |
 | mongoid | mongoid-slug | 485 | 165 | [link](https://github.com/mongoid/mongoid-slug) |
-| addyosmani | backbone-boilerplates | 484 | 164 | [link](https://github.com/addyosmani/backbone-boilerplates) |
+| addyosmani | backbone-boilerplates | 484 | 162 | [link](https://github.com/addyosmani/backbone-boilerplates) |
 | reidmorrison | symmetric-encryption | 475 | 91 | [link](https://github.com/reidmorrison/symmetric-encryption) |
 | mdeering | attribute_normalizer | 472 | 51 | [link](https://github.com/mdeering/attribute_normalizer) |
 | lwe | simple_enum | 410 | 63 | [link](https://github.com/lwe/simple_enum) |
@@ -80,7 +80,7 @@
 | diowa | icare | 252 | 140 | [link](https://github.com/diowa/icare) |
 | unageanu | jiji2 | 250 | 54 | [link](https://github.com/unageanu/jiji2) |
 | paulrayner | ddd_sample_app_ruby | 247 | 41 | [link](https://github.com/paulrayner/ddd_sample_app_ruby) |
-| ruby-passkeys | devise-passkeys | 216 | 13 | [link](https://github.com/ruby-passkeys/devise-passkeys) |
+| ruby-passkeys | devise-passkeys | 217 | 13 | [link](https://github.com/ruby-passkeys/devise-passkeys) |
 | jeffkreeftmeijer | navvy | 211 | 21 | [link](https://github.com/jeffkreeftmeijer/navvy) |
 | risuiowa | rails-jquery-autocomplete | 210 | 78 | [link](https://github.com/risuiowa/rails-jquery-autocomplete) |
 | ianwhite | orm_adapter | 207 | 76 | [link](https://github.com/ianwhite/orm_adapter) |
@@ -92,8 +92,8 @@
 | sasha-id | rails4-bootstrap-devise-cancan-omniauth | 186 | 81 | [link](https://github.com/sasha-id/rails4-bootstrap-devise-cancan-omniauth) |
 | thetron | mongoid_token | 179 | 88 | [link](https://github.com/thetron/mongoid_token) |
 | tdiary | tdiary-core | 171 | 71 | [link](https://github.com/tdiary/tdiary-core) |
+| collectiveidea | delayed_job_mongoid | 170 | 116 | [link](https://github.com/collectiveidea/delayed_job_mongoid) |
 | propublica | sunlight-congress | 169 | 69 | [link](https://github.com/propublica/sunlight-congress) |
-| collectiveidea | delayed_job_mongoid | 169 | 116 | [link](https://github.com/collectiveidea/delayed_job_mongoid) |
 | provideal | tabulatr | 160 | 14 | [link](https://github.com/provideal/tabulatr) |
 | stephskardal | rails_admin_import | 156 | 119 | [link](https://github.com/stephskardal/rails_admin_import) |
 | goshacmd | sleek | 156 | 2 | [link](https://github.com/goshacmd/sleek) |
@@ -149,9 +149,9 @@
 | Cornell-CS5356-Fall2015 | cs5356 | 81 | 97 | [link](https://github.com/Cornell-CS5356-Fall2015/cs5356) |
 | tricknotes | starseeker | 81 | 9 | [link](https://github.com/tricknotes/starseeker) |
 | Papipo | mongoid_i18n | 80 | 15 | [link](https://github.com/Papipo/mongoid_i18n) |
-| zooniverse | scribeAPI | 80 | 25 | [link](https://github.com/zooniverse/scribeAPI) |
 | xescugc | webrtc-rails | 80 | 41 | [link](https://github.com/xescugc/webrtc-rails) |
 | nmerouze | machinist_mongo | 80 | 24 | [link](https://github.com/nmerouze/machinist_mongo) |
+| zooniverse | scribeAPI | 79 | 25 | [link](https://github.com/zooniverse/scribeAPI) |
 | fhir-crucible | crucible | 78 | 25 | [link](https://github.com/fhir-crucible/crucible) |
 | nulldispatch | tomatoist | 78 | 27 | [link](https://github.com/nulldispatch/tomatoist) |
 | bkarst | thymble | 78 | 10 | [link](https://github.com/bkarst/thymble) |
@@ -173,8 +173,8 @@
 | devmen | FreeRelic | 70 | 6 | [link](https://github.com/devmen/FreeRelic) |
 | PingoUPB | PINGOWebApp | 69 | 15 | [link](https://github.com/PingoUPB/PINGOWebApp) |
 | codedmart | devise-roles-user-management | 67 | 18 | [link](https://github.com/codedmart/devise-roles-user-management) |
-| wearethefoos | rails_template | 66 | 45 | [link](https://github.com/wearethefoos/rails_template) |
 | dmeremyanin | normalizr | 66 | 7 | [link](https://github.com/dmeremyanin/normalizr) |
+| wearethefoos | rails_template | 65 | 45 | [link](https://github.com/wearethefoos/rails_template) |
 | jcoene | mongoid-mapreduce | 65 | 17 | [link](https://github.com/jcoene/mongoid-mapreduce) |
 | rubypair | rubypair | 64 | 22 | [link](https://github.com/rubypair/rubypair) |
 | wasamas | massr | 64 | 10 | [link](https://github.com/wasamas/massr) |
@@ -308,9 +308,9 @@
 | aaw | mongoid_collection_snapshot | 25 | 9 | [link](https://github.com/aaw/mongoid_collection_snapshot) |
 
 ---
-* **Last scrape:** 2026-12-20T04:04:44.606Z
+* **Last scrape:** 2026-12-27T04:54:44.113Z
 * **Total pages scraped:** 118
-* **Repos found:** 3426
-* **Repos filtered out (< 25 stars):** 3124
-* **Total possible repositories:** 23944
+* **Repos found:** 3421
+* **Repos filtered out (< 25 stars):** 3119
+* **Total possible repositories:** 23946
 * **Percent processed:** 14.3%
