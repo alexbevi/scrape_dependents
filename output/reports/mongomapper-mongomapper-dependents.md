@@ -5,15 +5,15 @@
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
 | public-activity | public_activity | 2986 | 327 | [link](https://github.com/public-activity/public_activity) |
-| DatabaseCleaner | database_cleaner | 2961 | 485 | [link](https://github.com/DatabaseCleaner/database_cleaner) |
+| DatabaseCleaner | database_cleaner | 2961 | 487 | [link](https://github.com/DatabaseCleaner/database_cleaner) |
 | maccman | abba | 1350 | 70 | [link](https://github.com/maccman/abba) |
 | crowdint | rails3-jquery-autocomplete | 907 | 356 | [link](https://github.com/crowdint/rails3-jquery-autocomplete) |
-| nasser | --- | 807 | 84 | [link](https://github.com/nasser/---) |
+| nasser | --- | 808 | 84 | [link](https://github.com/nasser/---) |
 | hotsh | rstat.us | 711 | 211 | [link](https://github.com/hotsh/rstat.us) |
 | omniauth | omniauth-identity | 364 | 98 | [link](https://github.com/omniauth/omniauth-identity) |
-| 0x000NULL | CSSR | 361 | 117 | [link](https://github.com/0x000NULL/CSSR) |
-| opengovernment | opengovernment | 308 | 231 | [link](https://github.com/opengovernment/opengovernment) |
-| stripe-archive | gaps | 285 | 37 | [link](https://github.com/stripe-archive/gaps) |
+| 0x000NULL | CSSR | 363 | 117 | [link](https://github.com/0x000NULL/CSSR) |
+| opengovernment | opengovernment | 307 | 231 | [link](https://github.com/opengovernment/opengovernment) |
+| stripe-archive | gaps | 284 | 37 | [link](https://github.com/stripe-archive/gaps) |
 | jeffkreeftmeijer | navvy | 211 | 21 | [link](https://github.com/jeffkreeftmeijer/navvy) |
 | risuiowa | rails-jquery-autocomplete | 210 | 78 | [link](https://github.com/risuiowa/rails-jquery-autocomplete) |
 | ianwhite | orm_adapter | 207 | 76 | [link](https://github.com/ianwhite/orm_adapter) |
@@ -59,9 +59,9 @@
 | djsun | sinatra_resource | 25 | 2 | [link](https://github.com/djsun/sinatra_resource) |
 
 ---
-* **Last scrape:** 2026-12-20T05:17:34.498Z
+* **Last scrape:** 2026-12-27T05:56:08.787Z
 * **Total pages scraped:** 17
-* **Repos found:** 444
-* **Repos filtered out (< 25 stars):** 391
-* **Total possible repositories:** 2820
+* **Repos found:** 443
+* **Repos filtered out (< 25 stars):** 390
+* **Total possible repositories:** 2821
 * **Percent processed:** 15.7%
