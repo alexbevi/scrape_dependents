@@ -4,15 +4,15 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| api-platform | core | 2583 | 989 | [link](https://github.com/api-platform/core) |
+| api-platform | core | 2583 | 992 | [link](https://github.com/api-platform/core) |
 | php-enqueue | enqueue-dev | 2222 | 425 | [link](https://github.com/php-enqueue/enqueue-dev) |
-| illacceptanything | illacceptanything | 1963 | 588 | [link](https://github.com/illacceptanything/illacceptanything) |
-| LLPhant | LLPhant | 1721 | 194 | [link](https://github.com/LLPhant/LLPhant) |
-| FriendsOfSymfony | FOSElasticaBundle | 1263 | 779 | [link](https://github.com/FriendsOfSymfony/FOSElasticaBundle) |
-| Cocolabs-SAS | cocorico | 874 | 588 | [link](https://github.com/Cocolabs-SAS/cocorico) |
-| zenstruck | foundry | 810 | 118 | [link](https://github.com/zenstruck/foundry) |
-| markitosgv | JWTRefreshTokenBundle | 715 | 176 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
-| lexik | LexikTranslationBundle | 436 | 259 | [link](https://github.com/lexik/LexikTranslationBundle) |
+| illacceptanything | illacceptanything | 1963 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
+| LLPhant | LLPhant | 1722 | 195 | [link](https://github.com/LLPhant/LLPhant) |
+| FriendsOfSymfony | FOSElasticaBundle | 1263 | 777 | [link](https://github.com/FriendsOfSymfony/FOSElasticaBundle) |
+| Cocolabs-SAS | cocorico | 874 | 587 | [link](https://github.com/Cocolabs-SAS/cocorico) |
+| zenstruck | foundry | 810 | 119 | [link](https://github.com/zenstruck/foundry) |
+| markitosgv | JWTRefreshTokenBundle | 716 | 176 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
+| lexik | LexikTranslationBundle | 435 | 260 | [link](https://github.com/lexik/LexikTranslationBundle) |
 | Elao | PhpEnums | 327 | 29 | [link](https://github.com/Elao/PhpEnums) |
 | theofidry | AliceDataFixtures | 322 | 76 | [link](https://github.com/theofidry/AliceDataFixtures) |
 | php-enqueue | enqueue-bundle | 271 | 29 | [link](https://github.com/php-enqueue/enqueue-bundle) |
@@ -20,7 +20,7 @@
 | vespolina | vespolina-sandbox | 179 | 24 | [link](https://github.com/vespolina/vespolina-sandbox) |
 | liip | LiipTestFixturesBundle | 178 | 47 | [link](https://github.com/liip/LiipTestFixturesBundle) |
 | getparthenon | parthenon | 173 | 13 | [link](https://github.com/getparthenon/parthenon) |
-| KnpLabs | KnpIpsum | 139 | 26 | [link](https://github.com/KnpLabs/KnpIpsum) |
+| KnpLabs | KnpIpsum | 138 | 26 | [link](https://github.com/KnpLabs/KnpIpsum) |
 | floriansemm | SolrBundle | 122 | 71 | [link](https://github.com/floriansemm/SolrBundle) |
 | h4cc | AliceFixturesBundle | 74 | 24 | [link](https://github.com/h4cc/AliceFixturesBundle) |
 | sskorc | docker-symfony | 74 | 20 | [link](https://github.com/sskorc/docker-symfony) |
@@ -36,18 +36,18 @@
 | V-labs | VlabsMediaBundle | 44 | 17 | [link](https://github.com/V-labs/VlabsMediaBundle) |
 | pixelhumain | GoGoCarto | 44 | 8 | [link](https://github.com/pixelhumain/GoGoCarto) |
 | jbouzekri | free-bet | 43 | 32 | [link](https://github.com/jbouzekri/free-bet) |
-| SpiriitLabs | form-filter-bundle | 38 | 15 | [link](https://github.com/SpiriitLabs/form-filter-bundle) |
+| SpiriitLabs | form-filter-bundle | 39 | 15 | [link](https://github.com/SpiriitLabs/form-filter-bundle) |
 | theofidry | AliceBundleExtension | 36 | 23 | [link](https://github.com/theofidry/AliceBundleExtension) |
 | makasim | PayumBundleSandbox | 36 | 27 | [link](https://github.com/makasim/PayumBundleSandbox) |
 | KnpLabs | ControllerBehaviors | 34 | 1 | [link](https://github.com/KnpLabs/ControllerBehaviors) |
-| guham | symfony-docker | 29 | 14 | [link](https://github.com/guham/symfony-docker) |
 | julienj | twity | 28 | 3 | [link](https://github.com/julienj/twity) |
 | GromNaN | symfony-chatgpt-ux | 27 | 0 | [link](https://github.com/GromNaN/symfony-chatgpt-ux) |
+| guham | symfony-docker | 27 | 13 | [link](https://github.com/guham/symfony-docker) |
 
 ---
-* **Last scrape:** 2026-12-20T05:55:44.108Z
+* **Last scrape:** 2026-12-27T07:02:12.262Z
 * **Total pages scraped:** 22
-* **Repos found:** 637
-* **Repos filtered out (< 25 stars):** 598
-* **Total possible repositories:** 2531
-* **Percent processed:** 25.2%
+* **Repos found:** 634
+* **Repos filtered out (< 25 stars):** 595
+* **Total possible repositories:** 2532
+* **Percent processed:** 25.0%
