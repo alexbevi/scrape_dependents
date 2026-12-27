@@ -4,13 +4,13 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| OpenSignLabs | OpenSign | 7454 | 884 | [link](https://github.com/OpenSignLabs/OpenSign) |
-| parse-community | parse-dashboard | 3807 | 1409 | [link](https://github.com/parse-community/parse-dashboard) |
-| parse-community | parse-server-example | 1900 | 5240 | [link](https://github.com/parse-community/parse-server-example) |
-| parse-community | Parse-SDK-JS | 1340 | 598 | [link](https://github.com/parse-community/Parse-SDK-JS) |
-| Eleven-Trading | TradeNote | 997 | 291 | [link](https://github.com/Eleven-Trading/TradeNote) |
+| OpenSignLabs | OpenSign | 7476 | 888 | [link](https://github.com/OpenSignLabs/OpenSign) |
+| parse-community | parse-dashboard | 3806 | 1408 | [link](https://github.com/parse-community/parse-dashboard) |
+| parse-community | parse-server-example | 1900 | 5236 | [link](https://github.com/parse-community/parse-server-example) |
+| parse-community | Parse-SDK-JS | 1341 | 598 | [link](https://github.com/parse-community/Parse-SDK-JS) |
+| Eleven-Trading | TradeNote | 1007 | 293 | [link](https://github.com/Eleven-Trading/TradeNote) |
 | parse-community | parse-php-sdk | 807 | 343 | [link](https://github.com/parse-community/parse-php-sdk) |
-| yongjhih | docker-parse-server | 470 | 160 | [link](https://github.com/yongjhih/docker-parse-server) |
+| yongjhih | docker-parse-server | 470 | 159 | [link](https://github.com/yongjhih/docker-parse-server) |
 | elrumo | icon-brew | 324 | 7 | [link](https://github.com/elrumo/icon-brew) |
 | shiki | kaiseki | 221 | 41 | [link](https://github.com/shiki/kaiseki) |
 | bakery | todomvc-react-native | 150 | 33 | [link](https://github.com/bakery/todomvc-react-native) |
@@ -23,7 +23,7 @@
 | GoPlan-Finance | goplan-app | 75 | 15 | [link](https://github.com/GoPlan-Finance/goplan-app) |
 | awesome-startup | docker-compose | 65 | 9 | [link](https://github.com/awesome-startup/docker-compose) |
 | sailstech | multiple-apps-parse-server | 55 | 13 | [link](https://github.com/sailstech/multiple-apps-parse-server) |
-| ftdebugger | whole-npm | 53 | 7 | [link](https://github.com/ftdebugger/whole-npm) |
+| ftdebugger | whole-npm | 52 | 7 | [link](https://github.com/ftdebugger/whole-npm) |
 | TGIO | ParseLiveQuery | 48 | 10 | [link](https://github.com/TGIO/ParseLiveQuery) |
 | dplewis | parse-server-mysql-adapter | 48 | 11 | [link](https://github.com/dplewis/parse-server-mysql-adapter) |
 | jsdevkr | Dumbledore | 41 | 29 | [link](https://github.com/jsdevkr/Dumbledore) |
@@ -41,9 +41,9 @@
 | UWSysLab | diamond | 27 | 3 | [link](https://github.com/UWSysLab/diamond) |
 
 ---
-* **Last scrape:** 2026-12-20T07:33:52.919Z
+* **Last scrape:** 2026-12-27T08:09:34.051Z
 * **Total pages scraped:** 26
-* **Repos found:** 726
-* **Repos filtered out (< 25 stars):** 691
-* **Total possible repositories:** 4184
-* **Percent processed:** 17.4%
+* **Repos found:** 723
+* **Repos filtered out (< 25 stars):** 688
+* **Total possible repositories:** 4186
+* **Percent processed:** 17.3%
