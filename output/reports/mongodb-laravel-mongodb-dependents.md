@@ -4,10 +4,10 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| illacceptanything | illacceptanything | 1963 | 588 | [link](https://github.com/illacceptanything/illacceptanything) |
-| lxerxa | actionview | 1804 | 364 | [link](https://github.com/lxerxa/actionview) |
+| illacceptanything | illacceptanything | 1963 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
+| lxerxa | actionview | 1801 | 364 | [link](https://github.com/lxerxa/actionview) |
 | doubleleft | hook | 769 | 79 | [link](https://github.com/doubleleft/hook) |
-| jikan-me | jikan-rest | 571 | 303 | [link](https://github.com/jikan-me/jikan-rest) |
+| jikan-me | jikan-rest | 569 | 303 | [link](https://github.com/jikan-me/jikan-rest) |
 | jiannei | lumen-api-starter | 350 | 54 | [link](https://github.com/jiannei/lumen-api-starter) |
 | GordonChen13 | jianzhi-v2 | 321 | 81 | [link](https://github.com/GordonChen13/jianzhi-v2) |
 | laynefyc | php-monitor | 234 | 32 | [link](https://github.com/laynefyc/php-monitor) |
@@ -21,7 +21,7 @@
 | 233sec | laravel-src | 68 | 30 | [link](https://github.com/233sec/laravel-src) |
 | merlosy | laravel-restful-api-starter | 68 | 16 | [link](https://github.com/merlosy/laravel-restful-api-starter) |
 | huijimuhe | monolog-web | 67 | 48 | [link](https://github.com/huijimuhe/monolog-web) |
-| designmynight | laravel-mongodb-passport | 66 | 75 | [link](https://github.com/designmynight/laravel-mongodb-passport) |
+| designmynight | laravel-mongodb-passport | 66 | 74 | [link](https://github.com/designmynight/laravel-mongodb-passport) |
 | kbdxbt | kbframe | 55 | 13 | [link](https://github.com/kbdxbt/kbframe) |
 | jenssegers | laravel-mongodb-sentry | 54 | 13 | [link](https://github.com/jenssegers/laravel-mongodb-sentry) |
 | zuramai | laravel-restaurant-lsp | 51 | 26 | [link](https://github.com/zuramai/laravel-restaurant-lsp) |
@@ -36,9 +36,9 @@
 | rajneeshXpandey | B.Tech-NIT-Trichy-CSE-23 | 25 | 6 | [link](https://github.com/rajneeshXpandey/B.Tech-NIT-Trichy-CSE-23) |
 
 ---
-* **Last scrape:** 2026-12-20T05:54:10.563Z
+* **Last scrape:** 2026-12-27T06:57:21.828Z
 * **Total pages scraped:** 60
-* **Repos found:** 1765
-* **Repos filtered out (< 25 stars):** 1735
-* **Total possible repositories:** 9375
+* **Repos found:** 1761
+* **Repos filtered out (< 25 stars):** 1731
+* **Total possible repositories:** 9376
 * **Percent processed:** 18.8%
