@@ -4,23 +4,23 @@
 
 | Owner | Name | Stars | Forks | URL |
 |---|---|---|---|---|
-| doctrine-extensions | DoctrineExtensions | 4129 | 1249 | [link](https://github.com/doctrine-extensions/DoctrineExtensions) |
+| doctrine-extensions | DoctrineExtensions | 4129 | 1250 | [link](https://github.com/doctrine-extensions/DoctrineExtensions) |
 | doctrine | data-fixtures | 2844 | 228 | [link](https://github.com/doctrine/data-fixtures) |
-| api-platform | core | 2583 | 989 | [link](https://github.com/api-platform/core) |
-| illacceptanything | illacceptanything | 1963 | 588 | [link](https://github.com/illacceptanything/illacceptanything) |
-| dustin10 | VichUploaderBundle | 1899 | 518 | [link](https://github.com/dustin10/VichUploaderBundle) |
-| LLPhant | LLPhant | 1721 | 194 | [link](https://github.com/LLPhant/LLPhant) |
-| FriendsOfSymfony | FOSElasticaBundle | 1263 | 779 | [link](https://github.com/FriendsOfSymfony/FOSElasticaBundle) |
-| FriendsOfSymfony | FOSOAuthServerBundle | 1074 | 445 | [link](https://github.com/FriendsOfSymfony/FOSOAuthServerBundle) |
-| Cocolabs-SAS | cocorico | 874 | 588 | [link](https://github.com/Cocolabs-SAS/cocorico) |
-| zenstruck | foundry | 810 | 118 | [link](https://github.com/zenstruck/foundry) |
+| api-platform | core | 2583 | 992 | [link](https://github.com/api-platform/core) |
+| illacceptanything | illacceptanything | 1963 | 587 | [link](https://github.com/illacceptanything/illacceptanything) |
+| dustin10 | VichUploaderBundle | 1900 | 519 | [link](https://github.com/dustin10/VichUploaderBundle) |
+| LLPhant | LLPhant | 1722 | 195 | [link](https://github.com/LLPhant/LLPhant) |
+| FriendsOfSymfony | FOSElasticaBundle | 1263 | 777 | [link](https://github.com/FriendsOfSymfony/FOSElasticaBundle) |
+| FriendsOfSymfony | FOSOAuthServerBundle | 1073 | 444 | [link](https://github.com/FriendsOfSymfony/FOSOAuthServerBundle) |
+| Cocolabs-SAS | cocorico | 874 | 587 | [link](https://github.com/Cocolabs-SAS/cocorico) |
+| zenstruck | foundry | 810 | 119 | [link](https://github.com/zenstruck/foundry) |
 | KnpLabs | knp-components | 771 | 140 | [link](https://github.com/KnpLabs/knp-components) |
-| markitosgv | JWTRefreshTokenBundle | 715 | 176 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
-| phpstan | phpstan-doctrine | 686 | 131 | [link](https://github.com/phpstan/phpstan-doctrine) |
+| markitosgv | JWTRefreshTokenBundle | 716 | 176 | [link](https://github.com/markitosgv/JWTRefreshTokenBundle) |
+| phpstan | phpstan-doctrine | 687 | 133 | [link](https://github.com/phpstan/phpstan-doctrine) |
 | APY | APYDataGridBundle | 491 | 335 | [link](https://github.com/APY/APYDataGridBundle) |
-| sonata-project | SonataMediaBundle | 461 | 479 | [link](https://github.com/sonata-project/SonataMediaBundle) |
-| sonata-project | exporter | 441 | 89 | [link](https://github.com/sonata-project/exporter) |
-| lexik | LexikTranslationBundle | 436 | 259 | [link](https://github.com/lexik/LexikTranslationBundle) |
+| sonata-project | SonataMediaBundle | 462 | 479 | [link](https://github.com/sonata-project/SonataMediaBundle) |
+| sonata-project | exporter | 440 | 90 | [link](https://github.com/sonata-project/exporter) |
+| lexik | LexikTranslationBundle | 435 | 260 | [link](https://github.com/lexik/LexikTranslationBundle) |
 | BabDev | Pagerfanta | 428 | 166 | [link](https://github.com/BabDev/Pagerfanta) |
 | thephpleague | flysystem-bundle | 406 | 81 | [link](https://github.com/thephpleague/flysystem-bundle) |
 | doctrine | DoctrineModule | 391 | 264 | [link](https://github.com/doctrine/DoctrineModule) |
@@ -28,12 +28,12 @@
 | sonata-project | SonataUserBundle | 344 | 470 | [link](https://github.com/sonata-project/SonataUserBundle) |
 | Elao | PhpEnums | 327 | 29 | [link](https://github.com/Elao/PhpEnums) |
 | theofidry | AliceDataFixtures | 322 | 76 | [link](https://github.com/theofidry/AliceDataFixtures) |
-| Baldinof | roadrunner-bundle | 308 | 60 | [link](https://github.com/Baldinof/roadrunner-bundle) |
+| Baldinof | roadrunner-bundle | 308 | 61 | [link](https://github.com/Baldinof/roadrunner-bundle) |
 | sonata-project | sonata-doctrine-extensions | 266 | 40 | [link](https://github.com/sonata-project/sonata-doctrine-extensions) |
 | TheBigBrainsCompany | TbbcMoneyBundle | 197 | 77 | [link](https://github.com/TheBigBrainsCompany/TbbcMoneyBundle) |
 | liip | LiipTestFixturesBundle | 178 | 47 | [link](https://github.com/liip/LiipTestFixturesBundle) |
 | sonata-project | SonataNewsBundle | 149 | 124 | [link](https://github.com/sonata-project/SonataNewsBundle) |
-| KnpLabs | KnpIpsum | 139 | 26 | [link](https://github.com/KnpLabs/KnpIpsum) |
+| KnpLabs | KnpIpsum | 138 | 26 | [link](https://github.com/KnpLabs/KnpIpsum) |
 | cross-solution | YAWIK | 132 | 65 | [link](https://github.com/cross-solution/YAWIK) |
 | mmucklo | DtcQueueBundle | 120 | 37 | [link](https://github.com/mmucklo/DtcQueueBundle) |
 | krzysztof-gzocha | searcher | 117 | 8 | [link](https://github.com/krzysztof-gzocha/searcher) |
@@ -61,15 +61,15 @@
 | klapaudius | symfony-mcp-server | 32 | 3 | [link](https://github.com/klapaudius/symfony-mcp-server) |
 | api-platform | doctrine-common | 31 | 1 | [link](https://github.com/api-platform/doctrine-common) |
 | Schibsted-Tech-Polska | stp.rtm | 31 | 13 | [link](https://github.com/Schibsted-Tech-Polska/stp.rtm) |
-| guham | symfony-docker | 29 | 14 | [link](https://github.com/guham/symfony-docker) |
 | julienj | twity | 28 | 3 | [link](https://github.com/julienj/twity) |
 | GromNaN | symfony-chatgpt-ux | 27 | 0 | [link](https://github.com/GromNaN/symfony-chatgpt-ux) |
+| guham | symfony-docker | 27 | 13 | [link](https://github.com/guham/symfony-docker) |
 | iambrosi | IsmaAmbrosiGeneratorBundle | 26 | 12 | [link](https://github.com/iambrosi/IsmaAmbrosiGeneratorBundle) |
 
 ---
-* **Last scrape:** 2026-12-20T05:20:39.345Z
+* **Last scrape:** 2026-12-27T06:11:01.618Z
 * **Total pages scraped:** 28
-* **Repos found:** 800
-* **Repos filtered out (< 25 stars):** 739
-* **Total possible repositories:** 3157
-* **Percent processed:** 25.3%
+* **Repos found:** 797
+* **Repos filtered out (< 25 stars):** 736
+* **Total possible repositories:** 3158
+* **Percent processed:** 25.2%
